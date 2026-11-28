@@ -1,0 +1,26 @@
+{
+  "dataset": "east_bay management unit boundaries",
+  "sources": [
+    {
+      "name": "California Protected Areas Database (CPAD) 2026a – Units (GreenInfo Network / CNRA)",
+      "url": "https://gis.cnra.ca.gov/arcgis/rest/services/Boundaries/CPAD_AccessType/MapServer/1",
+      "license": "CPAD license: free use with attribution 'CPAD – www.calands.org' (GreenInfo Network)",
+      "retrieved_at": "2026-11-27T21:24:35Z"
+    },
+    {
+      "name": "NPS Land Resources Division boundary & tract data",
+      "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer",
+      "license": "Public domain (U.S. Government work, NPS)",
+      "retrieved_at": "2026-11-27T21:24:36Z"
+    },
+    {
+      "name": "Never Skunked curated regulations (regulations.json)",
+      "url": "data/curated/regulations.json",
+      "license": "project",
+      "retrieved_at": "2026-11-27"
+    }
+  ],
+  "generated_at": "2026-11-27T22:31:01Z",
+  "record_count": 480,
+  "notes": "Polygons clipped to the region acquisition bbox (clipped_to_bbox=true marks units extending beyond). Geometry simplified 3 m. status joined from regulations.json (see reg_match for the join rule used)."
+}

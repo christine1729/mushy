@@ -1,0 +1,44 @@
+{
+  "dataset": "trail_graph:jdsf",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "retrieved_at": "2026-11-27T21:59:16Z"
+    },
+    {
+      "name": "California State Parks Recreational Routes",
+      "url": "https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/RecreationalRoutes/FeatureServer/0",
+      "license": "CA State Parks public GIS data (public record; used for validation/attributes only)",
+      "retrieved_at": "2026-11-27T21:18:51Z"
+    },
+    {
+      "name": "CAL FIRE Road_Services (roads from approved timber harvest plans; public & private roads)",
+      "url": "https://services1.arcgis.com/jUJYIo9tSA7EHvfZ/arcgis/rest/services/Road_Services_2_view_public/FeatureServer/0",
+      "license": "CAL FIRE public ArcGIS Online layer (public record; used for validation/attributes only)",
+      "retrieved_at": "2026-11-27T21:19:09Z"
+    },
+    {
+      "name": "USGS 3DEP DEM (jdsf_dem.tif, GIS agent)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "license": "Public domain (U.S. Government work, USGS)",
+      "retrieved_at": "2026-11-28T00:52:41Z"
+    },
+    {
+      "name": "Vegetation polygons (data/processed/vegetation/jdsf.parquet, GIS agent)",
+      "url": "",
+      "license": "see vegetation meta",
+      "retrieved_at": "2026-11-28T00:52:43Z"
+    },
+    {
+      "name": "Management units (data/processed/boundaries/jdsf.parquet, GIS agent)",
+      "url": "",
+      "license": "see boundaries meta",
+      "retrieved_at": "2026-11-28T00:52:44Z"
+    }
+  ],
+  "generated_at": "2026-11-28T00:52:44Z",
+  "record_count": 2631,
+  "notes": "2253 nodes, 2631 edges, 124 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (jdsf_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"jdsf.parquet\", \"enriched_at\": \"2026-11-28T00:52:44Z\"}"
+}

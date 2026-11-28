@@ -1,0 +1,50 @@
+{
+ "dataset": "weather:east_bay",
+ "generated_at": "2026-11-27T21:29:03Z",
+ "record_count": 1680,
+ "sources": [
+  {
+   "name": "gridMET (Abatzoglou 2013), daily 1/24° (~4 km): pr, tmmn, tmmx, rmin, rmax, pet",
+   "url": "http://thredds.northwestknowledge.net:8080/thredds/catalog/MET/catalog.html",
+   "license": "Public domain / CC0 (University of Idaho / UC Merced, cite Abatzoglou 2013 doi:10.1002/joc.3413)",
+   "retrieved_at": "2026-11-27T21:28:59Z"
+  },
+  {
+   "name": "ECMWF ERA5 via Open-Meteo Historical Weather API (0.25°): hourly low cloud cover (fog proxy), precip (validation)",
+   "url": "https://archive-api.open-meteo.com/v1/archive",
+   "license": "CC BY 4.0 (Open-Meteo); Copernicus C3S ERA5, Copernicus licence",
+   "retrieved_at": "2026-11-27T21:29:01Z"
+  },
+  {
+   "name": "Open-Meteo Forecast API (best_match: HRRR/GFS/NBM blend for US; ecmwf_ifs025 for soil moisture; gfs_seamless comparison)",
+   "url": "https://api.open-meteo.com/v1/forecast",
+   "license": "CC BY 4.0 (Open-Meteo); underlying NOAA (public domain) and ECMWF open data (CC BY 4.0)",
+   "retrieved_at": "2026-11-27T21:24:19Z"
+  },
+  {
+   "name": "Open-Meteo Forecast API (best_match: HRRR/GFS/NBM blend for US; ecmwf_ifs025 for soil moisture; gfs_seamless comparison)",
+   "url": "https://api.open-meteo.com/v1/forecast",
+   "license": "CC BY 4.0 (Open-Meteo); underlying NOAA (public domain) and ECMWF open data (CC BY 4.0)",
+   "retrieved_at": "2026-11-27T21:24:20Z"
+  },
+  {
+   "name": "ECMWF ERA5-Land via Open-Meteo Historical Weather API (0.1°): soil moisture 0-7, 7-28 cm",
+   "url": "https://archive-api.open-meteo.com/v1/archive",
+   "license": "CC BY 4.0 (Open-Meteo); Copernicus Climate Change Service (C3S) ERA5-Land, Copernicus licence",
+   "retrieved_at": "2026-11-27T21:29:01Z"
+  },
+  {
+   "name": "NOAA National Weather Service API (official gridpoint forecast)",
+   "url": "https://api.weather.gov",
+   "license": "Public domain (US Government)",
+   "retrieved_at": "2026-11-27T21:24:23Z"
+  },
+  {
+   "name": "Open-Meteo Elevation API (Copernicus GLO-90 DEM)",
+   "url": "https://api.open-meteo.com/v1/elevation",
+   "license": "CC BY 4.0 (Open-Meteo); Copernicus DEM GLO-90 © DLR/Airbus, ESA licence",
+   "retrieved_at": null
+  }
+ ],
+ "notes": "Last 90 days + 15 forecast days (show 7) per weather point. History: gridMET 4 km (precip, temps, RH, ET0) + ERA5-Land soil moisture & ERA5 low cloud (IDW from anchors); latest days filled from Open-Meteo forecast API past_days (see daily.source_by_date). Forecast days are model forecasts (is_forecast). Missing = null. See docs/weather_report.md."
+}

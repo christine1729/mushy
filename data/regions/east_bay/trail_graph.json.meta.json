@@ -1,0 +1,38 @@
+{
+  "dataset": "trail_graph:east_bay",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "retrieved_at": "2026-11-27T21:22:11Z"
+    },
+    {
+      "name": "EBRPD Roads and Trails (East Bay Regional Park District ArcGIS Online, layer 'Roads and Trails-by Access')",
+      "url": "https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/EBRPD_Roads_and_Trails/FeatureServer/13",
+      "license": "Public ArcGIS Online layer published by EBRPD; no explicit license stated (used for validation/attributes only)",
+      "retrieved_at": "2026-11-27T21:18:49Z"
+    },
+    {
+      "name": "USGS 3DEP DEM (east_bay_dem.tif, GIS agent)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "license": "Public domain (U.S. Government work, USGS)",
+      "retrieved_at": "2026-11-28T00:52:03Z"
+    },
+    {
+      "name": "Vegetation polygons (data/processed/vegetation/east_bay.parquet, GIS agent)",
+      "url": "",
+      "license": "see vegetation meta",
+      "retrieved_at": "2026-11-28T00:52:10Z"
+    },
+    {
+      "name": "Management units (data/processed/boundaries/east_bay.parquet, GIS agent)",
+      "url": "",
+      "license": "see boundaries meta",
+      "retrieved_at": "2026-11-28T00:52:20Z"
+    }
+  ],
+  "generated_at": "2026-11-28T00:52:20Z",
+  "record_count": 9860,
+  "notes": "7789 nodes, 9860 edges, 245 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (east_bay_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"east_bay.parquet\", \"enriched_at\": \"2026-11-28T00:52:20Z\"}"
+}

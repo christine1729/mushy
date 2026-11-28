@@ -1,0 +1,1274 @@
+{
+ "version": 1,
+ "generated_at": "2026-11-28T00:38:25+00:00",
+ "trees": [
+  {
+   "slug": "quercus_agrifolia",
+   "scientific_name": "Quercus agrifolia",
+   "names": {
+    "en": "coast live oak",
+    "zh": "海岸活栎（加州海岸常绿橡树）"
+   },
+   "inat_taxon_id": 47850,
+   "family": "Fagaceae",
+   "leaf": {
+    "en": "Evergreen, 2–7 cm, oval to roundish, strongly convex/cupped (domed upward) with spine-tipped teeth like holly, dark glossy green above. Key: tufts of tan hairs in the vein axils on the underside. Interior live oak (Q. wislizeni) has flat leaves without axil tufts; canyon live oak has flat leaves with golden-grey fuzz beneath.",
+    "zh": "常绿，长2–7厘米，卵形至近圆形，明显向上凸起呈杯状，叶缘具冬青般的刺齿，正面深绿有光泽。关键：叶背脉腋有黄褐色簇毛。内陆活栎（Q. wislizeni）叶片平展且无脉腋簇毛；峡谷活栎叶平，叶背有金灰色绒毛。"
+   },
+   "bark": {
+    "en": "Smooth and grey on young stems; thick, dark grey and broadly furrowed with age.",
+    "zh": "幼枝树皮光滑灰色；老树树皮厚、深灰色，有宽阔纵沟。"
+   },
+   "form": {
+    "en": "Broad, dome-shaped evergreen tree 10–25 m with massive, often sprawling or leaning limbs; acorns slender and pointed, maturing in one year in a thin-scaled cup.",
+    "zh": "宽阔圆顶状常绿乔木，高10–25米，枝干粗壮，常伸展或倾斜；橡实细长而尖，一年成熟，壳斗鳞片薄。"
+   },
+   "habitat": {
+    "en": "Coastal valleys, slopes and canyons below ~1000 m, Mendocino Co. south to Baja California; dominant tree of East Bay hill woodlands. Ectomycorrhizal; primary host of Cantharellus californicus and (introduced) Amanita phalloides.",
+    "zh": "海拔约1000米以下的沿海谷地、山坡和峡谷，自门多西诺县向南至下加利福尼亚；东湾山地林地的优势树种。外生菌根树种；加州鸡油菌和（外来的）毒鹅膏的主要宿主。"
+   },
+   "fungal_partners": [
+    "cantharellus-californicus",
+    "boletus-edulis-var-grandedulis",
+    "boletus-barrowsii",
+    "butyriboletus-querciregius",
+    "craterellus-calicornucopioides",
+    "lactarius-rubidus",
+    "lactarius-rufulus",
+    "hericium-erinaceus",
+    "hericium-coralloides",
+    "pleurotus-ostreatus",
+    "pleurotus-pulmonarius",
+    "laetiporus-gilbertsonii",
+    "amanita-calyptroderma",
+    "armillaria-mellea",
+    "amanita-phalloides",
+    "amanita-ocreata",
+    "omphalotus-olivascens",
+    "rubroboletus-eastwoodiae",
+    "suillellus-amygdalinus",
+    "hebeloma-crustuliniforme",
+    "xerocomellus-dryophilus"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Quercus_agrifolia_bark_Briones_reservoir.jpg/960px-Quercus_agrifolia_bark_Briones_reservoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Quercus_agrifolia_bark_Briones_reservoir.jpg/330px-Quercus_agrifolia_bark_Briones_reservoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_agrifolia_bark_Briones_reservoir.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Quercus_agrifolia_leaves_Briones_reservoir.jpg/960px-Quercus_agrifolia_leaves_Briones_reservoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Quercus_agrifolia_leaves_Briones_reservoir.jpg/330px-Quercus_agrifolia_leaves_Briones_reservoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_agrifolia_leaves_Briones_reservoir.jpg",
+     "part": "leaf"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Quercus_agrifolia_acorns.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Quercus_agrifolia_acorns.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "cc by-sa 2.5",
+     "attribution": "Curtis Clark, or Cal Poly Pomona. / Wikimedia Commons (CC BY-SA 2.5)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_agrifolia_acorns.jpg",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18734105/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/18734105/small.jpg",
+     "license": "cc-by-sa",
+     "attribution": "(c) Franco Folini, some rights reserved (CC BY-SA)",
+     "source_url": "https://www.inaturalist.org/photos/18734105",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629715055/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/629715055/small.jpg",
+     "license": "cc-by-nc-nd",
+     "attribution": "(c) Dagmar   Collins, some rights reserved (CC BY-NC-ND)",
+     "source_url": "https://www.inaturalist.org/photos/629715055",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "quercus_kelloggii",
+   "scientific_name": "Quercus kelloggii",
+   "names": {
+    "en": "California black oak",
+    "zh": "加州黑栎"
+   },
+   "inat_taxon_id": 49919,
+   "family": "Fagaceae",
+   "leaf": {
+    "en": "Deciduous, 10–20 cm, deeply lobed with 5–7 lobes each ending in bristle tips; glossy yellow-green above; turns yellow-brown in fall.",
+    "zh": "落叶，长10–20厘米，深裂为5–7个裂片，每个裂片末端有刚毛尖；正面亮黄绿色；秋季变黄褐。"
+   },
+   "bark": {
+    "en": "Dark grey to nearly black, divided into irregular plates on older trees.",
+    "zh": "深灰至近黑色，老树树皮裂成不规则块状。"
+   },
+   "form": {
+    "en": "Deciduous tree 10–25 m with a rounded crown; acorns take two years, held in a deep cup with loose, thin scales.",
+    "zh": "落叶乔木，高10–25米，树冠圆形；橡实两年成熟，壳斗深，鳞片薄而松散。"
+   },
+   "habitat": {
+    "en": "Foothill and montane mixed conifer–hardwood forests; local in the inner North Coast Ranges (e.g. inland Mendocino) and scattered in Marin/Sonoma. Ectomycorrhizal.",
+    "zh": "山麓和山地针阔混交林；在北海岸山脉内侧（如门多西诺内陆）局部分布，马林/索诺玛零星分布。外生菌根树种。"
+   },
+   "fungal_partners": [
+    "cantharellus-californicus",
+    "amanita-phalloides"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Quercus_kelloggii_bark_Briones_Preserve_1.jpg/960px-Quercus_kelloggii_bark_Briones_Preserve_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Quercus_kelloggii_bark_Briones_Preserve_1.jpg/330px-Quercus_kelloggii_bark_Briones_Preserve_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_kelloggii_bark_Briones_Preserve_1.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Quercus_kelloggii_leaves_Briones_Preserve_9.jpg/960px-Quercus_kelloggii_leaves_Briones_Preserve_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Quercus_kelloggii_leaves_Briones_Preserve_9.jpg/330px-Quercus_kelloggii_leaves_Briones_Preserve_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_kelloggii_leaves_Briones_Preserve_9.jpg",
+     "part": "leaf"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Quercus_kelloggii_acorns_Briones_Preserve_5.jpg/960px-Quercus_kelloggii_acorns_Briones_Preserve_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Quercus_kelloggii_acorns_Briones_Preserve_5.jpg/330px-Quercus_kelloggii_acorns_Briones_Preserve_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_kelloggii_acorns_Briones_Preserve_5.jpg",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Quercus_kelloggii_%28tree%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Quercus_kelloggii_%28tree%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "public domain",
+     "attribution": "Splarka at English Wikipedia / Wikimedia Commons (Public domain)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_kelloggii_(tree).jpg",
+     "part": "canopy"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25409011/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/25409011/small.jpeg",
+     "license": "cc0",
+     "attribution": "no rights reserved, uploaded by Anne Parsons",
+     "source_url": "https://www.inaturalist.org/photos/25409011",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159842592/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/159842592/small.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) co77, some rights reserved (CC BY-NC), uploaded by co77",
+     "source_url": "https://www.inaturalist.org/photos/159842592",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "quercus_chrysolepis",
+   "scientific_name": "Quercus chrysolepis",
+   "names": {
+    "en": "canyon live oak",
+    "zh": "峡谷活栎（金鳞栎）"
+   },
+   "inat_taxon_id": 51092,
+   "family": "Fagaceae",
+   "leaf": {
+    "en": "Evergreen, 2–8 cm, flat (not cupped); entire and spiny-toothed leaves on the same tree; underside with golden fuzz when young, becoming grey-white.",
+    "zh": "常绿，长2–8厘米，平展（不呈杯状）；同一株上同时有全缘叶和刺齿叶；叶背幼时有金色绒毛，后变灰白。"
+   },
+   "bark": {
+    "en": "Pale grey, smooth to finely scaly.",
+    "zh": "浅灰色，光滑至有细鳞片。"
+   },
+   "form": {
+    "en": "Tree or large shrub; acorn cup thick, turban-like and covered in golden fuzz (hence 'golden cup oak').",
+    "zh": "乔木或大灌木；壳斗厚，呈头巾状，覆盖金色绒毛（故称'金杯栎'）。"
+   },
+   "habitat": {
+    "en": "Steep canyons and rocky slopes in mixed evergreen forest; scattered in the East Bay and Marin, more common in the inner Coast Ranges. Ectomycorrhizal.",
+    "zh": "常绿混交林中的陡峭峡谷和岩坡；在东湾和马林零星分布，在海岸山脉内侧较常见。外生菌根树种。"
+   },
+   "fungal_partners": [],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Quercus_chrysolepis_leaves_%26_acorns_Mount_Diablo_11.jpg/960px-Quercus_chrysolepis_leaves_%26_acorns_Mount_Diablo_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Quercus_chrysolepis_leaves_%26_acorns_Mount_Diablo_11.jpg/330px-Quercus_chrysolepis_leaves_%26_acorns_Mount_Diablo_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_chrysolepis_leaves_%26_acorns_Mount_Diablo_11.jpg",
+     "part": "leaf"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Quercus_chrysolepis_acorns_Mount_Diablo_7.jpg/960px-Quercus_chrysolepis_acorns_Mount_Diablo_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Quercus_chrysolepis_acorns_Mount_Diablo_7.jpg/330px-Quercus_chrysolepis_acorns_Mount_Diablo_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_chrysolepis_acorns_Mount_Diablo_7.jpg",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230118105/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/230118105/small.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) edwardrooks, some rights reserved (CC BY-NC), uploaded by edwardrooks",
+     "source_url": "https://www.inaturalist.org/photos/230118105",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186973328/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/186973328/small.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC), uploaded by Eric Cleveland",
+     "source_url": "https://www.inaturalist.org/photos/186973328",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "quercus_garryana",
+   "scientific_name": "Quercus garryana",
+   "names": {
+    "en": "Oregon white oak",
+    "zh": "俄勒冈白栎"
+   },
+   "inat_taxon_id": 68632,
+   "family": "Fagaceae",
+   "leaf": {
+    "en": "Deciduous, 5–15 cm, deeply cut into rounded (not bristle-tipped) lobes; dark glossy green above, paler and fuzzy beneath.",
+    "zh": "落叶，长5–15厘米，深裂为圆钝（无刚毛尖）的裂片；正面深绿有光泽，背面较浅有绒毛。"
+   },
+   "bark": {
+    "en": "Light grey, scaly to shallowly furrowed.",
+    "zh": "浅灰色，鳞片状至浅纵裂。"
+   },
+   "form": {
+    "en": "Deciduous tree to ~20 m with a broad crown; acorns maturing in one year in a shallow cup.",
+    "zh": "落叶乔木，高可达约20米，树冠宽阔；橡实一年成熟，壳斗浅。"
+   },
+   "habitat": {
+    "en": "Oak woodland and prairie edges of the North Coast Ranges (Marin and Sonoma northward). Ectomycorrhizal; a host of Butyriboletus querciregius.",
+    "zh": "北海岸山脉（马林和索诺玛以北）的橡树林地和草原边缘。外生菌根树种；Butyriboletus querciregius 的宿主之一。"
+   },
+   "fungal_partners": [
+    "butyriboletus-querciregius"
+   ],
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/736671410/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/736671410/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Milli Vedder, some rights reserved (CC BY-NC), uploaded by Milli Vedder",
+     "source_url": "https://www.inaturalist.org/photos/736671410",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321991481/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/321991481/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) morninglight, some rights reserved (CC BY-NC)",
+     "source_url": "https://www.inaturalist.org/photos/321991481",
+     "part": "general"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Quercus_garryana_1_%28brewbooks%29.jpg/960px-Quercus_garryana_1_%28brewbooks%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Quercus_garryana_1_%28brewbooks%29.jpg/330px-Quercus_garryana_1_%28brewbooks%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 2.0",
+     "attribution": "J Brew / Wikimedia Commons (CC BY-SA 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_garryana_1_(brewbooks).jpg",
+     "part": "general"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Quercus_garryana_01039.JPG/960px-Quercus_garryana_01039.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Quercus_garryana_01039.JPG/330px-Quercus_garryana_01039.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.5",
+     "attribution": "unknown / Wikimedia Commons (CC BY 2.5)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_garryana_01039.JPG",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "notholithocarpus_densiflorus",
+   "scientific_name": "Notholithocarpus densiflorus",
+   "names": {
+    "en": "tanoak (tanbark oak)",
+    "zh": "密花石栎（坦栎）"
+   },
+   "inat_taxon_id": 69823,
+   "family": "Fagaceae",
+   "leaf": {
+    "en": "Evergreen, leathery, 6–12 cm, oblong, with regularly toothed margins and straight, prominent parallel lateral veins; young leaves densely rusty- or whitish-woolly beneath, becoming smoother and bluish-grey with age.",
+    "zh": "常绿，革质，长6–12厘米，长圆形，叶缘具规则锯齿，侧脉直而明显、平行排列；嫩叶叶背密被锈色或白色绒毛，老叶渐光滑呈蓝灰色。"
+   },
+   "bark": {
+    "en": "Grey-brown, smooth on young trees, becoming fissured into squarish plates; historically stripped for tannin.",
+    "zh": "灰褐色，幼树光滑，老后裂成方块；历史上曾被剥皮提取单宁。"
+   },
+   "form": {
+    "en": "Tree 15–40 m in forest, often multi-stemmed from sprouts; erect chestnut-like flower catkins; acorns in shallow cups with spreading, bristly scales. Heavily affected by sudden oak death (Phytophthora ramorum).",
+    "zh": "林中乔木高15–40米，常由萌蘖形成多干；直立的栗状花序；橡实生于浅壳斗中，鳞片外展有刺毛。受栎树猝死病（Phytophthora ramorum）严重影响。"
+   },
+   "habitat": {
+    "en": "Mixed evergreen and redwood/Douglas-fir forests of the coast ranges, Santa Cruz Mtns north to SW Oregon; abundant at Salt Point and JDSF. Ectomycorrhizal; key host of Boletus regineus, matsutake and many chanterelle-forest fungi.",
+    "zh": "海岸山脉的常绿混交林及红杉/花旗松林，自圣克鲁兹山向北至俄勒冈西南；在盐角和 JDSF 很丰富。外生菌根树种；女王牛肝菌、松茸及许多鸡油菌林真菌的关键宿主。"
+   },
+   "fungal_partners": [
+    "cantharellus-californicus",
+    "boletus-regineus",
+    "craterellus-calicornucopioides",
+    "hydnum-oregonense",
+    "lactarius-rubidus",
+    "tricholoma-murrillianum",
+    "hericium-erinaceus",
+    "amanita-calyptroderma",
+    "armillaria-mellea",
+    "russula-cremoricolor"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Notholithocarpus_densiflorus_bark_Nisene_Marks_8.jpg/960px-Notholithocarpus_densiflorus_bark_Nisene_Marks_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Notholithocarpus_densiflorus_bark_Nisene_Marks_8.jpg/330px-Notholithocarpus_densiflorus_bark_Nisene_Marks_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Notholithocarpus_densiflorus_bark_Nisene_Marks_8.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Notholithocarpus_densiflorus_leaflitter_Nisene_Marks_5.jpg/960px-Notholithocarpus_densiflorus_leaflitter_Nisene_Marks_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Notholithocarpus_densiflorus_leaflitter_Nisene_Marks_5.jpg/330px-Notholithocarpus_densiflorus_leaflitter_Nisene_Marks_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Notholithocarpus_densiflorus_leaflitter_Nisene_Marks_5.jpg",
+     "part": "leaf"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Notholithocarpus_densiflorus_acorn_and_acorn_cups.jpg/960px-Notholithocarpus_densiflorus_acorn_and_acorn_cups.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Notholithocarpus_densiflorus_acorn_and_acorn_cups.jpg/330px-Notholithocarpus_densiflorus_acorn_and_acorn_cups.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.0",
+     "attribution": "Andy Blackledge / Wikimedia Commons (CC BY 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Notholithocarpus_densiflorus_acorn_and_acorn_cups.jpg",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624273002/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/624273002/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Alli, some rights reserved (CC BY-NC), uploaded by Alli",
+     "source_url": "https://www.inaturalist.org/photos/624273002",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459773158/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/459773158/small.jpg",
+     "license": "cc-by",
+     "attribution": "(c) Skyler K, some rights reserved (CC BY), uploaded by Skyler K",
+     "source_url": "https://www.inaturalist.org/photos/459773158",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "pinus_muricata",
+   "scientific_name": "Pinus muricata",
+   "names": {
+    "en": "Bishop pine",
+    "zh": "主教松（糙果松）"
+   },
+   "inat_taxon_id": 54130,
+   "family": "Pinaceae",
+   "leaf": {
+    "en": "Needles in bundles of TWO, 7–15 cm, stiff, dark to yellow-green. (Monterey pine has three; shore pine has two but much shorter, twisted needles.)",
+    "zh": "针叶每束两根，长7–15厘米，硬直，深绿至黄绿色。（辐射松每束三根；海岸松每束两根但更短、扭曲。）"
+   },
+   "bark": {
+    "en": "Thick, dark grey-brown, deeply furrowed into long plates.",
+    "zh": "厚，深灰褐色，深裂成长条块状。"
+   },
+   "form": {
+    "en": "Tree 15–25 m with a rounded to irregular crown; cones 5–9 cm, asymmetric, the outer scales armed with sharp prickles; cones serotinous, staying closed in clusters on the branches for many years until fire.",
+    "zh": "乔木高15–25米，树冠圆形至不规则；球果长5–9厘米，不对称，外侧鳞片有尖刺；球果迟开，多年成簇闭合挂在枝上，直到火灾后开裂。"
+   },
+   "habitat": {
+    "en": "Discontinuous coastal stands from Humboldt Co. to Baja: Inverness Ridge (Point Reyes; regenerated after the 1995 Vision Fire), Salt Point, Mendocino coast and pygmy-forest margins. Ectomycorrhizal; prime porcini and rainbow chanterelle host.",
+    "zh": "从洪堡县到下加利福尼亚的间断性沿海林分：Inverness 山脊（雷耶斯角；1995年 Vision 火灾后再生）、盐角、门多西诺海岸及矮林边缘。外生菌根树种；美味牛肝菌和彩虹鸡油菌的首要宿主。"
+   },
+   "fungal_partners": [
+    "cantharellus-roseocanus",
+    "boletus-edulis-var-grandedulis",
+    "hydnum-oregonense",
+    "hydnum-washingtonianum",
+    "tricholoma-murrillianum",
+    "hypomyces-lactifluorum",
+    "russula-brevipes",
+    "sparassis-radicata",
+    "amanita-smithiana",
+    "amanita-muscaria-var-flavivolvata",
+    "amanita-pantherinoides",
+    "paxillus-involutus"
+   ],
+   "photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pinus_muricata_bark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pinus_muricata_bark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "cc by-sa 3.0",
+     "attribution": "Cyrillic at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_muricata_bark.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Pinus_muricata_cones_Mendocino.jpg/960px-Pinus_muricata_cones_Mendocino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Pinus_muricata_cones_Mendocino.jpg/330px-Pinus_muricata_cones_Mendocino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.0",
+     "attribution": "Art Poskanzer on Flickr / Wikimedia Commons (CC BY 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_muricata_cones_Mendocino.jpg",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pinus_muricata_twisted_tree_Mendocino.jpg/960px-Pinus_muricata_twisted_tree_Mendocino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pinus_muricata_twisted_tree_Mendocino.jpg/330px-Pinus_muricata_twisted_tree_Mendocino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.0",
+     "attribution": "Art Poskanzer from Berkeley, USA / Wikimedia Commons (CC BY 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_muricata_twisted_tree_Mendocino.jpg",
+     "part": "canopy"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pinus_muricata_forest_Mendocino.jpg/960px-Pinus_muricata_forest_Mendocino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pinus_muricata_forest_Mendocino.jpg/330px-Pinus_muricata_forest_Mendocino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.0",
+     "attribution": "Art Poskanzer from Berkeley, USA / Wikimedia Commons (CC BY 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_muricata_forest_Mendocino.jpg",
+     "part": "habitat"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628525582/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/628525582/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Christopher J. Earle, some rights reserved (CC BY-NC), uploaded by Christopher J. Earle",
+     "source_url": "https://www.inaturalist.org/photos/628525582",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3997883/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/3997883/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Cathleen, some rights reserved (CC BY-NC), uploaded by Cathleen",
+     "source_url": "https://www.inaturalist.org/photos/3997883",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "pinus_radiata",
+   "scientific_name": "Pinus radiata",
+   "names": {
+    "en": "Monterey pine",
+    "zh": "辐射松（蒙特雷松）"
+   },
+   "inat_taxon_id": 53421,
+   "family": "Pinaceae",
+   "leaf": {
+    "en": "Needles in bundles of THREE (occasionally two), 10–15 cm, slender, bright green.",
+    "zh": "针叶每束三根（偶为两根），长10–15厘米，细长，亮绿色。"
+   },
+   "bark": {
+    "en": "Dark grey to black, thick and deeply furrowed on old trees.",
+    "zh": "深灰至黑色，老树树皮厚且深裂。"
+   },
+   "form": {
+    "en": "Fast-growing tree 15–30 m; cones 7–15 cm, strongly lopsided at the base, closed for years, in whorls along branches.",
+    "zh": "速生乔木，高15–30米；球果长7–15厘米，基部明显歪斜，多年闭合，轮生于枝上。"
+   },
+   "habitat": {
+    "en": "Native only at Año Nuevo, Monterey and Cambria (plus two Mexican islands) but widely planted, including East Bay parks and around Point Reyes. Ectomycorrhizal; porcini, Suillus pungens, Amanita muscaria.",
+    "zh": "原生仅限于 Año Nuevo、蒙特雷和坎布里亚（以及墨西哥两个岛屿），但广泛栽培，包括东湾公园和雷耶斯角周边。外生菌根树种；伴生美味牛肝菌、Suillus pungens、毒蝇鹅膏。"
+   },
+   "fungal_partners": [
+    "boletus-edulis-var-grandedulis",
+    "russula-brevipes",
+    "sparassis-radicata",
+    "amanita-smithiana",
+    "amanita-muscaria-var-flavivolvata",
+    "amanita-pantherinoides",
+    "paxillus-involutus",
+    "pseudosperma-sororium",
+    "hebeloma-crustuliniforme",
+    "suillus-pungens",
+    "suillus-fuscotomentosus"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pinus_radiata_leaves.JPG/960px-Pinus_radiata_leaves.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pinus_radiata_leaves.JPG/330px-Pinus_radiata_leaves.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 3.0",
+     "attribution": "unknown / Wikimedia Commons (CC BY-SA 3.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_leaves.JPG",
+     "part": "leaf"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pinus_radiata_cones_Emeryville_Marina_Park.jpg/960px-Pinus_radiata_cones_Emeryville_Marina_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pinus_radiata_cones_Emeryville_Marina_Park.jpg/330px-Pinus_radiata_cones_Emeryville_Marina_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_cones_Emeryville_Marina_Park.jpg",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Pinus_radiata_in_Golden_Valley_Tree_Park%2C_May_2022_02.jpg/960px-Pinus_radiata_in_Golden_Valley_Tree_Park%2C_May_2022_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Pinus_radiata_in_Golden_Valley_Tree_Park%2C_May_2022_02.jpg/330px-Pinus_radiata_in_Golden_Valley_Tree_Park%2C_May_2022_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 4.0",
+     "attribution": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_in_Golden_Valley_Tree_Park,_May_2022_02.jpg",
+     "part": "canopy"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Pinus_radiata_forest_Point_Lobos.jpg/960px-Pinus_radiata_forest_Point_Lobos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Pinus_radiata_forest_Point_Lobos.jpg/330px-Pinus_radiata_forest_Point_Lobos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 2.0",
+     "attribution": "David Baron from Palo Alto, California, USA / Wikimedia Commons (CC BY-SA 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_forest_Point_Lobos.jpg",
+     "part": "habitat"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168316058/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/168316058/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Jeff Bisbee, some rights reserved (CC BY-NC), uploaded by Jeff Bisbee",
+     "source_url": "https://www.inaturalist.org/photos/168316058",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12632869/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/12632869/small.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Ari Boehm, some rights reserved (CC BY-NC), uploaded by Ari Boehm",
+     "source_url": "https://www.inaturalist.org/photos/12632869",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "pinus_contorta",
+   "scientific_name": "Pinus contorta",
+   "names": {
+    "en": "shore pine / Bolander pine (lodgepole pine)",
+    "zh": "扭叶松（海岸松/波兰德松）"
+   },
+   "inat_taxon_id": 48934,
+   "family": "Pinaceae",
+   "leaf": {
+    "en": "Needles in bundles of TWO, short (2–6 cm), often twisted, dense on the twigs.",
+    "zh": "针叶每束两根，较短（2–6厘米），常扭曲，密生于小枝上。"
+   },
+   "bark": {
+    "en": "Thin, dark, scaly to finely furrowed.",
+    "zh": "薄，深色，鳞片状至细纵裂。"
+   },
+   "form": {
+    "en": "Small, often contorted tree (shore pine, subsp. contorta) or a dwarf shrubby tree on hardpan soils (Bolander pine, subsp. bolanderi, Mendocino pygmy forest); cones small, 3–5 cm, often prickly and persistent.",
+    "zh": "小乔木，常扭曲（海岸松，subsp. contorta），或在硬磐土上呈矮小灌木状（波兰德松，subsp. bolanderi，门多西诺矮林）；球果小，长3–5厘米，常有刺且宿存。"
+   },
+   "habitat": {
+    "en": "Coastal bluffs, dunes and the Mendocino pygmy forest (podzolized marine terraces). Ectomycorrhizal.",
+    "zh": "沿海悬崖、沙丘及门多西诺矮林（灰化的海成阶地）。外生菌根树种。"
+   },
+   "fungal_partners": [
+    "cantharellus-roseocanus",
+    "boletus-edulis-var-grandedulis",
+    "tricholoma-murrillianum",
+    "amanita-aprica"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Bison_rub_on_Pinus_contorta_trunk%2C_Grand_Teton_NP.jpg/960px-Bison_rub_on_Pinus_contorta_trunk%2C_Grand_Teton_NP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Bison_rub_on_Pinus_contorta_trunk%2C_Grand_Teton_NP.jpg/330px-Bison_rub_on_Pinus_contorta_trunk%2C_Grand_Teton_NP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 3.0",
+     "attribution": "Squidocto / Wikimedia Commons (CC BY-SA 3.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bison_rub_on_Pinus_contorta_trunk,_Grand_Teton_NP.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pinus_contorta_latifolia_foliage.JPG/960px-Pinus_contorta_latifolia_foliage.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pinus_contorta_latifolia_foliage.JPG/330px-Pinus_contorta_latifolia_foliage.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 3.0",
+     "attribution": "Crusier / Wikimedia Commons (CC BY-SA 3.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_contorta_latifolia_foliage.JPG",
+     "part": "leaf"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Pinus_contorta_%28pollen_cones%29_-_Flickr_-_S._Rae.jpg/960px-Pinus_contorta_%28pollen_cones%29_-_Flickr_-_S._Rae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Pinus_contorta_%28pollen_cones%29_-_Flickr_-_S._Rae.jpg/330px-Pinus_contorta_%28pollen_cones%29_-_Flickr_-_S._Rae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.0",
+     "attribution": "S. Rae from Scotland, UK / Wikimedia Commons (CC BY 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_contorta_(pollen_cones)_-_Flickr_-_S._Rae.jpg",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pinus_contorta_tree_%2801%29.jpg/960px-Pinus_contorta_tree_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pinus_contorta_tree_%2801%29.jpg/330px-Pinus_contorta_tree_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Aaron Liston / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_contorta_tree_(01).jpg",
+     "part": "canopy"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pinus_contorta_branch%2C_Uinta_National_Forest.jpg/960px-Pinus_contorta_branch%2C_Uinta_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pinus_contorta_branch%2C_Uinta_National_Forest.jpg/330px-Pinus_contorta_branch%2C_Uinta_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 4.0",
+     "attribution": "Miguel del Fuego / Wikimedia Commons (CC BY-SA 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_contorta_branch,_Uinta_National_Forest.jpg",
+     "part": "habitat"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45880976/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/45880976/small.jpeg",
+     "license": "cc-by",
+     "attribution": "(c) Alison Northup, some rights reserved (CC BY), uploaded by Alison Northup",
+     "source_url": "https://www.inaturalist.org/photos/45880976",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "pseudotsuga_menziesii",
+   "scientific_name": "Pseudotsuga menziesii",
+   "names": {
+    "en": "Douglas-fir",
+    "zh": "花旗松（北美黄杉）"
+   },
+   "inat_taxon_id": 48256,
+   "family": "Pinaceae",
+   "leaf": {
+    "en": "Single flat, soft needles 2–3 cm, spreading all around the twig, with two pale bands beneath; buds sharp-pointed, shiny red-brown (unlike true firs' blunt resinous buds).",
+    "zh": "单生扁平柔软的针叶，长2–3厘米，环绕小枝伸展，背面有两条浅色带；芽尖锐，有光泽的红褐色（不同于冷杉属钝而多脂的芽）。"
+   },
+   "bark": {
+    "en": "Smooth with resin blisters when young; on old trees very thick (to 30 cm), corky, deeply furrowed, red-brown inside the furrows.",
+    "zh": "幼时光滑并有树脂泡；老树树皮极厚（可达30厘米），木栓质，深纵裂，裂缝内呈红褐色。"
+   },
+   "form": {
+    "en": "Tall conifer 30–70+ m; pendant cones 5–10 cm with distinctive three-pointed bracts sticking out between the scales ('mouse tails/hind legs').",
+    "zh": "高大针叶树，高30–70米以上；下垂球果长5–10厘米，鳞片间伸出独特的三叉苞鳞（'老鼠尾巴/后腿'）。"
+   },
+   "habitat": {
+    "en": "Dominant or co-dominant on Inverness Ridge, Salt Point ridges and throughout JDSF, mixed with redwood and tanoak. Ectomycorrhizal with a huge fungal community (chanterelles, Suillus caerulescens/lakei, Russula xerampelina…).",
+    "zh": "在 Inverness 山脊、盐角山脊和整个 JDSF 中为优势或共优势树种，与红杉和石栎混生。外生菌根树种，伴生真菌群落极为丰富（鸡油菌、Suillus caerulescens/lakei、Russula xerampelina 等）。"
+   },
+   "fungal_partners": [
+    "cantharellus-formosus",
+    "cantharellus-subalbidus",
+    "cantharellus-cascadensis",
+    "boletus-fibrillosus",
+    "butyriboletus-autumniregius",
+    "craterellus-tubaeformis",
+    "hydnum-oregonense",
+    "hydnum-washingtonianum",
+    "lactarius-rubidus",
+    "hypomyces-lactifluorum",
+    "russula-brevipes",
+    "russula-xerampelina",
+    "hericium-abietis",
+    "sparassis-radicata",
+    "gomphus-clavatus",
+    "amanita-calyptroderma",
+    "amanita-smithiana",
+    "amanita-muscaria-var-flavivolvata",
+    "amanita-aprica",
+    "turbinellus-floccosus",
+    "ramaria-araiospora",
+    "suillus-caerulescens",
+    "suillus-lakei",
+    "xerocomellus-atropurpureus"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pseudotsuga_menziesii_bark_Rog%C3%B3w.jpg/960px-Pseudotsuga_menziesii_bark_Rog%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pseudotsuga_menziesii_bark_Rog%C3%B3w.jpg/330px-Pseudotsuga_menziesii_bark_Rog%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 3.0",
+     "attribution": "Crusier / Wikimedia Commons (CC BY-SA 3.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pseudotsuga_menziesii_bark_Rog%C3%B3w.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Pseudotsuga_menziesii_var._glauca_young_female_cone_-_Keila.jpg/960px-Pseudotsuga_menziesii_var._glauca_young_female_cone_-_Keila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Pseudotsuga_menziesii_var._glauca_young_female_cone_-_Keila.jpg/330px-Pseudotsuga_menziesii_var._glauca_young_female_cone_-_Keila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 4.0",
+     "attribution": "Ivar Leidus / Wikimedia Commons (CC BY-SA 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pseudotsuga_menziesii_var._glauca_young_female_cone_-_Keila.jpg",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5394566/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/5394566/small.jpeg",
+     "license": "cc-by-nc-nd",
+     "attribution": "(c) judith holm, some rights reserved (CC BY-NC-ND), uploaded by judith holm",
+     "source_url": "https://www.inaturalist.org/photos/5394566",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140217013/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/140217013/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Tracy S., some rights reserved (CC BY-NC), uploaded by Tracy S.",
+     "source_url": "https://www.inaturalist.org/photos/140217013",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "sequoia_sempervirens",
+   "scientific_name": "Sequoia sempervirens",
+   "names": {
+    "en": "coast redwood",
+    "zh": "北美红杉（海岸红杉）"
+   },
+   "inat_taxon_id": 47372,
+   "family": "Cupressaceae",
+   "leaf": {
+    "en": "Flat needles 1–2.5 cm in two flat rows on shaded shoots (pale bands beneath); short, scale-like, appressed leaves on sunlit upper shoots.",
+    "zh": "遮荫枝上为扁平针叶，长1–2.5厘米，排成两列（背面有浅色带）；向阳上部枝条为短小、紧贴的鳞片状叶。"
+   },
+   "bark": {
+    "en": "Very thick, soft, fibrous, red-brown, deeply furrowed; fire resistant.",
+    "zh": "极厚、柔软、纤维质，红褐色，深纵裂；耐火。"
+   },
+   "form": {
+    "en": "The tallest tree on Earth (to >110 m); small cones 1.5–3 cm; resprouts from the base, forming 'fairy rings' of second-growth trunks.",
+    "zh": "地球上最高的树（可超过110米）；球果小，1.5–3厘米；可从基部萌蘖，形成次生树干组成的'仙女环'。"
+   },
+   "habitat": {
+    "en": "Fog belt of the coast from Big Sur to SW Oregon; Redwood Regional Park (East Bay), Muir Woods/Samuel P. Taylor, Salt Point and the JDSF second-growth forest. Arbuscular-mycorrhizal (not an ectomycorrhizal host): fungi 'under redwood' are usually partnered with co-occurring Douglas-fir, tanoak or madrone, or are saprotrophs.",
+    "zh": "从大苏尔到俄勒冈西南的沿海雾带；东湾 Redwood 地区公园、缪尔森林/Samuel P. Taylor、盐角和 JDSF 次生林。丛枝菌根树种（不是外生菌根宿主）：'红杉下'的真菌通常是与共生的花旗松、石栎或马德罗形成菌根，或者是腐生菌。"
+   },
+   "fungal_partners": [],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Sequoia_sempervirens_bark_-_Flickr_-_brewbooks.jpg/960px-Sequoia_sempervirens_bark_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Sequoia_sempervirens_bark_-_Flickr_-_brewbooks.jpg/330px-Sequoia_sempervirens_bark_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 2.0",
+     "attribution": "brewbooks from near Seattle, USA / Wikimedia Commons (CC BY-SA 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_bark_-_Flickr_-_brewbooks.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Starr-110105-9960-Sequoia_sempervirens-leaves-Polipoli-Maui_%2824953635952%29.jpg/960px-Starr-110105-9960-Sequoia_sempervirens-leaves-Polipoli-Maui_%2824953635952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Starr-110105-9960-Sequoia_sempervirens-leaves-Polipoli-Maui_%2824953635952%29.jpg/330px-Starr-110105-9960-Sequoia_sempervirens-leaves-Polipoli-Maui_%2824953635952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 3.0 us",
+     "attribution": "Forest and Kim Starr / Wikimedia Commons (CC BY 3.0 us)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Starr-110105-9960-Sequoia_sempervirens-leaves-Polipoli-Maui_(24953635952).jpg",
+     "part": "leaf"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Petrified_Sequoia_sempervirens-_Calistoga_Petrified_Forest.jpg/960px-Petrified_Sequoia_sempervirens-_Calistoga_Petrified_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Petrified_Sequoia_sempervirens-_Calistoga_Petrified_Forest.jpg/330px-Petrified_Sequoia_sempervirens-_Calistoga_Petrified_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.0",
+     "attribution": "James St. John / Wikimedia Commons (CC BY 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Petrified_Sequoia_sempervirens-_Calistoga_Petrified_Forest.jpg",
+     "part": "habitat"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140633325/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/140633325/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) kaylamarie7718, some rights reserved (CC BY-NC)",
+     "source_url": "https://www.inaturalist.org/photos/140633325",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567508/large.JPG",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/567508/small.JPG",
+     "license": "cc-by-nc",
+     "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy",
+     "source_url": "https://www.inaturalist.org/photos/567508",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "tsuga_heterophylla",
+   "scientific_name": "Tsuga heterophylla",
+   "names": {
+    "en": "western hemlock",
+    "zh": "异叶铁杉"
+   },
+   "inat_taxon_id": 48254,
+   "family": "Pinaceae",
+   "leaf": {
+    "en": "Short flat needles (0.5–2 cm) of noticeably unequal lengths on the same twig, blunt, with two white bands beneath, on tiny stalks; foliage in flat lacy sprays.",
+    "zh": "短而扁平的针叶（0.5–2厘米），同一小枝上长短明显不一，钝头，背面有两条白带，具极短叶柄；枝叶呈扁平蕾丝状。"
+   },
+   "bark": {
+    "en": "Thin, reddish-brown to grey, scaly then furrowed.",
+    "zh": "薄，红褐至灰色，先鳞片状后纵裂。"
+   },
+   "form": {
+    "en": "Shade-tolerant conifer with a characteristic drooping leader and pendulous branch tips; small cones 1.5–2.5 cm.",
+    "zh": "耐荫针叶树，顶梢特征性下垂，枝梢下垂；球果小，1.5–2.5厘米。"
+   },
+   "habitat": {
+    "en": "Moist coastal forests at the southern end of its range: present in Mendocino (JDSF) and local southward toward Sonoma; absent from the East Bay. Ectomycorrhizal (C. formosus, C. cascadensis, Ramaria spp.).",
+    "zh": "处于分布区南端的潮湿沿海森林：见于门多西诺（JDSF），向南至索诺玛局部分布；东湾没有。外生菌根树种（C. formosus、C. cascadensis、Ramaria 属）。"
+   },
+   "fungal_partners": [
+    "cantharellus-formosus",
+    "cantharellus-roseocanus",
+    "cantharellus-cascadensis",
+    "boletus-fibrillosus",
+    "craterellus-tubaeformis",
+    "hydnum-oregonense",
+    "hericium-abietis",
+    "gomphus-clavatus",
+    "turbinellus-floccosus",
+    "ramaria-araiospora"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tsuga_heterophylla_cones_Rog%C3%B3w.JPG/960px-Tsuga_heterophylla_cones_Rog%C3%B3w.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tsuga_heterophylla_cones_Rog%C3%B3w.JPG/330px-Tsuga_heterophylla_cones_Rog%C3%B3w.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 3.0",
+     "attribution": "Crusier / Wikimedia Commons (CC BY-SA 3.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tsuga_heterophylla_cones_Rog%C3%B3w.JPG",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tsuga_heterophylla_forest.jpg/960px-Tsuga_heterophylla_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tsuga_heterophylla_forest.jpg/330px-Tsuga_heterophylla_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.0",
+     "attribution": "Willow&Monk at Flickr / Wikimedia Commons (CC BY 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tsuga_heterophylla_forest.jpg",
+     "part": "habitat"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586130170/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/586130170/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) FreckLes, some rights reserved (CC BY-NC), uploaded by FreckLes",
+     "source_url": "https://www.inaturalist.org/photos/586130170",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204565891/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/204565891/small.jpeg",
+     "license": "cc-by",
+     "attribution": "(c) Dominic Gentilcore, some rights reserved (CC BY), uploaded by Dominic Gentilcore",
+     "source_url": "https://www.inaturalist.org/photos/204565891",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "arbutus_menziesii",
+   "scientific_name": "Arbutus menziesii",
+   "names": {
+    "en": "Pacific madrone",
+    "zh": "太平洋浆果鹃（马德罗）"
+   },
+   "inat_taxon_id": 51046,
+   "family": "Ericaceae",
+   "leaf": {
+    "en": "Evergreen, 7–15 cm, oval, thick, glossy dark green above and whitish beneath, finely toothed or entire.",
+    "zh": "常绿，长7–15厘米，卵形，厚，正面深绿有光泽，背面发白，叶缘有细齿或全缘。"
+   },
+   "bark": {
+    "en": "Unmistakable: smooth, red-orange to cinnamon, peeling in thin curls to reveal greenish-yellow new bark; older trunk bases rough and dark.",
+    "zh": "不会认错：光滑，红橙至肉桂色，薄片卷曲剥落，露出黄绿色新皮；老树干基部粗糙发暗。"
+   },
+   "form": {
+    "en": "Tree 10–30 m, often leaning toward light; clusters of white urn-shaped flowers and red-orange berries.",
+    "zh": "乔木高10–30米，常向光倾斜；白色坛状花成簇，果为红橙色浆果。"
+   },
+   "habitat": {
+    "en": "Mixed evergreen forest on well-drained slopes and ridges in all four regions. Forms arbutoid mycorrhizas with many ectomycorrhizal fungi (Boletus regineus, Leccinum manzanitae, black trumpets, hedgehogs).",
+    "zh": "四个区域排水良好的山坡和山脊上的常绿混交林中都有。与许多外生菌根真菌形成浆果鹃类菌根（女王牛肝菌、Leccinum manzanitae、黑喇叭菌、齿菌）。"
+   },
+   "fungal_partners": [
+    "cantharellus-californicus",
+    "cantharellus-subalbidus",
+    "boletus-regineus",
+    "craterellus-calicornucopioides",
+    "hydnum-oregonense",
+    "tricholoma-murrillianum",
+    "amanita-calyptroderma",
+    "suillellus-amygdalinus",
+    "leccinum-manzanitae"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Arbutus_menziesii_Bark_Huckleberry_Preserve_CA_1.jpg/960px-Arbutus_menziesii_Bark_Huckleberry_Preserve_CA_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Arbutus_menziesii_Bark_Huckleberry_Preserve_CA_1.jpg/330px-Arbutus_menziesii_Bark_Huckleberry_Preserve_CA_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii_Bark_Huckleberry_Preserve_CA_1.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Arbutus_menziesii_%28Pacific_madrone_tree%29_%28near_Calistoga%2C_California%2C_USA%29_3_%2849095165637%29.jpg/960px-Arbutus_menziesii_%28Pacific_madrone_tree%29_%28near_Calistoga%2C_California%2C_USA%29_3_%2849095165637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Arbutus_menziesii_%28Pacific_madrone_tree%29_%28near_Calistoga%2C_California%2C_USA%29_3_%2849095165637%29.jpg/330px-Arbutus_menziesii_%28Pacific_madrone_tree%29_%28near_Calistoga%2C_California%2C_USA%29_3_%2849095165637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.0",
+     "attribution": "James St. John / Wikimedia Commons (CC BY 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii_(Pacific_madrone_tree)_(near_Calistoga,_California,_USA)_3_(49095165637).jpg",
+     "part": "canopy"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8268086/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/8268086/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Dee Warenycia, some rights reserved (CC BY-NC)",
+     "source_url": "https://www.inaturalist.org/photos/8268086",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414746939/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/414746939/small.jpeg",
+     "license": "cc-by",
+     "attribution": "(c) J Straka, some rights reserved (CC BY), uploaded by J Straka",
+     "source_url": "https://www.inaturalist.org/photos/414746939",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "umbellularia_californica",
+   "scientific_name": "Umbellularia californica",
+   "names": {
+    "en": "California bay laurel",
+    "zh": "加州月桂"
+   },
+   "inat_taxon_id": 48807,
+   "family": "Lauraceae",
+   "leaf": {
+    "en": "Evergreen, lance-shaped, 3–10 cm, smooth-edged, glossy; intensely pungent, peppery-camphor smell when crushed (the quickest field test).",
+    "zh": "常绿，披针形，长3–10厘米，全缘有光泽；揉碎后散发强烈刺鼻的胡椒樟脑味（最快的野外鉴别方法）。"
+   },
+   "bark": {
+    "en": "Grey-green and smooth, becoming thin and scaly on old trunks.",
+    "zh": "灰绿色光滑，老树干上变薄并呈鳞片状。"
+   },
+   "form": {
+    "en": "Tree 10–30 m or multi-trunked shrub; round olive-like fruits.",
+    "zh": "乔木高10–30米，或多干灌木状；果圆形似橄榄。"
+   },
+   "habitat": {
+    "en": "Canyons, riparian corridors and mixed oak–bay woodland throughout the regions; sporulating host of Phytophthora ramorum. Lauraceae are arbuscular-mycorrhizal, so bay is not expected to be a true ectomycorrhizal partner; chanterelles found 'under bay' are most likely tied to nearby oaks.",
+    "zh": "各区域的峡谷、河岸廊道和橡树–月桂混生林中都有；是 Phytophthora ramorum 的产孢宿主。樟科为丛枝菌根植物，因此月桂不应是真正的外生菌根伙伴；'月桂下'找到的鸡油菌很可能与附近的橡树相连。"
+   },
+   "fungal_partners": [],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Umbellularia_californica_trunk_and_bark_Briones_Preserve_6.jpg/960px-Umbellularia_californica_trunk_and_bark_Briones_Preserve_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Umbellularia_californica_trunk_and_bark_Briones_Preserve_6.jpg/330px-Umbellularia_californica_trunk_and_bark_Briones_Preserve_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Umbellularia_californica_trunk_and_bark_Briones_Preserve_6.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Umbellularia_californica_leaves.jpg/960px-Umbellularia_californica_leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Umbellularia_californica_leaves.jpg/330px-Umbellularia_californica_leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by-sa 4.0",
+     "attribution": "Benny White / Wikimedia Commons (CC BY-SA 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Umbellularia_californica_leaves.jpg",
+     "part": "leaf"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Umbellularia_californica_fruit_Sibley_Volcanic_Regional_Preserve_1.jpg/960px-Umbellularia_californica_fruit_Sibley_Volcanic_Regional_Preserve_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Umbellularia_californica_fruit_Sibley_Volcanic_Regional_Preserve_1.jpg/330px-Umbellularia_californica_fruit_Sibley_Volcanic_Regional_Preserve_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Umbellularia_californica_fruit_Sibley_Volcanic_Regional_Preserve_1.jpg",
+     "part": "cone_or_acorn"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Umbellularia_californica_whole_tree_Wildcat_Canyon_preserve_2.jpg/960px-Umbellularia_californica_whole_tree_Wildcat_Canyon_preserve_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Umbellularia_californica_whole_tree_Wildcat_Canyon_preserve_2.jpg/330px-Umbellularia_californica_whole_tree_Wildcat_Canyon_preserve_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Umbellularia_californica_whole_tree_Wildcat_Canyon_preserve_2.jpg",
+     "part": "canopy"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264601982/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/264601982/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Nido Paras, some rights reserved (CC BY-NC), uploaded by Nido Paras",
+     "source_url": "https://www.inaturalist.org/photos/264601982",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186359/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/186359/small.jpg",
+     "license": "cc-by-nc-sa",
+     "attribution": "(c) Gravitywave, some rights reserved (CC BY-NC-SA)",
+     "source_url": "https://www.inaturalist.org/photos/186359",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "arctostaphylos",
+   "scientific_name": "Arctostaphylos",
+   "names": {
+    "en": "manzanita (genus)",
+    "zh": "熊果属（曼萨尼塔）"
+   },
+   "inat_taxon_id": 47179,
+   "family": "Ericaceae",
+   "leaf": {
+    "en": "Stiff, leathery evergreen leaves, often held vertically, grey-green to bright green depending on species.",
+    "zh": "坚硬革质的常绿叶，常竖直着生，因种而异呈灰绿至亮绿色。"
+   },
+   "bark": {
+    "en": "Smooth, polished red to purplish-brown, often peeling; twisted, crooked branches.",
+    "zh": "光滑、有光泽的红色至紫褐色，常剥落；枝条扭曲。"
+   },
+   "form": {
+    "en": "Shrubs to small trees with urn-shaped white-pink flowers in winter–spring and small apple-like fruits ('little apples').",
+    "zh": "灌木至小乔木，冬春开白至粉色坛状花，果小如苹果（'小苹果'）。"
+   },
+   "habitat": {
+    "en": "Chaparral, rocky ridges, pygmy forest and forest edges in all regions (many species, several locally endemic). Arbutoid mycorrhizal; host of Leccinum manzanitae and Boletus regineus.",
+    "zh": "各区域的硬叶灌丛、岩石山脊、矮林和林缘（种类多，若干为地方特有种）。浆果鹃类菌根；Leccinum manzanitae 和女王牛肝菌的宿主。"
+   },
+   "fungal_partners": [
+    "cantharellus-californicus",
+    "boletus-regineus",
+    "suillellus-amygdalinus",
+    "leccinum-manzanitae"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Eastwood%27s_manzanita_%28Arctostaphylos_glandulosa%29_with_reddish_stems_and_pale_leaves%2C_Santa_Ana_foothills%2C_Orange_County%2C_California.jpg/960px-Eastwood%27s_manzanita_%28Arctostaphylos_glandulosa%29_with_reddish_stems_and_pale_leaves%2C_Santa_Ana_foothills%2C_Orange_County%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Eastwood%27s_manzanita_%28Arctostaphylos_glandulosa%29_with_reddish_stems_and_pale_leaves%2C_Santa_Ana_foothills%2C_Orange_County%2C_California.jpg/330px-Eastwood%27s_manzanita_%28Arctostaphylos_glandulosa%29_with_reddish_stems_and_pale_leaves%2C_Santa_Ana_foothills%2C_Orange_County%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc0",
+     "attribution": "Z3lvs / Wikimedia Commons (CC0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Eastwood%27s_manzanita_(Arctostaphylos_glandulosa)_with_reddish_stems_and_pale_leaves,_Santa_Ana_foothills,_Orange_County,_California.jpg",
+     "part": "leaf"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Manzanita_tree_%28Arctostaphylos_pungens_Kunth%29_in_open_landsc_Wellcome_V0043059.jpg/960px-Manzanita_tree_%28Arctostaphylos_pungens_Kunth%29_in_open_landsc_Wellcome_V0043059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Manzanita_tree_%28Arctostaphylos_pungens_Kunth%29_in_open_landsc_Wellcome_V0043059.jpg/330px-Manzanita_tree_%28Arctostaphylos_pungens_Kunth%29_in_open_landsc_Wellcome_V0043059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "unknown / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Manzanita_tree_(Arctostaphylos_pungens_Kunth)_in_open_landsc_Wellcome_V0043059.jpg",
+     "part": "canopy"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8370/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/8370/small.jpg",
+     "license": "cc-by-nc-nd",
+     "attribution": "(c) James Gaither, some rights reserved (CC BY-NC-ND)",
+     "source_url": "https://www.inaturalist.org/photos/8370",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22868101/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/22868101/small.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Diego Tamayo, some rights reserved (CC BY-NC), uploaded by Diego Tamayo",
+     "source_url": "https://www.inaturalist.org/photos/22868101",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "chrysolepis_chrysophylla",
+   "scientific_name": "Chrysolepis chrysophylla",
+   "names": {
+    "en": "giant (golden) chinquapin",
+    "zh": "金鳞栗（金叶栲）"
+   },
+   "inat_taxon_id": 53363,
+   "family": "Fagaceae",
+   "leaf": {
+    "en": "Evergreen, lance-shaped, 5–12 cm, entire, dark green above and covered with golden scales beneath (rubs off).",
+    "zh": "常绿，披针形，长5–12厘米，全缘，正面深绿，背面覆金色鳞片（可擦掉）。"
+   },
+   "bark": {
+    "en": "Grey-brown, furrowed on older trees.",
+    "zh": "灰褐色，老树纵裂。"
+   },
+   "form": {
+    "en": "Tree or shrub; fruit a spiny chestnut-like bur containing 1–3 nuts.",
+    "zh": "乔木或灌木；果为栗子状多刺壳斗，内含1–3枚坚果。"
+   },
+   "habitat": {
+    "en": "Mixed evergreen and conifer forest on poor, well-drained soils of the North Coast Ranges (Mendocino; local in Sonoma/Marin). Ectomycorrhizal.",
+    "zh": "北海岸山脉贫瘠、排水良好土壤上的常绿混交林和针叶林（门多西诺；索诺玛/马林局部）。外生菌根树种。"
+   },
+   "fungal_partners": [
+    "boletus-regineus"
+   ],
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Chrysolepis_chrysophylla_bark_Mount_Tam_Blithedale_Ridge_Road_2.jpg/960px-Chrysolepis_chrysophylla_bark_Mount_Tam_Blithedale_Ridge_Road_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Chrysolepis_chrysophylla_bark_Mount_Tam_Blithedale_Ridge_Road_2.jpg/330px-Chrysolepis_chrysophylla_bark_Mount_Tam_Blithedale_Ridge_Road_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Chrysolepis_chrysophylla_bark_Mount_Tam_Blithedale_Ridge_Road_2.jpg",
+     "part": "bark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Chrysolepis_chrysophylla_leaves_Mount_Tam_Blithedale_Ridge_Road_27.jpg/960px-Chrysolepis_chrysophylla_leaves_Mount_Tam_Blithedale_Ridge_Road_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Chrysolepis_chrysophylla_leaves_Mount_Tam_Blithedale_Ridge_Road_27.jpg/330px-Chrysolepis_chrysophylla_leaves_Mount_Tam_Blithedale_Ridge_Road_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 4.0",
+     "attribution": "Awinch1001 / Wikimedia Commons (CC BY 4.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Chrysolepis_chrysophylla_leaves_Mount_Tam_Blithedale_Ridge_Road_27.jpg",
+     "part": "leaf"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Giant_chiquapin_%28Chrysolepis_chrysophylla%29_forest.jpg/960px-Giant_chiquapin_%28Chrysolepis_chrysophylla%29_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Giant_chiquapin_%28Chrysolepis_chrysophylla%29_forest.jpg/330px-Giant_chiquapin_%28Chrysolepis_chrysophylla%29_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.0",
+     "attribution": "Miguel Vieira / Wikimedia Commons (CC BY 2.0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Giant_chiquapin_(Chrysolepis_chrysophylla)_forest.jpg",
+     "part": "habitat"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200823844/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/200823844/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) F. Van Meter, some rights reserved (CC BY-NC), uploaded by F. Van Meter",
+     "source_url": "https://www.inaturalist.org/photos/200823844",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64654/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/64654/small.jpg",
+     "license": "cc-by",
+     "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+     "source_url": "https://www.inaturalist.org/photos/64654",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "alnus_rubra",
+   "scientific_name": "Alnus rubra",
+   "names": {
+    "en": "red alder",
+    "zh": "红桤木"
+   },
+   "inat_taxon_id": 56034,
+   "family": "Betulaceae",
+   "leaf": {
+    "en": "Deciduous, ovate, 7–15 cm, doubly toothed with the margin slightly rolled under (revolute) — the key difference from white alder.",
+    "zh": "落叶，卵形，长7–15厘米，重锯齿，叶缘略向下反卷——与白桤木的关键区别。"
+   },
+   "bark": {
+    "en": "Smooth, pale grey to whitish, often blotched with lichens; freshly cut inner bark turns red-orange.",
+    "zh": "光滑，浅灰至白色，常有地衣斑；新切开的内皮变红橙色。"
+   },
+   "form": {
+    "en": "Fast-growing tree 15–30 m; small woody cone-like catkins persist through winter. Nitrogen-fixing (Frankia).",
+    "zh": "速生乔木，高15–30米；小型木质球果状果序宿存过冬。可固氮（Frankia）。"
+   },
+   "habitat": {
+    "en": "Stream banks and moist disturbed sites in the coastal fog belt (JDSF, Salt Point, Point Reyes creeks). Ectomycorrhizal with a narrow, alder-specific fungal community.",
+    "zh": "沿海雾带的溪岸和潮湿受扰动地（JDSF、盐角、雷耶斯角的溪流）。外生菌根树种，伴生专一于桤木的狭窄真菌群落。"
+   },
+   "fungal_partners": [
+    "pleurotus-ostreatus"
+   ],
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50900970/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/50900970/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Neil Gilham, some rights reserved (CC BY-NC), uploaded by Neil Gilham",
+     "source_url": "https://www.inaturalist.org/photos/50900970",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253155864/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/253155864/small.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) leahparr, some rights reserved (CC BY-NC)",
+     "source_url": "https://www.inaturalist.org/photos/253155864",
+     "part": "general"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Alnus_rubra_0020.JPG/960px-Alnus_rubra_0020.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Alnus_rubra_0020.JPG/330px-Alnus_rubra_0020.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.5",
+     "attribution": "Walter Siegmund / Wikimedia Commons (CC BY 2.5)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Alnus_rubra_0020.JPG",
+     "part": "general"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Alnus_rubra_9819.JPG/960px-Alnus_rubra_9819.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Alnus_rubra_9819.JPG/330px-Alnus_rubra_9819.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "license": "cc by 2.5",
+     "attribution": "Walter Siegmund / Wikimedia Commons (CC BY 2.5)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Alnus_rubra_9819.JPG",
+     "part": "general"
+    }
+   ]
+  },
+  {
+   "slug": "cupressus_goveniana_pigmaea",
+   "scientific_name": "Hesperocyparis pygmaea",
+   "names": {
+    "en": "Mendocino cypress (pygmy cypress)",
+    "zh": "门多西诺柏（矮柏）"
+   },
+   "inat_taxon_id": 77380,
+   "family": "Cupressaceae",
+   "leaf": {
+    "en": "Tiny scale-like leaves tightly pressed to the cord-like twigs, dark green, usually without resin glands; aromatic.",
+    "zh": "微小鳞片状叶紧贴于绳状小枝上，深绿色，通常无树脂腺；有香气。"
+   },
+   "bark": {
+    "en": "Fibrous to smooth, grey-brown on stunted trees; red-brown and furrowed on tall trees.",
+    "zh": "矮化树树皮纤维质至光滑，灰褐色；高大树树皮红褐色且有纵沟。"
+   },
+   "form": {
+    "en": "Strikingly variable: knee-high mature 'bonsai' trees on the podzol hardpan of the pygmy forest, but up to 30+ m on better soils nearby; round cones 1.5–2.5 cm, serotinous.",
+    "zh": "形态差异惊人：矮林灰化硬磐土上成熟的树仅及膝高，如同盆景；而附近较好土壤上可高达30米以上；球果圆形，1.5–2.5厘米，迟开。"
+   },
+   "habitat": {
+    "en": "Endemic to the Mendocino coastal terraces (pygmy forest of Jughandle, Van Damme, JDSF), with Bolander pine, Bishop pine and dwarf manzanitas/huckleberry. Cupressaceae are arbuscular-mycorrhizal; ectomycorrhizal fungi of the pygmy forest associate with the pines and ericads.",
+    "zh": "门多西诺沿海阶地特有（Jughandle、Van Damme、JDSF 的矮林），与波兰德松、主教松以及矮生熊果/越橘共生。柏科为丛枝菌根植物；矮林中的外生菌根真菌与松树和杜鹃花科植物共生。"
+   },
+   "fungal_partners": [],
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124378/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/124378/small.jpg",
+     "license": "cc-by",
+     "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+     "source_url": "https://www.inaturalist.org/photos/124378",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183250/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/183250/small.jpg",
+     "license": "cc-by",
+     "attribution": "(c) Jason Sturner, some rights reserved (CC BY)",
+     "source_url": "https://www.inaturalist.org/photos/183250",
+     "part": "general"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6113/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/6113/small.jpg",
+     "license": "cc-by-nc-sa",
+     "attribution": "(c) Coley Wopperer, some rights reserved (CC BY-NC-SA)",
+     "source_url": "https://www.inaturalist.org/photos/6113",
+     "part": "general"
+    }
+   ],
+   "synonyms": [
+    "Cupressus goveniana subsp. pigmaea",
+    "Callitropsis pigmaea"
+   ]
+  }
+ ]
+}

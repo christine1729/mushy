@@ -1,0 +1,186 @@
+{
+  "region": "salt_point",
+  "generated_at": "2026-11-27T22:09:27Z",
+  "crs_note": "PNG pixels are on a EPSG:3857 grid; bounds are lng/lat of the image corners (use as MapLibre image source coordinates).",
+  "sources": [
+    {
+      "name": "USGS 3D Elevation Program (3DEP) Bare Earth DEM, dynamic ImageServer (best-available, resampled to 10 m)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "license": "Public domain (U.S. Government work, USGS)",
+      "retrieved_at": "2026-11-27T21:21:20Z"
+    }
+  ],
+  "layers": {
+    "hillshade": {
+      "file": "hillshade.png",
+      "width": 1670,
+      "height": 1780,
+      "legend": {
+        "units": "0-1 illumination (az 315, alt 45)",
+        "type": "grayscale",
+        "encoding": "32 gray levels, alpha = (1-illum)*200+25"
+      }
+    },
+    "slope": {
+      "file": "slope.png",
+      "width": 1670,
+      "height": 1780,
+      "legend": {
+        "units": "degrees",
+        "stops": [
+          [
+            0,
+            "#ffffcc"
+          ],
+          [
+            5,
+            "#c7e9b4"
+          ],
+          [
+            10,
+            "#7fcdbb"
+          ],
+          [
+            15,
+            "#41b6c4"
+          ],
+          [
+            20,
+            "#fdae61"
+          ],
+          [
+            30,
+            "#f46d43"
+          ],
+          [
+            40,
+            "#d73027"
+          ],
+          [
+            50,
+            "#a50026"
+          ]
+        ],
+        "alpha": 170,
+        "encoding": "48 equal bins from 0.0 to 50.0 degrees"
+      }
+    },
+    "aspect": {
+      "file": "aspect.png",
+      "width": 1670,
+      "height": 1780,
+      "legend": {
+        "units": "degrees (direction slope faces)",
+        "type": "categorical",
+        "stops": [
+          [
+            0,
+            "#1f78b4",
+            "N"
+          ],
+          [
+            45,
+            "#33a0a0",
+            "NE"
+          ],
+          [
+            90,
+            "#b2df8a",
+            "E"
+          ],
+          [
+            135,
+            "#ffd92f",
+            "SE"
+          ],
+          [
+            180,
+            "#e31a1c",
+            "S"
+          ],
+          [
+            225,
+            "#fb9a99",
+            "SW"
+          ],
+          [
+            270,
+            "#cab2d6",
+            "W"
+          ],
+          [
+            315,
+            "#6a3d9a",
+            "NW"
+          ]
+        ],
+        "flat": "#d9d9d9",
+        "alpha": 160
+      }
+    },
+    "twi": {
+      "file": "twi.png",
+      "width": 1670,
+      "height": 1780,
+      "legend": {
+        "units": "ln(m)",
+        "stops": [
+          [
+            2,
+            "#f7fbff"
+          ],
+          [
+            4,
+            "#deebf7"
+          ],
+          [
+            6,
+            "#9ecae1"
+          ],
+          [
+            8,
+            "#4292c6"
+          ],
+          [
+            10,
+            "#2171b5"
+          ],
+          [
+            12,
+            "#08519c"
+          ],
+          [
+            14,
+            "#08306b"
+          ]
+        ],
+        "alpha": 180,
+        "encoding": "48 equal bins from 2.0 to 14.0 ln(m)"
+      }
+    }
+  },
+  "bounds": [
+    -123.4,
+    38.5,
+    -123.22,
+    38.65
+  ],
+  "coordinates": [
+    [
+      -123.4,
+      38.65
+    ],
+    [
+      -123.22,
+      38.65
+    ],
+    [
+      -123.22,
+      38.5
+    ],
+    [
+      -123.4,
+      38.5
+    ]
+  ]
+}

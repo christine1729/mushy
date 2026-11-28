@@ -1,0 +1,1986 @@
+{
+  "verified_at": "2026-11-27",
+  "schema": "docs/CONTRACTS.md §10 (+ extensions: region_ids, closures_checked, permit.applies_to, top-level closures, coverage)",
+  "source": "Primary regulatory documents (agency ordinances, compendia, CCR, park pages); see per-unit sources",
+  "source_url": "see units[].sources[].url",
+  "license": "Compiled facts from U.S. federal (public domain), State of California, and local-agency public documents; quotes are short excerpts for citation.",
+  "retrieved_at": "2026-11-27T00:00:00-08:00",
+  "disclaimer": {
+    "en": "Regulations change; posted signs and the managing agency are authoritative. This dataset is not legal advice. Never eat a wild mushroom on the basis of this app. Poisoning emergency: California Poison Control 1-800-222-1222.",
+    "zh": "法规会变动；以现场标识及管理机构为准。本数据不构成法律意见。切勿仅凭本应用食用野生蘑菇。中毒紧急情况：加州毒物控制中心 1-800-222-1222。"
+  },
+  "join_guidance": "Join CPAD polygons on the pair (UNIT_NAME in match.cpad_unit_names AND MNG_AGENCY in match.agency_names) — names such as 'Chabot Park', 'Big River', 'Leona Heights' or 'Redwood Park' occur under several agencies. Names are exact CPAD UNIT_NAME values from gis.cnra.ca.gov/arcgis/rest/services/Boundaries/CPAD_AgencyLevel/MapServer/1 queried 2026-11-27 for each region bbox. Precedence: specific unit record > agency-level record (empty cpad_unit_names) > ca_state_parks_default > default unknown. Exception: 'Mendocino Woodlands State Park' has MNG_AGENCY 'Mendocino Woodlands Camp Association' — match it by UNIT_NAME to mendocino_state_parks. goga_north must be clipped to the point_reyes bbox.",
+  "units": [
+    {
+      "unit_id": "ebrpd",
+      "region_ids": [
+        "east_bay"
+      ],
+      "name": {
+        "en": "East Bay Regional Park District parklands",
+        "zh": "东湾区域公园管理区（EBRPD）公园"
+      },
+      "agency": "East Bay Regional Park District",
+      "match": {
+        "cpad_unit_names": [
+          "Tilden Regional Park",
+          "Tilden (Nature Area)",
+          "Tilden (Botanic Garden)",
+          "Wildcat Canyon Regional Park",
+          "Reinhardt Redwood Regional Park",
+          "Anthony Chabot Regional Park",
+          "Lake Chabot Regional Park",
+          "Briones Regional Park",
+          "Huckleberry Botanic Regional Preserve",
+          "Sibley Volcanic Regional Preserve",
+          "Sibley",
+          "Claremont Canyon Regional Preserve",
+          "Claremont Canyon Regional Reserve",
+          "Leona Heights Regional Open Space",
+          "Las Trampas Wilderness Regional Preserve",
+          "Sobrante Ridge Regional Preserve",
+          "Kennedy Grove Regional Recreation Area",
+          "Roberts Regional Recreation Area",
+          "Temescal Regional Recreation Area",
+          "Cull Canyon Regional Recreation Area",
+          "Don Castro Regional Recreation Area",
+          "Five Canyons Open Space Regional Preserve",
+          "Garin Regional Park",
+          "Martin Luther King Junior Regional Shoreline",
+          "Oyster Bay Regional Shoreline",
+          "McLaughlin Eastshore State Park",
+          "Crown Memorial State Beach",
+          "Crown Memorial Regional Shoreline",
+          "Point Isabel",
+          "Point Emery Park",
+          "Judge John Sutter Regional Shoreline",
+          "Alameda Point Shoreline Trail",
+          "Bay Area Ridge Trail",
+          "Bay Area Ridge Trail Land Bank",
+          "Briones to Mount Diablo Trail",
+          "Briones/Las Trampas Trail",
+          "Lafayette/Moraga Trail",
+          "Skyline National Trail",
+          "SF Bay Trail",
+          "Peralta Oaks Headquarters"
+        ],
+        "agency_names": [
+          "East Bay Regional Park District"
+        ],
+        "match_field_hint": "CPAD MNG_AGENCY = 'East Bay Regional Park District' (includes state-owned units EBRPD operates, e.g. McLaughlin Eastshore State Park, Crown Memorial State Beach — both prohibit collecting either way)."
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None — no mushroom collecting allowed.",
+        "zh": "无——不允许采集任何蘑菇。"
+      },
+      "rules": {
+        "en": "Ordinance 38 §804 prohibits damaging, collecting or removing any plant 'including but not limited to ... mushrooms', living or dead, on District parklands. Photograph and observe only. The only exception is Ordinance 38 §807 Special Permission — written permission from the EBRPD General Manager or designee (the definition of \"permission\" in §103) — for research, interpretive, educational or park-operational purposes; recreational collecting is never covered.",
+        "zh": "《第38号条例》第804条禁止在管理区公园内损坏、采集或移走任何植物（明确包括蘑菇），无论死活。仅限拍照与观察。唯一例外是《第38号条例》第807条的特别许可——即由EBRPD总经理或其指定人签发的书面许可（第103条对\"许可\"的定义）——仅限科研、解说、教育或公园运营用途；休闲采集一律不适用。"
+      },
+      "permit": {
+        "required": true,
+        "how": {
+          "en": "No recreational permit exists. Research/educational specimen collection only via Ordinance 38 §807 Special Permission (written permission from the General Manager or designee, per §103), sought through the EBRPD research-permit process — contact EBRPD Stewardship.",
+          "zh": "无休闲采集许可。仅科研/教育采样可依《第38号条例》第807条申请特别许可（按第103条，为总经理或其指定人签发的书面许可），通过EBRPD研究许可流程办理，联系EBRPD生态管理部门。"
+        },
+        "url": "https://www.ebparks.org/sites/default/files/Research-Permit-Policy-Guidelines.pdf",
+        "applies_to": "research_only"
+      },
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "EBRPD Ordinance 38 – Rules and Regulations (Revised September 2023), Section 804 Plants",
+          "url": "https://www.ebparks.org/sites/default/files/Ord38-09052023FINAL.pdf",
+          "publisher": "East Bay Regional Park District",
+          "accessed": "2026-11-27",
+          "quote": "SECTION 804. PLANTS. No person shall damage, injure, collect or remove any plant or tree or portion thereof, whether living or dead, including but not limited to flowers, mushrooms, bushes, vines, grass, turf, cones and dead wood located on District parklands."
+        },
+        {
+          "title": "EBRPD Ordinance 38 (Revised September 2023), Section 807 Special Permission",
+          "url": "https://www.ebparks.org/sites/default/files/Ord38-09052023FINAL.pdf",
+          "publisher": "East Bay Regional Park District",
+          "accessed": "2026-11-27",
+          "quote": "SECTION 807. SPECIAL PERMISSION. Special permission (Section 103) may be granted to remove, treat, disturb, or otherwise affect plants or animals or geological, historical, archaeological, or paleontological materials for research, interpretive, educational, or park operational purposes."
+        },
+        {
+          "title": "EBRPD Ordinance 38 (Revised September 2023), Section 103 Permission Defined",
+          "url": "https://www.ebparks.org/sites/default/files/Ord38-09052023FINAL.pdf",
+          "publisher": "East Bay Regional Park District",
+          "accessed": "2026-11-27",
+          "quote": "SECTION 103. PERMISSION DEFINED. Unless otherwise expressly provided, “permission” means written permission, granted by the General Manager of the East Bay Regional Park District or the General Manager’s designee."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "EBRPD Alerts & Closures page read 2026-11-27; dated closures recorded in `closures`.",
+        "zh": "已于2026-11-27查阅EBRPD警示与关闭页面；带日期的关闭见`closures`。"
+      },
+      "notes": {
+        "en": "Ordinance 38 (rev. Sept 2023) read in full-text PDF on 2026-11-27. Section numbering: §804 (Plants) is the prohibition that names mushrooms; §807 (Special Permission) is the only exception; §103 defines \"permission\" as written permission from the General Manager. Applies district-wide, including Tilden, Wildcat Canyon, Reinhardt Redwood, Anthony Chabot, Briones, Huckleberry, Sibley, Claremont Canyon. CPAD names Redwood Regional Park as 'Reinhardt Redwood Regional Park'.",
+        "zh": "已于2026-11-27阅读《第38号条例》（2023年9月修订版）全文。条文编号：第804条（植物）为明确包括蘑菇的禁止条款；第807条（特别许可）为唯一例外；第103条将\"许可\"定义为总经理签发的书面许可。适用于全管理区，包括蒂尔登、野猫峡谷、莱因哈特红木、安东尼·查博特、布里奥内斯、越橘植物保护区、西布利、克莱尔蒙特峡谷等。CPAD中红木公园名称为'Reinhardt Redwood Regional Park'。"
+      }
+    },
+    {
+      "unit_id": "oakland_parks",
+      "region_ids": [
+        "east_bay"
+      ],
+      "name": {
+        "en": "City of Oakland parks (incl. Joaquin Miller Park)",
+        "zh": "奥克兰市公园（含华金·米勒公园）"
+      },
+      "agency": "Oakland, City of",
+      "match": {
+        "cpad_unit_names": [
+          "Joaquin Miller Park",
+          "Dimond Canyon Park",
+          "Leona Heights",
+          "Shepherd Canyon Park",
+          "Knowland Park/Oakland Zoo",
+          "Garber Park",
+          "Beaconsfield Canyon",
+          "Dunsmuir Estate Park",
+          "Kings Estate",
+          "Montclair Park",
+          "Montclair Railroad Trail",
+          "Lake Merritt",
+          "Lakeside Park",
+          "Chabot Park",
+          "Redwoods Heights Recreation Center",
+          "Rockridge Temescal Greenbelt"
+        ],
+        "agency_names": [
+          "Oakland, City of"
+        ],
+        "match_field_hint": "Join on CPAD MNG_AGENCY = 'Oakland, City of' (all ~130 Oakland park units); list above is the wooded/hill subset."
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None — no collecting.",
+        "zh": "无——不允许采集。"
+      },
+      "rules": {
+        "en": "City Park Use Guidelines: do not remove trees, plants, fungi or animals; no collecting within the park. Oakland Municipal Code ch. 12.64 (e.g. §12.64.090) also prohibits damaging park vegetation (code text not read directly).",
+        "zh": "市公园使用守则：不得移走树木、植物、真菌或动物；公园内禁止采集。《奥克兰市政法典》第12.64章（如§12.64.090）亦禁止损坏公园植被（法典原文未直接查阅）。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Park Use Guidelines – 'No Collecting' (page undated)",
+          "url": "https://www.oaklandca.gov/Community/Parks-Facilities/Park-Use-Guidelines",
+          "publisher": "City of Oakland",
+          "accessed": "2026-11-27",
+          "quote": "Do not remove trees, plants, fungi or animals from parks. No collecting within the park."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Guidelines page read 2026-11-27 (via fetch tool; direct download blocked). Municipal code section not read directly; status rests on the city's published guideline.",
+        "zh": "守则页面于2026-11-27查阅。市政法典条文未直接查阅；状态依据市政府公布的守则。"
+      }
+    },
+    {
+      "unit_id": "ebmud_watershed",
+      "region_ids": [
+        "east_bay"
+      ],
+      "name": {
+        "en": "EBMUD watershed lands & recreation areas",
+        "zh": "东湾市政公用事业区（EBMUD）水源保护地及游憩区"
+      },
+      "agency": "East Bay Municipal Utility District",
+      "match": {
+        "cpad_unit_names": [
+          "Upper San Leandro Watershed",
+          "Upper San Leandro Reservoir",
+          "San Pablo Watershed",
+          "San Pablo Reservoir Recreation Area",
+          "Briones Watershed",
+          "Briones Reservoir",
+          "Pinole Watershed",
+          "Chabot Watershed",
+          "Chabot Park",
+          "Siesta Valley",
+          "Lafayette Reservoir",
+          "Gateway Area",
+          "Orinda",
+          "EBMUD",
+          "Redwood Canyon Golf Course",
+          "Duffel Solar Project"
+        ],
+        "agency_names": [
+          "East Bay Municipal Utility District"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None — taking fungi is unlawful without the District's express written permission.",
+        "zh": "无——未经EBMUD书面许可采集真菌属违法。"
+      },
+      "rules": {
+        "en": "Rule 10.3 makes it unlawful to injure, take or intentionally disturb any plant or fungi without the District's express written permission. Watershed trails additionally require a valid EBMUD Trail Use Permit in possession (Rule 12.1) and staying on designated trails (Rule 12.2); no trail use between sunset and sunrise (12.4). Many CPAD EBMUD polygons are 'No Public Access'.",
+        "zh": "第10.3条：未经EBMUD明确书面许可，伤害、采集或故意扰动任何植物或真菌均属违法。进入水源地步道还须随身携带有效的EBMUD步道使用许可（第12.1条），不得离开指定步道（第12.2条），日落至日出期间禁止使用步道（第12.4条）。许多EBMUD地块在CPAD中为'禁止公众进入'。"
+      },
+      "permit": {
+        "required": true,
+        "how": {
+          "en": "A Trail Use Permit is required just to enter watershed trails (it does NOT authorize collecting). Collecting would need separate express written permission from EBMUD (research only).",
+          "zh": "进入水源地步道需步道使用许可（该许可不授权采集）。采集须另获EBMUD书面许可（仅限科研）。"
+        },
+        "url": "https://www.ebmud.com/recreation/550/trail-use-permits-frequently-asked-questions",
+        "applies_to": "access_only"
+      },
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "EBMUD Watershed and Recreation Rules and Regulations (December 11, 2018), Rule 10.3",
+          "url": "https://www.ebmud.com/download_file/force/6500/551?2018_Watershed_Rules_and_Regulations.pdf",
+          "publisher": "East Bay Municipal Utility District",
+          "accessed": "2026-11-27",
+          "quote": "It shall be unlawful for any person: ... 10.3 To injure, take or intentionally disturb any rock, mineral, plant, fungi, artifact, vertebrate, or invertebrate, or to damage its habitat within any watershed, without the District's express written permission in possession"
+        },
+        {
+          "title": "EBMUD Watershed and Recreation Rules and Regulations (December 11, 2018), Rule 12.1",
+          "url": "https://www.ebmud.com/download_file/force/6500/551?2018_Watershed_Rules_and_Regulations.pdf",
+          "publisher": "East Bay Municipal Utility District",
+          "accessed": "2026-11-27",
+          "quote": "12.1 To enter or use any designated watershed trail without a valid Trail Use Permit in possession."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "EBMUD trail notifications not checked.",
+        "zh": "未查阅EBMUD步道通知。"
+      },
+      "notes": {
+        "en": "Rules PDF (dated Dec 11, 2018) read 2026-11-27; a newer revision may exist. Permit FAQ URL not read.",
+        "zh": "规则PDF（2018年12月11日版）于2026-11-27阅读；可能存在更新版本。许可FAQ页面未阅读。"
+      }
+    },
+    {
+      "unit_id": "uc_berkeley_lands",
+      "region_ids": [
+        "east_bay"
+      ],
+      "name": {
+        "en": "University of California lands (UC Botanical Garden, Russell Research Station, etc.)",
+        "zh": "加州大学土地（伯克利植物园、拉塞尔研究站等）"
+      },
+      "agency": "University of California",
+      "match": {
+        "cpad_unit_names": [
+          "University of California Botanical Garden at Berkeley",
+          "Russell Research Station (UC)",
+          "People's Park"
+        ],
+        "agency_names": [
+          "University of California",
+          "University of California Berkeley"
+        ]
+      },
+      "status": "unknown",
+      "limits": {
+        "en": "Unknown.",
+        "zh": "未知。"
+      },
+      "rules": {
+        "en": "No collecting rule was located. Botanical garden and research station are restricted-access institutional lands; assume no collecting without written permission.",
+        "zh": "未找到采集规定。植物园和研究站为限制进入的机构用地；未经书面许可应视为不可采集。"
+      },
+      "permit": null,
+      "commercial": "unknown",
+      "sources": [],
+      "confidence": "unverified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Not researched to a primary source in this pass.",
+        "zh": "本轮未查到一手资料。"
+      }
+    },
+    {
+      "unit_id": "pore",
+      "region_ids": [
+        "point_reyes"
+      ],
+      "name": {
+        "en": "Point Reyes National Seashore",
+        "zh": "雷耶斯角国家海岸"
+      },
+      "agency": "United States National Park Service",
+      "match": {
+        "cpad_unit_names": [
+          "Point Reyes National Seashore"
+        ],
+        "agency_names": [
+          "United States National Park Service"
+        ]
+      },
+      "status": "collection_permitted",
+      "limits": {
+        "en": "Mushrooms: 2 gallons plus 1 mushroom per adult per day; gathered by hand; personal use or consumption only.",
+        "zh": "蘑菇：每名成人每天2加仑外加1朵；须徒手采集；仅限个人食用/使用。"
+      },
+      "rules": {
+        "en": "Authorized under 36 CFR 2.1(c) by the Superintendent's Compendium. Hand-gathering only; personal (non-commercial) use. Authorization may be terminated if monitoring shows harm. Compendium closures still apply (see `closures`): ranch operational complexes and vacant ranch cores, Bird Rock, headland cliffs, Kehoe–Tomales Point ocean-facing cliffs, off-trail areas west of the Lighthouse parking lot, seasonal seal/bird/plover areas, and staff housing/administrative areas. Wilderness day groups are limited to 25 people. Pets are prohibited on nearly all trails.",
+        "zh": "依据36 CFR 2.1(c)及园区《管理总监汇编》授权。仅限徒手采集，个人非商业用途；若监测显示有害可终止授权。汇编中的关闭区域仍适用（见`closures`）：牧场作业区及空置牧场核心区、鸟岩、岬角悬崖、Kehoe至托马利斯角面海悬崖、灯塔停车场以西的步道外区域、季节性海豹/海鸟/雪鸻保护区，以及员工住房/行政区。荒野区日间团体不超过25人。几乎所有步道禁止携带宠物。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Superintendent's Compendium – Point Reyes National Seashore (last updated November 18, 2025)",
+          "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+          "publisher": "U.S. National Park Service",
+          "accessed": "2026-11-27",
+          "quote": "(c)(1), (c)(2) The following fruits, nuts, berries or unoccupied seashells may be gathered by hand for personal use or consumption ... Mushrooms, 2 gallons and 1 mushroom per adult per day."
+        },
+        {
+          "title": "Park Regulations – Point Reyes National Seashore (last updated April 1, 2025)",
+          "url": "https://home.nps.gov/pore/planyourvisit/parkregulations.htm",
+          "publisher": "U.S. National Park Service",
+          "accessed": "2026-11-27",
+          "quote": "Mushrooms: 2 gallons plus 1 mushroom per adult per day. ... Most commercial activities are prohibited."
+        },
+        {
+          "title": "Superintendent's Compendium – closure of ranch areas",
+          "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+          "publisher": "U.S. National Park Service",
+          "accessed": "2026-11-27",
+          "quote": "The operational complexes for ranches with permitted agricultural activities are closed to public use. ... Vacant Ranch Core areas are closed to public use/entry."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "Compendium closures (updated 2025-11-18) read 2026-11-27; NPS alerts page not checked.",
+        "zh": "已于2026-11-27阅读汇编中的关闭规定（2025-11-18更新）；未查阅NPS实时警示页面。"
+      },
+      "notes": {
+        "en": "Limit is by volume (gallons), not pounds. 'Commercial: prohibited' derives from 'personal use or consumption' in the compendium and the park regulations page ('Most commercial activities are prohibited'). The compendium does not exclude wilderness (Philip Burton Wilderness) or Tomales Point from mushroom gathering; only the listed closures apply. Private in-holdings and leased ranchland complexes are not open.",
+        "zh": "限量以体积（加仑）计，而非磅。'禁止商业采集'依据汇编中'个人使用或食用'及园区规定页面（'大多数商业活动被禁止'）。汇编未将菲利普·伯顿荒野区或托马利斯角排除在蘑菇采集之外，仅列明的关闭区域适用。私人土地及租赁牧场作业区不开放。"
+      }
+    },
+    {
+      "unit_id": "goga_north",
+      "region_ids": [
+        "point_reyes"
+      ],
+      "name": {
+        "en": "Golden Gate National Recreation Area – north district (administered by Point Reyes NS)",
+        "zh": "金门国家游憩区北区（由雷耶斯角国家海岸管理）"
+      },
+      "agency": "United States National Park Service",
+      "match": {
+        "cpad_unit_names": [
+          "Golden Gate National Recreation Area"
+        ],
+        "agency_names": [
+          "United States National Park Service"
+        ],
+        "spatial_restriction": "Apply ONLY to GGNRA polygons inside the point_reyes bbox (Olema Valley / Bolinas Ridge north district). GGNRA south of Bolinas–Fairfax Road is governed by the separate GGNRA compendium and is NOT covered by this record."
+      },
+      "status": "collection_permitted",
+      "limits": {
+        "en": "Same as Point Reyes NS: 2 gallons plus 1 mushroom per adult per day, by hand, personal use only.",
+        "zh": "同雷耶斯角：每名成人每天2加仑外加1朵，徒手、仅限个人使用。"
+      },
+      "rules": {
+        "en": "The PORE Superintendent's Compendium states its provisions apply to the north district lands of GGNRA, including the 36 CFR 2.1(c) mushroom allowance. Pets allowed only on listed GGNRA north-district trails.",
+        "zh": "雷耶斯角《管理总监汇编》明确适用于金门国家游憩区北区，包括36 CFR 2.1(c)的蘑菇采集许可。宠物仅可在指定北区步道上。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Superintendent's Compendium – Point Reyes National Seashore (scope statement)",
+          "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+          "publisher": "U.S. National Park Service",
+          "accessed": "2026-11-27",
+          "quote": "the following provisions apply to all lands and waters administered by the National Park Service, within the boundaries of POINT REYES NATIONAL SEASHORE and the north district lands of GOLDEN GATE NATIONAL RECREATION AREA."
+        },
+        {
+          "title": "Superintendent's Compendium – Point Reyes National Seashore (last updated November 18, 2025)",
+          "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+          "publisher": "U.S. National Park Service",
+          "accessed": "2026-11-27",
+          "quote": "(c)(1), (c)(2) The following fruits, nuts, berries or unoccupied seashells may be gathered by hand for personal use or consumption ... Mushrooms, 2 gallons and 1 mushroom per adult per day."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "Compendium read 2026-11-27.",
+        "zh": "已于2026-11-27阅读汇编。"
+      },
+      "notes": {
+        "en": "The CPAD 'Golden Gate National Recreation Area' unit spans both districts; the GIS join must clip to the point_reyes bbox. Exact north/south district boundary not mapped here.",
+        "zh": "CPAD中GGNRA单元覆盖南北两区；GIS连接时须裁剪至point_reyes范围。南北区精确界线未在此绘制。"
+      }
+    },
+    {
+      "unit_id": "tomales_bay_sp",
+      "region_ids": [
+        "point_reyes"
+      ],
+      "name": {
+        "en": "Tomales Bay State Park",
+        "zh": "托马利斯湾州立公园"
+      },
+      "agency": "California Department of Parks and Recreation",
+      "match": {
+        "cpad_unit_names": [
+          "Tomales Bay State Park"
+        ],
+        "agency_names": [
+          "California Department of Parks and Recreation"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None — mushroom collecting not allowed.",
+        "zh": "无——不允许采集蘑菇。"
+      },
+      "rules": {
+        "en": "Collecting or destroying anything, including mushrooms, is prohibited (park page; 14 CCR §4306).",
+        "zh": "禁止采集或破坏园内任何东西，包括蘑菇（园区页面；14 CCR §4306）。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Tomales Bay State Park – park page, 'Mushroom collecting'",
+          "url": "https://www.parks.ca.gov/?page_id=470",
+          "publisher": "California Department of Parks and Recreation",
+          "accessed": "2026-11-27",
+          "quote": "Collecting or destroying anything in the park, including mushrooms, is prohibited."
+        },
+        {
+          "title": "Cal. Code Regs. tit. 14, § 4306 – Plants and Driftwood",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-4306",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "No person shall willfully or negligently pick, dig up, cut, mutilate, destroy, injure, disturb, move, molest, burn, or carry away any tree or plant or portion thereof ... except in specific units when authorization by the Department to take berries, or gather mushrooms, or gather pine cones, or collect driftwood is posted at the headquarters of the unit to which the authorization applies. Any collecting allowed by authority of this section may be done for personal use only and not for commercial purposes."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "Park page read 2026-11-27; current alerts recorded in `closures` where shown.",
+        "zh": "已于2026-11-27查阅园区页面；当前警示记录于`closures`。"
+      },
+      "notes": {
+        "en": "Park page explicitly prohibits mushroom collecting (read 2026-11-27). Tomales Bay SP sits next to PORE — do not apply PORE limits here.",
+        "zh": "园区页面明确禁止采集蘑菇（2026-11-27阅读）。本园紧邻雷耶斯角国家海岸——不得套用国家海岸的限额。"
+      }
+    },
+    {
+      "unit_id": "samuel_p_taylor_sp",
+      "region_ids": [
+        "point_reyes"
+      ],
+      "name": {
+        "en": "Samuel P. Taylor State Park",
+        "zh": "塞缪尔·P·泰勒州立公园"
+      },
+      "agency": "California Department of Parks and Recreation",
+      "match": {
+        "cpad_unit_names": [
+          "Samuel P. Taylor State Park"
+        ],
+        "agency_names": [
+          "California Department of Parks and Recreation"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None — mushroom collecting not allowed.",
+        "zh": "无——不允许采集蘑菇。"
+      },
+      "rules": {
+        "en": "Mushroom collecting is prohibited (park page; 14 CCR §4306).",
+        "zh": "禁止采集蘑菇（园区页面；14 CCR §4306）。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Samuel P. Taylor State Park – park page, rules",
+          "url": "https://www.parks.ca.gov/?page_id=469",
+          "publisher": "California Department of Parks and Recreation",
+          "accessed": "2026-11-27",
+          "quote": "Animals, plants, rocks, dirt, and artifacts are protected by law and may not be disturbed or collected. Mushroom collecting is prohibited."
+        },
+        {
+          "title": "Cal. Code Regs. tit. 14, § 4306 – Plants and Driftwood",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-4306",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "No person shall willfully or negligently pick, dig up, cut, mutilate, destroy, injure, disturb, move, molest, burn, or carry away any tree or plant or portion thereof ... except in specific units when authorization by the Department to take berries, or gather mushrooms, or gather pine cones, or collect driftwood is posted at the headquarters of the unit to which the authorization applies. Any collecting allowed by authority of this section may be done for personal use only and not for commercial purposes."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "Park page read 2026-11-27; current alerts recorded in `closures` where shown.",
+        "zh": "已于2026-11-27查阅园区页面；当前警示记录于`closures`。"
+      },
+      "notes": {
+        "en": "Explicit prohibition on park page (read 2026-11-27).",
+        "zh": "园区页面明确禁止（2026-11-27阅读）。"
+      }
+    },
+    {
+      "unit_id": "marconi_shp",
+      "region_ids": [
+        "point_reyes"
+      ],
+      "name": {
+        "en": "Marconi Conference Center State Historic Park",
+        "zh": "马可尼会议中心州立历史公园"
+      },
+      "agency": "California Department of Parks and Recreation",
+      "match": {
+        "cpad_unit_names": [
+          "Marconi Conference Center State Historic Park"
+        ],
+        "agency_names": [
+          "California Department of Parks and Recreation"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None — mushroom collecting not allowed.",
+        "zh": "无——不允许采集蘑菇。"
+      },
+      "rules": {
+        "en": "14 CCR §4306(a) prohibits picking or carrying away any plant or portion thereof in State Park units unless the Department has posted an authorization to gather mushrooms at the unit headquarters. No such authorization was found for this unit.",
+        "zh": "《加州法规》第14编§4306(a)禁止在州立公园内采摘或带走任何植物或其部分，除非公园总部张贴了允许采集蘑菇的授权。未发现本单元有此授权。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Cal. Code Regs. tit. 14, § 4306 – Plants and Driftwood",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-4306",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "No person shall willfully or negligently pick, dig up, cut, mutilate, destroy, injure, disturb, move, molest, burn, or carry away any tree or plant or portion thereof ... except in specific units when authorization by the Department to take berries, or gather mushrooms, or gather pine cones, or collect driftwood is posted at the headquarters of the unit to which the authorization applies. Any collecting allowed by authority of this section may be done for personal use only and not for commercial purposes."
+        }
+      ],
+      "confidence": "partially_verified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Status rests on the statewide 14 CCR §4306 prohibition (read 2026-11-27); no unit-specific page was checked for a posted authorization.",
+        "zh": "依据全州性的14 CCR §4306禁止规定（2026-11-27阅读）；未查阅本单元是否张贴授权。"
+      }
+    },
+    {
+      "unit_id": "mcosd",
+      "region_ids": [
+        "point_reyes"
+      ],
+      "name": {
+        "en": "Marin County Open Space District preserves",
+        "zh": "马林县开放空间管理区保护地"
+      },
+      "agency": "Marin County Open Space District",
+      "match": {
+        "cpad_unit_names": [
+          "Gary Giacomini Open Space Preserve",
+          "Bolinas Lagoon Open Space Preserve"
+        ],
+        "agency_names": [
+          "Marin County Open Space District"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None reported.",
+        "zh": "据报道无。"
+      },
+      "rules": {
+        "en": "Secondary sources (Bay Nature; Marin County Free Library) state MCOSD prohibits foraging/mushroom gathering. The governing MCOSD Code (Marin County Code, MCOSD Appendix A) could not be retrieved.",
+        "zh": "二手资料（Bay Nature；马林县图书馆）称MCOSD禁止觅食/采蘑菇。未能获取MCOSD法规原文（马林县法典附录A）。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Foraging 101 (Bay Nature) – secondary source",
+          "url": "https://baynature.org/article/foraging-101/",
+          "publisher": "Bay Nature",
+          "accessed": "2026-11-27",
+          "quote": "Agencies that prohibit all foraging include ... Marin County Open Space District, Marin Municipal Water District",
+          "retrieved_via": "search-result excerpt only; page not read in full"
+        },
+        {
+          "title": "Mushroom season is here (Marin County Free Library blog) – secondary source",
+          "url": "https://marinlibrary.org/blogs/post/mushroom-season-is-here/",
+          "publisher": "Marin County Free Library",
+          "accessed": "2026-11-27",
+          "quote": "many of our public lands, including Marin County Open Space, Marin Municipal Water District lands and Samuel P. Taylor State Park, prohibit mushroom gathering",
+          "retrieved_via": "search-result excerpt only; page not read in full"
+        }
+      ],
+      "confidence": "unverified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Primary code not read (Marin County Parks site returned HTTP 403; NPS-hosted copy 404). Restrictive status shown because every source found says prohibited; confirm with Marin County Parks (415) 473-6387.",
+        "zh": "未读到法规原文（马林县公园网站返回403；NPS托管副本404）。因所有资料均称禁止，故标为仅观察；请致电马林县公园 (415) 473-6387 确认。"
+      }
+    },
+    {
+      "unit_id": "mmwd",
+      "region_ids": [
+        "point_reyes"
+      ],
+      "name": {
+        "en": "Marin Municipal Water District lands (Nicasio, Soulajule, Mt. Tam watershed edge)",
+        "zh": "马林市政水务区土地（尼卡西奥、苏拉胡莱水库、塔马尔派斯山流域边缘）"
+      },
+      "agency": "Marin Municipal Water District",
+      "match": {
+        "cpad_unit_names": [
+          "Marin Municipal Water District Watershed",
+          "Nicasio Reservoir",
+          "Soulajule Reservoir"
+        ],
+        "agency_names": [
+          "Marin Municipal Water District"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None reported.",
+        "zh": "据报道无。"
+      },
+      "rules": {
+        "en": "Secondary sources state MMWD prohibits mushroom gathering. The governing MMWD Title 9 land-use regulations PDF returned 404 and was not read.",
+        "zh": "二手资料称MMWD禁止采蘑菇。MMWD第9编土地使用规定PDF返回404，未能阅读。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Mushroom season is here (Marin County Free Library blog) – secondary source",
+          "url": "https://marinlibrary.org/blogs/post/mushroom-season-is-here/",
+          "publisher": "Marin County Free Library",
+          "accessed": "2026-11-27",
+          "quote": "Marin Municipal Water District lands ... prohibit mushroom gathering",
+          "retrieved_via": "search-result excerpt only; page not read in full"
+        }
+      ],
+      "confidence": "unverified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Most MMWD land lies east of the point_reyes bbox. Confirm with Marin Water.",
+        "zh": "MMWD土地大多位于point_reyes范围以东。请向马林水务确认。"
+      }
+    },
+    {
+      "unit_id": "marin_county_parks",
+      "region_ids": [
+        "point_reyes"
+      ],
+      "name": {
+        "en": "Marin County Parks (beaches & small parks: Chicken Ranch Beach, Agate Beach, Eldrid Preserve, Pt. Reyes Park)",
+        "zh": "马林县公园（小型海滩与公园）"
+      },
+      "agency": "Marin County Parks Department, County of",
+      "match": {
+        "cpad_unit_names": [
+          "Agate Beach",
+          "Chicken Ranch Beach",
+          "Eldrid Preserve",
+          "Miller Park Boat Launch",
+          "Pt. Reyes Park",
+          "Unnamed Site- Marin County Parks"
+        ],
+        "agency_names": [
+          "Marin County Parks Department, County of"
+        ]
+      },
+      "status": "unknown",
+      "limits": {
+        "en": "Unknown.",
+        "zh": "未知。"
+      },
+      "rules": {
+        "en": "Rules are in Marin County Code Title 10; not retrieved. No documented permission.",
+        "zh": "规定见马林县法典第10编；未能获取。无书面许可记录。"
+      },
+      "permit": null,
+      "commercial": "unknown",
+      "sources": [],
+      "confidence": "unverified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Small units; treat as no permission.",
+        "zh": "小型单元；视为无许可。"
+      }
+    },
+    {
+      "unit_id": "cdfw_lands",
+      "region_ids": [
+        "point_reyes",
+        "jdsf"
+      ],
+      "name": {
+        "en": "CA Dept. of Fish and Wildlife lands (Tomales Bay Ecological Reserve, Walker Creek Marsh, fishing accesses)",
+        "zh": "加州鱼类和野生动物局土地（托马利斯湾生态保护区等）"
+      },
+      "agency": "California Department of Fish and Wildlife",
+      "match": {
+        "cpad_unit_names": [
+          "Tomales Bay Ecological Reserve",
+          "Walker Creek Marsh",
+          "Tomales Bay Fishing Access",
+          "Keys Creek Fishing Access",
+          "Point Reyes Station Public Access",
+          "White House Pool Fishing Access",
+          "Noyo River Fishing Access"
+        ],
+        "agency_names": [
+          "California Department of Fish and Wildlife"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None.",
+        "zh": "无。"
+      },
+      "rules": {
+        "en": "14 CCR §550(g): no visitor shall remove or disturb any plant ... or any other form of plant or animal life on department land, except under written authorization for research/education.",
+        "zh": "14 CCR §550(g)：除非获书面科研/教育授权，游客不得移走或扰动部门土地上的任何植物或其他动植物生命形式。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Cal. Code Regs. tit. 14, § 550(g) – Protection of Resources (CDFW lands)",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-550",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "no visitor shall: ... (3) cut, saw, trim, remove, or disturb any plant, mammal, fish, mollusk, crustacean, amphibian, reptile, soil, sand, gravel, rock, mineral, or any other form of plant or animal life on department land"
+        }
+      ],
+      "confidence": "partially_verified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Regulation read 2026-11-27. Fungi are not named explicitly; 'any other form of plant or animal life' is read conservatively as covering mushrooms. Ecological reserves (14 CCR §630) incorporate §550.",
+        "zh": "法规于2026-11-27阅读。条文未明确提及真菌；'任何其他形式的动植物生命'从严解读为包括蘑菇。生态保护区（14 CCR §630）适用§550。"
+      }
+    },
+    {
+      "unit_id": "private_conservation_restricted",
+      "region_ids": [
+        "point_reyes",
+        "salt_point",
+        "jdsf"
+      ],
+      "name": {
+        "en": "Private / NGO conservation lands with no or restricted public access",
+        "zh": "无公众进入或限制进入的私人/非营利保护地"
+      },
+      "agency": "Various (Audubon Canyon Ranch, The Nature Conservancy, Save the Redwoods League, The Conservation Fund, Mendocino Land Trust, etc.)",
+      "match": {
+        "cpad_unit_names": [
+          "Audubon Canyon Ranch",
+          "Bishop Pine Preserve",
+          "Sonoma Coast Redwoods",
+          "Harold Richardson Redwoods Reserve",
+          "Atkins Place",
+          "Dark Gulch",
+          "Big River-Mendocino Old-Growth Redwoods",
+          "Mickey Trust",
+          "Big River",
+          "Salmon Creek",
+          "Pygmy Forest Preserve",
+          "Noyo River Redwoods Property",
+          "Hans Jenny Pygmy Forest Reserve",
+          "Mendocino Coast Botanical Gardens"
+        ],
+        "agency_names": [
+          "Audubon Canyon Ranch",
+          "The Nature Conservancy",
+          "Save the Redwoods League",
+          "The Conservation Fund - California",
+          "Mendocino Land Trust"
+        ],
+        "access_type_hint": "Also apply to any CPAD polygon with ACCESS_TYP 'No Public Access' not covered by another record."
+      },
+      "status": "private",
+      "limits": {
+        "en": "No collecting without the landowner's written permission.",
+        "zh": "未经土地所有者书面许可不得采集。"
+      },
+      "rules": {
+        "en": "Privately held or NGO-held land; CPAD lists these as 'No Public Access' or 'Restricted Access'. Entry and collecting require owner permission.",
+        "zh": "私人或非营利组织持有的土地；CPAD标注为'禁止公众进入'或'限制进入'。进入及采集需所有者许可。"
+      },
+      "permit": null,
+      "commercial": "unknown",
+      "sources": [],
+      "confidence": "unverified",
+      "closures_checked": {
+        "en": "N/A.",
+        "zh": "不适用。"
+      },
+      "notes": {
+        "en": "Classification from CPAD ownership/access attributes (queried 2026-11-27 from gis.cnra.ca.gov CPAD_AgencyLevel), not from owner rules. 'Big River' and 'Salmon Creek' here are The Conservation Fund forests, distinct from the Big River unit of Mendocino Headlands State Park.",
+        "zh": "依据CPAD所有权/进入属性（2026-11-27查询）分类，而非所有者规定。此处'Big River'和'Salmon Creek'为保护基金会林地，不同于门多西诺岬角州立公园的大河单元。"
+      }
+    },
+    {
+      "unit_id": "salt_point_sp",
+      "region_ids": [
+        "salt_point"
+      ],
+      "name": {
+        "en": "Salt Point State Park",
+        "zh": "盐角州立公园"
+      },
+      "agency": "California Department of Parks and Recreation",
+      "match": {
+        "cpad_unit_names": [
+          "Salt Point State Park"
+        ],
+        "agency_names": [
+          "California Department of Parks and Recreation"
+        ]
+      },
+      "status": "collection_permitted",
+      "limits": {
+        "en": "2 lb per person per day. Organized group events (with Special Event Permit): 3 lb per person or one mushroom (whichever is greater) per day.",
+        "zh": "每人每天2磅。有组织的团体活动（须持特别活动许可）：每人每天3磅或1朵（取较大者）。"
+      },
+      "rules": {
+        "en": "Personal use only; no collection for commercial sale. Collect only where permitted; not in developed areas (campgrounds, State employee housing). Park only in day-use lots, Stump Beach lot, or safe Highway 1 pull-outs. Don't disturb vegetation or leave discarded mushrooms on trails. Organized groups (advertised events, fee-charging, mycological societies, university classes, or >10 people) MUST obtain a Special Event Permit (Superintendent's Order No. 651-23-005).",
+        "zh": "仅限个人使用，禁止为商业销售采集。只在允许区域采集；不得在开发区（露营地、州政府员工住房）采集。仅可在日间停车场、Stump Beach停车场或1号公路安全路肩停车。勿扰动植被，勿将丢弃的蘑菇留在步道上。有组织团体（公开宣传、收费、真菌学会、大学课程或超过10人）必须申请特别活动许可（第651-23-005号总监令）。"
+      },
+      "permit": {
+        "required": false,
+        "how": {
+          "en": "Individuals: no permit. Organized groups: Special Event Permit from the Russian River Sector Office, Duncans Mills.",
+          "zh": "个人：无需许可。有组织团体：向邓肯斯米尔斯俄罗斯河片区办公室申请特别活动许可。"
+        },
+        "url": "https://www.parks.ca.gov/?page_id=31803",
+        "applies_to": "organized_groups"
+      },
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Salt Point State Park – Park Information, 'Mushroom Foraging' (page undated)",
+          "url": "https://www.parks.ca.gov/?page_id=31803",
+          "publisher": "California Department of Parks and Recreation",
+          "accessed": "2026-11-27",
+          "quote": "Current mushroom regulations for Salt Point State Park are: A maximum limit of 2 lbs per day, per person. ... No collection for commercial sale is permitted. ... Fort Ross State Historic Park and Kruse Rhododendron Reserve are all prohibited gather areas."
+        },
+        {
+          "title": "Salt Point State Park – Park Information, 'Mushroom Foraging' (organized groups)",
+          "url": "https://www.parks.ca.gov/?page_id=31803",
+          "publisher": "California Department of Parks and Recreation",
+          "accessed": "2026-11-27",
+          "quote": "Organized groups ... (Sonoma Mendocino Coast District Superintendent's Order No. 651-23-005) MUST acquire a Special Event Permit at the Russian River Sector Office in Duncans Mills. A limit of 3 lbs per person or one mushroom/fungi (whichever is greater) per day is allowed for group collection activities."
+        },
+        {
+          "title": "Cal. Code Regs. tit. 14, § 4306 – Plants and Driftwood",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-4306",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "No person shall willfully or negligently pick, dig up, cut, mutilate, destroy, injure, disturb, move, molest, burn, or carry away any tree or plant or portion thereof ... except in specific units when authorization by the Department to take berries, or gather mushrooms, or gather pine cones, or collect driftwood is posted at the headquarters of the unit to which the authorization applies. Any collecting allowed by authority of this section may be done for personal use only and not for commercial purposes."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "Salt Point park page read 2026-11-27: only 'Visitor Center: CLOSED INDEFINITELY' found; no trail/area closures listed. None found in sources checked on 2026-11-27.",
+        "zh": "2026-11-27查阅盐角园区页面：仅见'游客中心无限期关闭'；未列出步道/区域关闭。"
+      },
+      "notes": {
+        "en": "The often-quoted 5 lb limit is the 14 CCR §4306(b) statewide ceiling and is outdated for Salt Point — the current posted limit is 2 lb. The park page is undated; Superintendent's Order 651-23-005 itself was not read. Secondary reports of a future training/daily-permit system were not confirmed in any primary source. Gerstle Cove SMR (marine) is not mentioned in the mushroom rules. Kruse Rhododendron SNR (adjacent) and Fort Ross SHP are prohibited — boundaries are close, check your location.",
+        "zh": "常被引用的5磅限额是14 CCR §4306(b)的全州上限，对盐角已过时——当前张贴限额为2磅。园区页面无日期；第651-23-005号总监令原文未阅读。关于将来实行培训/每日许可的二手报道未在一手资料中得到证实。格斯特尔湾海洋保护区未在蘑菇规定中提及。毗邻的克鲁斯杜鹃花自然保护区和罗斯堡历史公园禁止采集——边界相近，请确认所在位置。"
+      }
+    },
+    {
+      "unit_id": "kruse_rhododendron_snr",
+      "region_ids": [
+        "salt_point"
+      ],
+      "name": {
+        "en": "Kruse Rhododendron State Natural Reserve",
+        "zh": "克鲁斯杜鹃花州立自然保护区"
+      },
+      "agency": "California Department of Parks and Recreation",
+      "match": {
+        "cpad_unit_names": [
+          "Kruse Rhododendron State Natural Reserve"
+        ],
+        "agency_names": [
+          "California Department of Parks and Recreation"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None — mushroom collecting not allowed.",
+        "zh": "无——不允许采集蘑菇。"
+      },
+      "rules": {
+        "en": "Mushroom gathering is prohibited everywhere in the reserve; pets and bicycles not permitted on trails.",
+        "zh": "保护区内全面禁止采集蘑菇；步道禁止宠物和自行车。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Salt Point State Park – Park Information, 'Mushroom Foraging' (page undated)",
+          "url": "https://www.parks.ca.gov/?page_id=31803",
+          "publisher": "California Department of Parks and Recreation",
+          "accessed": "2026-11-27",
+          "quote": "Current mushroom regulations for Salt Point State Park are: A maximum limit of 2 lbs per day, per person. ... No collection for commercial sale is permitted. ... Fort Ross State Historic Park and Kruse Rhododendron Reserve are all prohibited gather areas."
+        },
+        {
+          "title": "Salt Point State Park infosheet (PDF, modified 2025-10-14) – Kruse Rhododendron SNR paragraph",
+          "url": "https://www.parks.ca.gov/pages/453/files/SaltPointSP_Infosheet_101425_FINAL.pdf",
+          "publisher": "California Department of Parks and Recreation",
+          "accessed": "2026-11-27",
+          "quote": "Pets and bicycles are not permitted on the trails, and mushroom gathering is prohibited everywhere."
+        },
+        {
+          "title": "Cal. Code Regs. tit. 14, § 4306 – Plants and Driftwood",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-4306",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "No person shall willfully or negligently pick, dig up, cut, mutilate, destroy, injure, disturb, move, molest, burn, or carry away any tree or plant or portion thereof ... except in specific units when authorization by the Department to take berries, or gather mushrooms, or gather pine cones, or collect driftwood is posted at the headquarters of the unit to which the authorization applies. Any collecting allowed by authority of this section may be done for personal use only and not for commercial purposes."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "Park page read 2026-11-27; current alerts recorded in `closures` where shown.",
+        "zh": "已于2026-11-27查阅园区页面；当前警示记录于`closures`。"
+      },
+      "notes": {
+        "en": "Two State Parks documents read 2026-11-27 both prohibit gathering here. Surrounded by Salt Point SP — the 2 lb allowance does NOT extend into the reserve.",
+        "zh": "2026-11-27阅读的两份州立公园文件均禁止在此采集。本保护区被盐角州立公园包围——2磅许可不适用于保护区内。"
+      }
+    },
+    {
+      "unit_id": "fort_ross_shp",
+      "region_ids": [
+        "salt_point"
+      ],
+      "name": {
+        "en": "Fort Ross State Historic Park",
+        "zh": "罗斯堡州立历史公园"
+      },
+      "agency": "California Department of Parks and Recreation",
+      "match": {
+        "cpad_unit_names": [
+          "Fort Ross State Historic Park"
+        ],
+        "agency_names": [
+          "California Department of Parks and Recreation"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None — mushroom collecting not allowed.",
+        "zh": "无——不允许采集蘑菇。"
+      },
+      "rules": {
+        "en": "Prohibited gathering area (State Parks Salt Point mushroom rules; 14 CCR §4306).",
+        "zh": "禁止采集区（州立公园盐角蘑菇规定；14 CCR §4306）。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Salt Point State Park – Park Information, 'Mushroom Foraging' (page undated)",
+          "url": "https://www.parks.ca.gov/?page_id=31803",
+          "publisher": "California Department of Parks and Recreation",
+          "accessed": "2026-11-27",
+          "quote": "Current mushroom regulations for Salt Point State Park are: A maximum limit of 2 lbs per day, per person. ... No collection for commercial sale is permitted. ... Fort Ross State Historic Park and Kruse Rhododendron Reserve are all prohibited gather areas."
+        },
+        {
+          "title": "Cal. Code Regs. tit. 14, § 4306 – Plants and Driftwood",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-4306",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "No person shall willfully or negligently pick, dig up, cut, mutilate, destroy, injure, disturb, move, molest, burn, or carry away any tree or plant or portion thereof ... except in specific units when authorization by the Department to take berries, or gather mushrooms, or gather pine cones, or collect driftwood is posted at the headquarters of the unit to which the authorization applies. Any collecting allowed by authority of this section may be done for personal use only and not for commercial purposes."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "Park page read 2026-11-27; current alerts recorded in `closures` where shown.",
+        "zh": "已于2026-11-27查阅园区页面；当前警示记录于`closures`。"
+      },
+      "notes": {
+        "en": "Named as a prohibited gathering area on the Salt Point mushroom page (read 2026-11-27).",
+        "zh": "盐角蘑菇规定页面明确列为禁止采集区（2026-11-27阅读）。"
+      }
+    },
+    {
+      "unit_id": "sonoma_county_regional_parks",
+      "region_ids": [
+        "salt_point"
+      ],
+      "name": {
+        "en": "Sonoma County Regional Parks (Stillwater Cove Regional Park)",
+        "zh": "索诺玛县区域公园（静水湾区域公园）"
+      },
+      "agency": "Sonoma County Regional Parks Dept., County of",
+      "match": {
+        "cpad_unit_names": [
+          "Stillwater Cove Regional Park",
+          "Stillwater Cove"
+        ],
+        "agency_names": [
+          "Sonoma County Regional Parks Dept., County of"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None.",
+        "zh": "无。"
+      },
+      "rules": {
+        "en": "All plants, mushrooms, animals, shells and geologic features, living or dead, are protected and may not be removed.",
+        "zh": "所有植物、蘑菇、动物、贝壳及地质特征，无论死活，均受保护，不得移走。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Park Policies – Natural Resources",
+          "url": "https://parks.sonomacounty.ca.gov/visit/park-policies",
+          "publisher": "Sonoma County Regional Parks",
+          "accessed": "2026-11-27",
+          "quote": "All plants, mushrooms, animals, shells and geologic features, living or dead are protected and may not be removed."
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Policy page read 2026-11-27; underlying county ordinance section not read.",
+        "zh": "政策页面于2026-11-27阅读；未阅读县条例原文。"
+      }
+    },
+    {
+      "unit_id": "blm_ccnm",
+      "region_ids": [
+        "salt_point",
+        "point_reyes",
+        "jdsf"
+      ],
+      "name": {
+        "en": "BLM lands (California Coastal National Monument rocks/islets; other BLM parcels)",
+        "zh": "土地管理局土地（加州海岸国家纪念地礁岩等）"
+      },
+      "agency": "United States Bureau of Land Management",
+      "match": {
+        "cpad_unit_names": [
+          "California Coastal National Monument",
+          "BLM"
+        ],
+        "agency_names": [
+          "United States Bureau of Land Management"
+        ]
+      },
+      "status": "unknown",
+      "limits": {
+        "en": "Unknown.",
+        "zh": "未知。"
+      },
+      "rules": {
+        "en": "No mushroom rule researched. The Coastal National Monument is offshore rocks and islets — not mushroom habitat. A large CPAD 'BLM' unit intersects the jdsf bbox envelope; whether any of it lies inside the bbox needs a geometric check.",
+        "zh": "未研究蘑菇规定。海岸国家纪念地为近岸礁岩——非蘑菇生境。CPAD中有一个大型'BLM'单元与jdsf范围外框相交，需几何检查是否确在范围内。"
+      },
+      "permit": null,
+      "commercial": "unknown",
+      "sources": [],
+      "confidence": "unverified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Do not infer permission.",
+        "zh": "不得推定允许。"
+      }
+    },
+    {
+      "unit_id": "jdsf",
+      "region_ids": [
+        "jdsf"
+      ],
+      "name": {
+        "en": "Jackson Demonstration State Forest",
+        "zh": "杰克逊示范州立森林"
+      },
+      "agency": "California Department of Forestry and Fire Protection",
+      "match": {
+        "cpad_unit_names": [
+          "Jackson Demonstration State Forest"
+        ],
+        "agency_names": [
+          "California Department of Forestry and Fire Protection"
+        ]
+      },
+      "status": "permit_required",
+      "limits": {
+        "en": "With a valid Commercial Mushroom Gathering Permit: no daily limit. Without a permit: no gathering at all.",
+        "zh": "持有效的商业蘑菇采集许可：无每日限额。无许可：一律不得采集。"
+      },
+      "rules": {
+        "en": "A CAL FIRE permit is required; its official title is \"Commercial Mushroom Gathering Permit\" ($20/year). In plain terms, this one permit is the only mushroom permit JDSF issues and it is required for EVERYONE — including people picking only for their own dinner. It lets one named person gather any amount (no daily limit) on JDSF only, and also allows selling what they gather. It does not cover anyone else, any other land, or neighboring State Parks. (Collecting without one, or violating it, is a misdemeanor punishable by up to $1,000, 6 months in jail, or both). Carry the permit while gathering; display the mushroom decal/card on your vehicle dash; don't block roads or gates (towing). Permit is non-transferable, one individual; only the permit holder may carry mushroom containers. No digging — soil must be left undisturbed (digging tools = permanent loss of privileges). Closed to gathering: areas posted 'CLOSED', areas shown closed on State Forest maps (around conservation camps, timber harvest areas, research study areas), and all land outside the forest. Mushroom gathering is prohibited in neighboring State Parks and boundaries are poorly marked. Many forest roads are gated in winter — no motor vehicles behind locked gates. Hunting is allowed in season (wear visible colors).",
+        "zh": "须持CAL FIRE许可，其正式名称为\"商业蘑菇采集许可\"（Commercial Mushroom Gathering Permit，每年20美元）。通俗地说：这是JDSF唯一签发的蘑菇许可，所有人都必须持有——包括只为自己食用而采的人。它允许持证本人在JDSF范围内不限量采集（无每日限额），并可出售所采蘑菇；不适用于他人、其他土地或相邻州立公园。（无许可或违反许可采集属轻罪，最高罚款1000美元、监禁6个月或两者并处）。采集时随身携带许可；车辆仪表台须放置蘑菇许可卡；不得堵塞道路或闸门（会被拖车）。许可仅限本人、不可转让；只有持证人可携带蘑菇容器。禁止挖掘——不得扰动土壤（携带挖掘工具者永久取消资格）。禁止采集区域：标有'CLOSED'的区域、州有林地图上标为关闭的区域（保育营地周边、采伐作业区、研究区），以及森林以外的一切土地。相邻州立公园禁止采集蘑菇，且边界标识不清。冬季许多林道设闸——锁闸后禁止机动车。狩猎季可狩猎（请穿醒目服装）。"
+      },
+      "permit": {
+        "required": true,
+        "official_title": "Commercial Mushroom Gathering Permit",
+        "how": {
+          "en": "Apply for the \"Commercial Mushroom Gathering Permit\" (the only type issued; required even for personal use). By mail only (cannot be issued in person). Mail the application form, a self-addressed stamped envelope and a $20 check/money order payable to 'Cal Fire' to: CAL FIRE – Jackson Demonstration State Forest, 802 N. Main St., Fort Bragg, CA 95437. Allow 10–14 days (Priority Mail speeds return). Permits run on the fiscal year and ALL expire June 30. No gathering until the permit is received and signed. Questions: (707) 964-5674.",
+          "zh": "申请\"商业蘑菇采集许可\"（唯一类型；个人食用也须持有）。仅限邮寄申请（不能现场办理）。将申请表、贴好邮票的回邮信封及抬头为'Cal Fire'的20美元支票/汇票寄至：CAL FIRE – Jackson Demonstration State Forest, 802 N. Main St., Fort Bragg, CA 95437。需10–14天（使用优先邮件可加快）。许可按财年发放，全部于6月30日到期。收到并签署许可前不得采集。咨询电话：(707) 964-5674。"
+        },
+        "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/recreation-maps-and-permits/mushroom-permit-by-mail-packet2.pdf",
+        "cost_usd": 20,
+        "valid": "July 1 – June 30 (fiscal year)",
+        "applies_to": "all_gatherers"
+      },
+      "commercial": "permit",
+      "sources": [
+        {
+          "title": "JDSF Mushroom Permit Information (by-mail packet, PDF modified 2024-08-06)",
+          "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/recreation-maps-and-permits/mushroom-permit-by-mail-packet2.pdf",
+          "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+          "accessed": "2026-11-27",
+          "quote": "Mushroom gathering is allowed on Jackson Demonstration State Forest with a permit only. State Forest regulations will be strictly enforced. Violation of State Forest regulations is a misdemeanor."
+        },
+        {
+          "title": "JDSF Mushroom Permit Information – Notice (official permit title)",
+          "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/recreation-maps-and-permits/mushroom-permit-by-mail-packet2.pdf",
+          "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+          "accessed": "2026-11-27",
+          "quote": "I understand that I cannot gather mushrooms until I have received my copy of the official Commercial Mushroom Gathering Permit via U.S. Mail and signed it."
+        },
+        {
+          "title": "JDSF Mushroom Permit Information – Q&A",
+          "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/recreation-maps-and-permits/mushroom-permit-by-mail-packet2.pdf",
+          "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+          "accessed": "2026-11-27",
+          "quote": "Commercial permits are $20.00 annually. There is no daily limit for gathering under this permit."
+        },
+        {
+          "title": "JDSF Mushroom Permit Information – Rule 4",
+          "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/recreation-maps-and-permits/mushroom-permit-by-mail-packet2.pdf",
+          "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+          "accessed": "2026-11-27",
+          "quote": "Commercial Mushroom Permits are limited to one individual, and are non-transferable. Mushrooms collected under a valid Commercial permit can be sold."
+        },
+        {
+          "title": "JDSF Mushroom Permit Information – 'Where can I gather?'",
+          "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/recreation-maps-and-permits/mushroom-permit-by-mail-packet2.pdf",
+          "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+          "accessed": "2026-11-27",
+          "quote": "Be aware that the boundaries with State Parks are not extensively marked. Mushroom gathering is prohibited in neighboring State Parks."
+        },
+        {
+          "title": "Jackson Demonstration State Forest (CAL FIRE web page; live site returned HTTP 403 to automated fetch — read via Internet Archive snapshot of 2026-08-09)",
+          "url": "https://www.fire.ca.gov/what-we-do/natural-resource-management/demonstration-state-forests/jackson-demonstration-state-forest",
+          "publisher": "CAL FIRE",
+          "accessed": "2026-11-27",
+          "quote": "Mushroom permits are issued on a Fiscal Year basis i.e. July 1 through Jun 30; all permits expire on June 30th regardless of when they were issued. ... All Permits by mail only at this time.",
+          "retrieved_via": "https://web.archive.org/web/20260809200304/https://www.fire.ca.gov/what-we-do/natural-resource-management/demonstration-state-forests/jackson-demonstration-state-forest/"
+        }
+      ],
+      "confidence": "verified",
+      "closures_checked": {
+        "en": "JDSF closure notices (Road 202/250, Road 350/Camp 1) read 2026-11-27 from CAL FIRE CDN; the live JDSF web page was blocked (HTTP 403) and was read via a 2026-08-09 archive snapshot — newer notices may exist. Call (707) 964-5674.",
+        "zh": "2026-11-27从CAL FIRE文件服务器阅读了JDSF关闭通知（202/250号路、350号路/一号营地）；JDSF网页被拦截（403），通过2026-08-09存档快照阅读——可能有更新通知。请致电 (707) 964-5674。"
+      },
+      "notes": {
+        "en": "Official title (CAL FIRE packet): 'Commercial Mushroom Gathering Permit', $20/year. 'Commercial' is CAL FIRE's name for the single permit type; it is not a separate tier — recreational/personal pickers must obtain this same permit. No separate or free personal-use permit was found. Permit packet (PDF modified 2024-08-06) read directly from the CAL FIRE CDN on 2026-11-27. The fiscal-year validity statement comes from the archived web page (2026-08-09). Caspar Creek Experimental Watershed is a research area — treat research study areas as closed unless posted otherwise. Mendocino National Forest lies outside the bbox.",
+        "zh": "正式名称（CAL FIRE文件）：'商业蘑菇采集许可'（Commercial Mushroom Gathering Permit），每年20美元。'商业'只是CAL FIRE对这唯一许可类型的称呼，并非另一级别——休闲/个人采集者也须申请此许可。未发现单独或免费的个人许可。许可文件（PDF修改于2024-08-06）于2026-11-27直接从CAL FIRE服务器读取。财年有效期说明来自存档网页（2026-08-09）。卡斯帕溪实验流域为研究区——除非另有标示，视研究区为关闭。门多西诺国家森林在范围外。"
+      }
+    },
+    {
+      "unit_id": "mendocino_state_parks",
+      "region_ids": [
+        "jdsf"
+      ],
+      "name": {
+        "en": "Mendocino coast State Parks (Mendocino Headlands incl. Big River unit, Russian Gulch, Van Damme, Jug Handle SNR, Caspar Headlands, MacKerricher, Point Cabrillo, Montgomery Woods, Mendocino Woodlands)",
+        "zh": "门多西诺海岸州立公园（含门多西诺岬角及大河单元、俄罗斯峡谷、范达姆、壶柄自然保护区、卡斯帕岬角、麦克里彻、卡布里约角、蒙哥马利森林、门多西诺林地）"
+      },
+      "agency": "California Department of Parks and Recreation",
+      "match": {
+        "cpad_unit_names": [
+          "Mendocino Headlands State Park",
+          "Russian Gulch State Park",
+          "Van Damme State Park",
+          "Jug Handle State Natural Reserve",
+          "Caspar Headlands State Beach",
+          "MacKerricher State Park",
+          "Point Cabrillo Light Station",
+          "Montgomery Woods State Natural Reserve",
+          "Mendocino Woodlands State Park"
+        ],
+        "agency_names": [
+          "California Department of Parks and Recreation"
+        ]
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None — mushroom collecting not allowed.",
+        "zh": "无——不允许采集蘑菇。"
+      },
+      "rules": {
+        "en": "14 CCR §4306(a) prohibits picking or carrying away any plant or portion thereof in State Park units unless the Department has posted an authorization to gather mushrooms at the unit headquarters. No such authorization was found for this unit.",
+        "zh": "《加州法规》第14编§4306(a)禁止在州立公园内采摘或带走任何植物或其部分，除非公园总部张贴了允许采集蘑菇的授权。未发现本单元有此授权。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "JDSF Mushroom Permit Information – 'Where can I gather?'",
+          "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/recreation-maps-and-permits/mushroom-permit-by-mail-packet2.pdf",
+          "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+          "accessed": "2026-11-27",
+          "quote": "Be aware that the boundaries with State Parks are not extensively marked. Mushroom gathering is prohibited in neighboring State Parks."
+        },
+        {
+          "title": "Cal. Code Regs. tit. 14, § 4306 – Plants and Driftwood",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-4306",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "No person shall willfully or negligently pick, dig up, cut, mutilate, destroy, injure, disturb, move, molest, burn, or carry away any tree or plant or portion thereof ... except in specific units when authorization by the Department to take berries, or gather mushrooms, or gather pine cones, or collect driftwood is posted at the headquarters of the unit to which the authorization applies. Any collecting allowed by authority of this section may be done for personal use only and not for commercial purposes."
+        }
+      ],
+      "confidence": "partially_verified",
+      "closures_checked": {
+        "en": "Park page read 2026-11-27; current alerts recorded in `closures` where shown.",
+        "zh": "已于2026-11-27查阅园区页面；当前警示记录于`closures`。"
+      },
+      "notes": {
+        "en": "14 CCR §4306 read 2026-11-27; CAL FIRE's JDSF permit packet states mushroom gathering is prohibited in neighboring State Parks. Park pages for Mendocino Headlands, Russian Gulch, Van Damme and Jug Handle were checked 2026-11-27 and contain no mushroom authorization (and no explicit mention). Not 'verified' because no unit-specific State Parks prohibition text was read. Big River unit is inside the CPAD 'Mendocino Headlands State Park' polygon. Mendocino Woodlands SP is operated by the Mendocino Woodlands Camp Association (CPAD MNG_AGENCY) — match on UNIT_NAME.",
+        "zh": "已于2026-11-27阅读14 CCR §4306；CAL FIRE的JDSF许可文件声明相邻州立公园禁止采集蘑菇。2026-11-27查阅了门多西诺岬角、俄罗斯峡谷、范达姆和壶柄的园区页面，均无蘑菇采集授权（也无明确提及）。因未读到各单元的明确禁止条文，标为部分核实。大河单元位于CPAD'门多西诺岬角州立公园'多边形内。门多西诺林地州立公园由林地营地协会运营——请按UNIT_NAME匹配。"
+      }
+    },
+    {
+      "unit_id": "mendocino_private_timberland",
+      "region_ids": [
+        "jdsf"
+      ],
+      "name": {
+        "en": "Private timberland & private land (e.g. Mendocino Redwood Company, Lyme/Campbell Global holdings)",
+        "zh": "私有林地及私人土地（如门多西诺红木公司等）"
+      },
+      "agency": "Private",
+      "match": {
+        "cpad_unit_names": [],
+        "agency_names": [],
+        "match_field_hint": "Private industrial timberland is generally NOT in CPAD. Any land in the bbox outside a CPAD polygon should be treated as private/unknown, never as open."
+      },
+      "status": "private",
+      "limits": {
+        "en": "No collecting without the landowner's written permission.",
+        "zh": "未经土地所有者书面许可不得采集。"
+      },
+      "rules": {
+        "en": "Private property; trespass laws apply. A JDSF permit does not authorize collecting on adjoining private land.",
+        "zh": "私人财产；适用非法侵入法律。JDSF许可不授权在相邻私人土地采集。"
+      },
+      "permit": null,
+      "commercial": "unknown",
+      "sources": [
+        {
+          "title": "JDSF Mushroom Permit Information – restricted areas",
+          "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/recreation-maps-and-permits/mushroom-permit-by-mail-packet2.pdf",
+          "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+          "accessed": "2026-11-27",
+          "quote": "Lands off the State Forest (without specific written permission of the landowner). The permit is for collecting on the State Forest only and DOES NOT authorize collection anywhere else."
+        }
+      ],
+      "confidence": "partially_verified",
+      "closures_checked": {
+        "en": "N/A.",
+        "zh": "不适用。"
+      },
+      "notes": {
+        "en": "Ownership of specific parcels not researched; no parcel geometry supplied.",
+        "zh": "未研究具体地块所有权；未提供地块几何。"
+      }
+    },
+    {
+      "unit_id": "mendocino_local_parks",
+      "region_ids": [
+        "jdsf"
+      ],
+      "name": {
+        "en": "Local parks (City of Fort Bragg parks, Brooktrails Redwood Park, Mendocino Land Trust public sites, etc.)",
+        "zh": "地方公园（布拉格堡市公园、布鲁克特雷尔红木公园、门多西诺土地信托公共地点等）"
+      },
+      "agency": "Various local agencies",
+      "match": {
+        "cpad_unit_names": [
+          "Noyo Headlands Park",
+          "Otis R. Johnson Wilderness Park",
+          "Pomo Bluffs Park",
+          "Fort Bragg Coastal Park",
+          "Harold O. Bainbridge Park",
+          "Redwood Park",
+          "Hare Creek Beach",
+          "Albert Cattalini Conservancy",
+          "Raven's Call"
+        ],
+        "agency_names": [
+          "Fort Bragg, City of",
+          "Brooktrails Community Services District",
+          "Friends of the Enchanted Meadow"
+        ]
+      },
+      "status": "unknown",
+      "limits": {
+        "en": "Unknown.",
+        "zh": "未知。"
+      },
+      "rules": {
+        "en": "Not researched. No documented permission.",
+        "zh": "未研究。无书面许可记录。"
+      },
+      "permit": null,
+      "commercial": "unknown",
+      "sources": [],
+      "confidence": "unverified",
+      "closures_checked": {
+        "en": "Not checked.",
+        "zh": "未查阅。"
+      },
+      "notes": {
+        "en": "Do not infer permission.",
+        "zh": "不得推定允许。"
+      }
+    },
+    {
+      "unit_id": "ca_state_parks_default",
+      "region_ids": [
+        "east_bay",
+        "point_reyes",
+        "salt_point",
+        "jdsf"
+      ],
+      "name": {
+        "en": "California State Parks — any unit without a specific record",
+        "zh": "加州州立公园——无单独记录的其他单元"
+      },
+      "agency": "California Department of Parks and Recreation",
+      "match": {
+        "cpad_unit_names": [],
+        "agency_names": [
+          "California Department of Parks and Recreation"
+        ],
+        "match_field_hint": "Fallback for State Parks polygons not matched by a more specific unit record (e.g. Albany State Marine Reserve)."
+      },
+      "status": "observation_only",
+      "limits": {
+        "en": "None unless the unit posts an authorization (statewide ceiling 5 lb/day, personal use only).",
+        "zh": "除非该单元张贴授权，否则无（全州上限每天5磅、仅限个人使用）。"
+      },
+      "rules": {
+        "en": "14 CCR §4306(a) prohibits picking or carrying away plants or portions thereof unless the Department posts a mushroom-gathering authorization at the unit headquarters; any such collecting is personal-use only, never commercial. §4306(b) caps gathering at 5 lb/day.",
+        "zh": "14 CCR §4306(a)禁止采摘或带走植物或其部分，除非公园总部张贴了蘑菇采集授权；任何此类采集仅限个人使用，不得商业化。§4306(b)上限每天5磅。"
+      },
+      "permit": null,
+      "commercial": "prohibited",
+      "sources": [
+        {
+          "title": "Cal. Code Regs. tit. 14, § 4306 – Plants and Driftwood",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-4306",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "No person shall willfully or negligently pick, dig up, cut, mutilate, destroy, injure, disturb, move, molest, burn, or carry away any tree or plant or portion thereof ... except in specific units when authorization by the Department to take berries, or gather mushrooms, or gather pine cones, or collect driftwood is posted at the headquarters of the unit to which the authorization applies. Any collecting allowed by authority of this section may be done for personal use only and not for commercial purposes."
+        },
+        {
+          "title": "Cal. Code Regs. tit. 14, § 4306(b)",
+          "url": "https://www.law.cornell.edu/regulations/california/14-CCR-4306",
+          "publisher": "California Code of Regulations (via Cornell LII)",
+          "accessed": "2026-11-27",
+          "quote": "No person may gather more than five pounds of such material except driftwood each day in the State Park System or State Vehicular Recreation Area and Trail System."
+        }
+      ],
+      "confidence": "partially_verified",
+      "closures_checked": {
+        "en": "N/A.",
+        "zh": "不适用。"
+      },
+      "notes": {
+        "en": "The regulation was read 2026-11-27; whether a given unit has a posted authorization is not verified. 14 CCR does not expressly define mushrooms as plants, but §4306(a) expressly contemplates mushroom-gathering authorizations, so gathering without one is treated as prohibited.",
+        "zh": "法规于2026-11-27阅读；某单元是否张贴授权未核实。第14编未明确将蘑菇定义为植物，但§4306(a)明确规定了蘑菇采集授权，故无授权时视为禁止。"
+      }
+    }
+  ],
+  "closures": [
+    {
+      "closure_id": "ebrpd_tilden_south_park_dr",
+      "unit_id": "ebrpd",
+      "region_id": "east_bay",
+      "title": {
+        "en": "South Park Drive annual newt closure (Tilden)",
+        "zh": "蒂尔登南公园路年度蝾螈迁徙封路"
+      },
+      "geometry_description": {
+        "en": "South Park Drive in Tilden Regional Park between Grizzly Peak Blvd. and Wildcat Canyon Road (road closure; vehicle access).",
+        "zh": "蒂尔登公园南公园路，Grizzly Peak大道至Wildcat Canyon路段（道路封闭）。"
+      },
+      "start": "2026-11-01",
+      "end": "2027-04-02",
+      "recurring_annual": true,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "active"
+      },
+      "source": {
+        "title": "Alerts and Closures",
+        "url": "https://www.ebparks.org/alerts-closures",
+        "publisher": "East Bay Regional Park District",
+        "accessed": "2026-11-27",
+        "quote": "South Park Drive is closed annually between Nov. 1, 2026 and March 31, 2027 for the California newts as they migrate during the rainy season. The re-opening is scheduled for Fri. April 2, 2027."
+      }
+    },
+    {
+      "closure_id": "ebrpd_tilden_fuels",
+      "unit_id": "ebrpd",
+      "region_id": "east_bay",
+      "title": {
+        "en": "Intermittent road & trail closures — Tilden fuels reduction",
+        "zh": "蒂尔登减燃料工程间歇性道路及步道关闭"
+      },
+      "geometry_description": {
+        "en": "Roads and trails throughout Tilden Regional Park, Tilden Botanic Garden and Tilden Nature Area (locations vary).",
+        "zh": "蒂尔登区域公园、植物园及自然区各处道路与步道（位置不定）。"
+      },
+      "start": "2026-05-01",
+      "end": "2026-12-31",
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "active"
+      },
+      "source": {
+        "title": "Alerts and Closures",
+        "url": "https://www.ebparks.org/alerts-closures",
+        "publisher": "East Bay Regional Park District",
+        "accessed": "2026-11-27",
+        "quote": "The East Bay Regional Park District will be implementing several large fuels reduction projects in Tilden Regional Park between May and December of 2026 creating impacts to park roads and trails throughout the park."
+      }
+    },
+    {
+      "closure_id": "ebrpd_sibley_round_top",
+      "unit_id": "ebrpd",
+      "region_id": "east_bay",
+      "title": {
+        "en": "Round Top Loop Trail (south side) — tree removal",
+        "zh": "圆顶环线南段——树木清除"
+      },
+      "geometry_description": {
+        "en": "South side of Round Top Loop Trail, Sibley Volcanic Regional Preserve, between Skyline Trail and Quarry Pit Trail.",
+        "zh": "西布利火山区域保护区圆顶环线南段，Skyline步道至Quarry Pit步道之间。"
+      },
+      "start": "2026-11-16",
+      "end": "2026-11-27",
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "active"
+      },
+      "source": {
+        "title": "Alerts and Closures",
+        "url": "https://www.ebparks.org/alerts-closures",
+        "publisher": "East Bay Regional Park District",
+        "accessed": "2026-11-27",
+        "quote": "The south side of Round Top Loop Trail at Sibley Regional Preserve between Skyline Trail and Quarry Pit Trail between Nov. 16 - 27, 2026 for a large tree removal."
+      },
+      "notes": {
+        "en": "Scheduled to end on the verification date.",
+        "zh": "计划于核实当日结束。"
+      }
+    },
+    {
+      "closure_id": "ebrpd_redwood_stream_trail",
+      "unit_id": "ebrpd",
+      "region_id": "east_bay",
+      "title": {
+        "en": "Stream Trail at Old Church closed for repairs (Reinhardt Redwood)",
+        "zh": "莱因哈特红木公园Stream步道（Old Church段）维修关闭"
+      },
+      "geometry_description": {
+        "en": "Section of Stream Trail at Old Church, Dr. Aurelia Reinhardt Redwood Regional Park.",
+        "zh": "莱因哈特红木区域公园Stream步道Old Church段。"
+      },
+      "start": null,
+      "end": null,
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "active_until_further_notice"
+      },
+      "source": {
+        "title": "Alerts and Closures",
+        "url": "https://www.ebparks.org/alerts-closures",
+        "publisher": "East Bay Regional Park District",
+        "accessed": "2026-11-27",
+        "quote": "The section of Stream Trail at Old Church will be closed for repairs until further notice. Updated November 27, 2026."
+      }
+    },
+    {
+      "closure_id": "ebrpd_wildcat_creek_trail",
+      "unit_id": "ebrpd",
+      "region_id": "east_bay",
+      "title": {
+        "en": "Wildcat Creek Regional Trail partial closure",
+        "zh": "野猫溪区域步道部分关闭"
+      },
+      "geometry_description": {
+        "en": "Wildcat Creek Regional Trail between Giaramita Street and Rumrill Boulevard (San Pablo; may lie just west of the bbox).",
+        "zh": "野猫溪区域步道Giaramita街至Rumrill大道段（圣帕布罗；可能在范围西侧外）。"
+      },
+      "start": "2026-05-01",
+      "end": "2026-12-31",
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "active"
+      },
+      "source": {
+        "title": "Alerts and Closures",
+        "url": "https://www.ebparks.org/alerts-closures",
+        "publisher": "East Bay Regional Park District",
+        "accessed": "2026-11-27",
+        "quote": "Contra Costa County Public Works will be working on a portion of the Wildcat Creek Regional Trail between Giaramita Street and Rumrill Boulevard. It will be closed between May - December 2026."
+      }
+    },
+    {
+      "closure_id": "pore_ranch_cores",
+      "unit_id": "pore",
+      "region_id": "point_reyes",
+      "title": {
+        "en": "Ranch operational complexes and vacant ranch cores closed",
+        "zh": "牧场作业区及空置牧场核心区关闭"
+      },
+      "geometry_description": {
+        "en": "Developed ranch complexes (feeding areas, equipment/feed storage, outbuildings, access roads through complexes) and vacant ranch core areas within PORE/GGNRA pastoral zone.",
+        "zh": "雷耶斯角/GGNRA牧区内的牧场开发区（饲喂区、设备/饲料储存、附属建筑、穿越作业区的道路）及空置牧场核心区。"
+      },
+      "start": null,
+      "end": null,
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "standing"
+      },
+      "source": {
+        "title": "Superintendent's Compendium – Point Reyes NS (updated 2025-11-18)",
+        "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+        "publisher": "U.S. National Park Service",
+        "accessed": "2026-11-27",
+        "quote": "The operational complexes for ranches with permitted agricultural activities are closed to public use. ... Vacant Ranch Core areas are closed to public use/entry."
+      }
+    },
+    {
+      "closure_id": "pore_bird_rock",
+      "unit_id": "pore",
+      "region_id": "point_reyes",
+      "title": {
+        "en": "Bird Rock closed year-round",
+        "zh": "鸟岩全年关闭"
+      },
+      "geometry_description": {
+        "en": "Bird Rock (off Tomales Point coast).",
+        "zh": "鸟岩（托马利斯角外海）。"
+      },
+      "start": null,
+      "end": null,
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "standing"
+      },
+      "source": {
+        "title": "Superintendent's Compendium – Point Reyes NS (updated 2025-11-18)",
+        "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+        "publisher": "U.S. National Park Service",
+        "accessed": "2026-11-27",
+        "quote": "Bird Rock is closed year-round to visitor use."
+      }
+    },
+    {
+      "closure_id": "pore_kehoe_tomales_cliffs",
+      "unit_id": "pore",
+      "region_id": "point_reyes",
+      "title": {
+        "en": "Kehoe to Tomales Point ocean-facing cliffs closed",
+        "zh": "Kehoe海滩至托马利斯角面海悬崖关闭"
+      },
+      "geometry_description": {
+        "en": "Ocean-facing cliff areas from Kehoe Beach to Tomales Point (except at Bird Rock / designated sites).",
+        "zh": "Kehoe海滩至托马利斯角的面海悬崖区域。"
+      },
+      "start": null,
+      "end": null,
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "standing"
+      },
+      "source": {
+        "title": "Superintendent's Compendium – Point Reyes NS (updated 2025-11-18)",
+        "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+        "publisher": "U.S. National Park Service",
+        "accessed": "2026-11-27",
+        "quote": "Ocean-facing cliff areas from Kehoe Beach to Tomales Point are closed except at the Bird Rock"
+      }
+    },
+    {
+      "closure_id": "pore_headlands_lighthouse",
+      "unit_id": "pore",
+      "region_id": "point_reyes",
+      "title": {
+        "en": "Headland cliffs & off-trail west of Lighthouse closed",
+        "zh": "岬角悬崖及灯塔以西步道外区域关闭"
+      },
+      "geometry_description": {
+        "en": "All headland cliffs from Lighthouse Visitor Center west around the Lighthouse, east to Chimney Rock and northwest to the Lifeboat Station; all off-trail areas west of the Lighthouse parking lot.",
+        "zh": "灯塔游客中心以西环绕灯塔、东至烟囱岩、西北至救生站的所有岬角悬崖；灯塔停车场以西所有步道外区域。"
+      },
+      "start": null,
+      "end": null,
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "standing"
+      },
+      "source": {
+        "title": "Superintendent's Compendium – Point Reyes NS (updated 2025-11-18)",
+        "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+        "publisher": "U.S. National Park Service",
+        "accessed": "2026-11-27",
+        "quote": "All off-trail areas west of the Lighthouse Parking Lot are closed. ... All cliff areas of the headlands are closed to public access."
+      }
+    },
+    {
+      "closure_id": "pore_elephant_seal",
+      "unit_id": "pore",
+      "region_id": "point_reyes",
+      "title": {
+        "en": "Elephant seal pupping-season closures",
+        "zh": "象海豹繁殖季关闭"
+      },
+      "geometry_description": {
+        "en": "Beach from Chimney Rock Lifeboat Station to Chimney Rock; southern end of South Point Reyes Beach to the Lighthouse (as signed); Drakes Beach access road when unstaffed (~mid-Dec–April).",
+        "zh": "烟囱岩救生站至烟囱岩海滩；南雷耶斯海滩南端至灯塔（以标示为准）；无人值守时德雷克斯海滩通道（约12月中至4月）。"
+      },
+      "start": "2026-12-15",
+      "end": "2027-03-31",
+      "recurring_annual": true,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "upcoming"
+      },
+      "source": {
+        "title": "Superintendent's Compendium – Point Reyes NS (updated 2025-11-18)",
+        "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+        "publisher": "U.S. National Park Service",
+        "accessed": "2026-11-27",
+        "quote": "From December 15 to March 31 the following areas are closed to all entry to protect elephant seals during pupping season"
+      },
+      "notes": {
+        "en": "Recurring annually; next period starts 2026-12-15.",
+        "zh": "每年重复；下一期自2026-12-15开始。"
+      }
+    },
+    {
+      "closure_id": "pore_harbor_seal",
+      "unit_id": "pore",
+      "region_id": "point_reyes",
+      "title": {
+        "en": "Harbor seal pupping areas (Double Point, Drakes Estero)",
+        "zh": "港海豹繁殖区（Double Point、德雷克斯河口）"
+      },
+      "geometry_description": {
+        "en": "Double Point and Drakes Estero harbor seal pupping areas (as signed).",
+        "zh": "Double Point及德雷克斯河口港海豹繁殖区（以标示为准）。"
+      },
+      "start": "2027-03-01",
+      "end": "2027-06-30",
+      "recurring_annual": true,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "inactive_seasonal"
+      },
+      "source": {
+        "title": "Superintendent's Compendium – Point Reyes NS (updated 2025-11-18)",
+        "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+        "publisher": "U.S. National Park Service",
+        "accessed": "2026-11-27",
+        "quote": "Double Point and Drakes Estero harbor seal pupping areas (as signed) are closed to all entry from March 1 to June 30 of each year."
+      }
+    },
+    {
+      "closure_id": "pore_snowy_plover",
+      "unit_id": "pore",
+      "region_id": "point_reyes",
+      "title": {
+        "en": "Great Beach snowy plover weekend closure",
+        "zh": "大海滩雪鸻周末关闭"
+      },
+      "geometry_description": {
+        "en": "Point Reyes (Great) Beach between North Beach parking lot and Abbotts Lagoon, Sat/Sun/federal holidays.",
+        "zh": "北海滩停车场至Abbotts泻湖之间的大海滩，周六日及联邦假日。"
+      },
+      "start": "Saturday before Memorial Day",
+      "end": "Labor Day",
+      "recurring_annual": true,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "inactive_seasonal"
+      },
+      "source": {
+        "title": "Superintendent's Compendium – Point Reyes NS (updated 2025-11-18)",
+        "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+        "publisher": "U.S. National Park Service",
+        "accessed": "2026-11-27",
+        "quote": "The Point Reyes (Great) beach between the North Beach Parking lot and Abbotts Lagoon is closed to all entry by visitors each Saturday and Sunday and Federal Holidays from the Saturday immediately preceding Memorial Day through Labor Day."
+      }
+    },
+    {
+      "closure_id": "pore_mt_vision_rd",
+      "unit_id": "pore",
+      "region_id": "point_reyes",
+      "title": {
+        "en": "Mount Vision Road closed to vehicles in high fire danger",
+        "zh": "高火险时远景山路禁止车辆"
+      },
+      "geometry_description": {
+        "en": "Mount Vision Road (vehicle access).",
+        "zh": "远景山路（车辆通行）。"
+      },
+      "start": null,
+      "end": null,
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "conditional"
+      },
+      "source": {
+        "title": "Superintendent's Compendium – Point Reyes NS (updated 2025-11-18)",
+        "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+        "publisher": "U.S. National Park Service",
+        "accessed": "2026-11-27",
+        "quote": "Mount Vision Road will be closed to vehicles during Very High, Extreme or Red Flag fire danger."
+      }
+    },
+    {
+      "closure_id": "jdsf_rd_202_250",
+      "unit_id": "jdsf",
+      "region_id": "jdsf",
+      "title": {
+        "en": "Roads 202 & 250 closed (road/restoration work, Chamberlain Creek culvert)",
+        "zh": "202和250号林道关闭（道路/修复工程）"
+      },
+      "geometry_description": {
+        "en": "JDSF Roads 202 and 250 (Big River watershed / Chamberlain Creek area); closed to ALL vehicles and recreation incl. hiking, biking, horseback riding.",
+        "zh": "JDSF 202及250号林道（大河流域/张伯伦溪一带）；禁止所有车辆及游憩活动，包括徒步、骑行、骑马。"
+      },
+      "start": "2026-07-24",
+      "end": "end of 2026 dry season (no date given)",
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "unknown"
+      },
+      "source": {
+        "title": "Public Notice – Road Closure, Road 202 & 250 (July 24, 2026)",
+        "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/2026-files/road-250-and-202-closure_public-notice.pdf",
+        "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+        "accessed": "2026-11-27",
+        "quote": "Jackson Demonstration State Forest (JDSF) are closing Roads 202 and 250 for the remaining dry season. The road closures prohibit the use of all vehicles and recreation traffic, including hiking, bicycling and horseback riding."
+      },
+      "notes": {
+        "en": "Notice says 'for the remaining dry season'; whether it has been lifted as of 2026-11-27 is unconfirmed. Call (707) 964-5674.",
+        "zh": "通知称'在剩余旱季期间'关闭；截至2026-11-27是否解除未确认。请致电 (707) 964-5674。"
+      }
+    },
+    {
+      "closure_id": "jdsf_rd_350_camp1",
+      "unit_id": "jdsf",
+      "region_id": "jdsf",
+      "title": {
+        "en": "Road 350 and Camp 1 campgrounds closed (road work)",
+        "zh": "350号林道及一号营地关闭（道路工程）"
+      },
+      "geometry_description": {
+        "en": "JDSF Road 350 and Camp One campgrounds (Hwy 20 corridor).",
+        "zh": "JDSF 350号林道及一号营地（20号公路走廊）。"
+      },
+      "start": "2026-07-12",
+      "end": "2026-08-20",
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "expected_expired"
+      },
+      "source": {
+        "title": "Public Notice – Road Closure, Road 350 (July 6, 2026)",
+        "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/2026-files/road-350-closure_public-notice.pdf",
+        "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+        "accessed": "2026-11-27",
+        "quote": "Jackson Demonstration State Forest (JDSF) will be closing Road 350 and Camp 1 campgrounds, beginning July 12, 2026. The roads and campgrounds are expected to be re-open by August 20, 2026."
+      },
+      "notes": {
+        "en": "Expected reopening 2026-08-20; reopening not confirmed. Camping is seasonal (mid-May–Sept) anyway.",
+        "zh": "预计2026-08-20重开；未确认。露营本就是季节性（5月中至9月）。"
+      }
+    },
+    {
+      "closure_id": "jdsf_standing_closed_areas",
+      "unit_id": "jdsf",
+      "region_id": "jdsf",
+      "title": {
+        "en": "Standing mushroom-gathering exclusions",
+        "zh": "常设禁采区域"
+      },
+      "geometry_description": {
+        "en": "Areas posted 'CLOSED'; areas designated closed on State Forest maps (around conservation camps, timber harvest areas, some research study areas incl. potentially Caspar Creek); winter-gated roads closed to motor vehicles.",
+        "zh": "标有'CLOSED'的区域；州有林地图标为关闭的区域（保育营地周边、采伐作业区、部分研究区，可能包括卡斯帕溪）；冬季设闸道路禁止机动车。"
+      },
+      "start": null,
+      "end": null,
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "standing"
+      },
+      "source": {
+        "title": "JDSF Mushroom Permit Information (by-mail packet, PDF modified 2024-08-06)",
+        "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/what-we-do/natural-resource-management/demostration-forests/jackson/recreation-maps-and-permits/mushroom-permit-by-mail-packet2.pdf",
+        "publisher": "CAL FIRE – Jackson Demonstration State Forest",
+        "accessed": "2026-11-27",
+        "quote": "Mushroom gathering is allowed on Jackson Demonstration State Forest with a permit only. State Forest regulations will be strictly enforced. Violation of State Forest regulations is a misdemeanor."
+      }
+    },
+    {
+      "closure_id": "russian_gulch_dayuse_campground",
+      "unit_id": "mendocino_state_parks",
+      "region_id": "jdsf",
+      "title": {
+        "en": "Russian Gulch lower day use & campground closed",
+        "zh": "俄罗斯峡谷下日间区及露营地关闭"
+      },
+      "geometry_description": {
+        "en": "Russian Gulch State Park lower day-use area (flooding/high swells) and campground (closed for season); part of Fern Canyon trail closed.",
+        "zh": "俄罗斯峡谷州立公园下日间区（洪水/大浪）及露营地（季节关闭）；部分蕨谷步道关闭。"
+      },
+      "start": null,
+      "end": "2027-04-02 (campground)",
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "active"
+      },
+      "source": {
+        "title": "Russian Gulch State Park – park page alerts",
+        "url": "https://www.parks.ca.gov/?page_id=432",
+        "publisher": "California Department of Parks and Recreation",
+        "accessed": "2026-11-27",
+        "quote": "Russian Gulch Lower Day use is closed due to flooding and high swells. ... Russian Gulch campground is closed for the season and will reopen 4/2/2027"
+      }
+    },
+    {
+      "closure_id": "van_damme_closures",
+      "unit_id": "mendocino_state_parks",
+      "region_id": "jdsf",
+      "title": {
+        "en": "Van Damme beach lot, campsites 14–92, Fern Canyon Trail (bridges 3–7) closed",
+        "zh": "范达姆海滩停车场、14–92号营位、蕨谷步道（3–7号桥）关闭"
+      },
+      "geometry_description": {
+        "en": "Van Damme State Park: beach parking lot (high swells); campsites 14–92 (season); Fern Canyon Trail past bridge 3 to bridge 7 (winter).",
+        "zh": "范达姆州立公园：海滩停车场（大浪）；14–92号营位（季节）；蕨谷步道3至7号桥段（冬季）。"
+      },
+      "start": null,
+      "end": null,
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "active"
+      },
+      "source": {
+        "title": "Van Damme State Park – park page alerts",
+        "url": "https://www.parks.ca.gov/?page_id=433",
+        "publisher": "California Department of Parks and Recreation",
+        "accessed": "2026-11-27",
+        "quote": "Van Damme Beach parking lot is closed due to high swells. Van Damme campsites 14-92 are closed for the season ... Fern Canyon Trail is closed past bridge 3 to bridge 7 for the winter season."
+      }
+    },
+    {
+      "closure_id": "mendocino_headlands_stairs",
+      "unit_id": "mendocino_state_parks",
+      "region_id": "jdsf",
+      "title": {
+        "en": "Big River Beach & Portuguese Beach stairs closed",
+        "zh": "大河海滩及葡萄牙海滩阶梯关闭"
+      },
+      "geometry_description": {
+        "en": "Beach access stairs at Big River Beach and Portuguese Beach, Mendocino Headlands State Park.",
+        "zh": "门多西诺岬角州立公园大河海滩及葡萄牙海滩的下海阶梯。"
+      },
+      "start": null,
+      "end": null,
+      "recurring_annual": false,
+      "status_as_of": {
+        "date": "2026-11-27",
+        "status": "active"
+      },
+      "source": {
+        "title": "Mendocino Headlands State Park – park page alerts",
+        "url": "https://www.parks.ca.gov/?page_id=442",
+        "publisher": "California Department of Parks and Recreation",
+        "accessed": "2026-11-27",
+        "quote": "The Big River Beach stairs and the Portuguese Beach stairs are closed due to damage from the King Tides."
+      }
+    }
+  ],
+  "closures_coverage": {
+    "en": "Closures were checked on 2026-11-27 only in: EBRPD Alerts & Closures page; PORE Superintendent's Compendium (standing/seasonal closures, not real-time alerts); JDSF public notices (via 2026-08-09 archive of the JDSF page + notice PDFs); State Parks pages for Salt Point, Mendocino Headlands, Russian Gulch, Van Damme, Jug Handle. Not checked: NPS real-time alerts, EBMUD trail notifications, Oakland, Marin, Sonoma County. Absence of a closure here does not mean an area is open.",
+    "zh": "仅于2026-11-27查阅了以下来源的关闭信息：EBRPD警示与关闭页面；雷耶斯角管理总监汇编（常设/季节性关闭，非实时）；JDSF公告（通过2026-08-09存档及通知PDF）；盐角、门多西诺岬角、俄罗斯峡谷、范达姆、壶柄的州立公园页面。未查阅：NPS实时警示、EBMUD步道通知、奥克兰、马林、索诺玛县。此处未列关闭不代表区域开放。"
+  },
+  "default": {
+    "status": "unknown",
+    "message": {
+      "en": "No documented permission. Absence of a restriction is not permission.",
+      "zh": "无书面许可记录。没有限制不等于允许。"
+    }
+  }
+}

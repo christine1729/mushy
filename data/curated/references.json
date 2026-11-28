@@ -1,0 +1,1020 @@
+{
+ "version": 1,
+ "generated_at": "2026-11-28T00:38:25+00:00",
+ "refs": [
+  {
+   "id": "desjardin2015",
+   "type": "book",
+   "citation": "Desjardin, D.E., Wood, M.G. & Stevens, F.A. (2015). California Mushrooms: The Comprehensive Identification Guide. Timber Press, Portland, OR. 560 pp.",
+   "url": "https://www.timberpress.com/"
+  },
+  {
+   "id": "siegel2016",
+   "type": "book",
+   "citation": "Siegel, N. & Schwarz, C. (2016). Mushrooms of the Redwood Coast: A Comprehensive Guide to the Fungi of Coastal Northern California. Ten Speed Press, Berkeley, CA. 601 pp.",
+   "url": "https://www.penguinrandomhouse.com/books/245017/mushrooms-of-the-redwood-coast-by-noah-siegel-and-christian-schwarz/"
+  },
+  {
+   "id": "siegel2024",
+   "type": "book",
+   "citation": "Siegel, N. & Schwarz, C. (2024). Mushrooms of Cascadia: A Comprehensive Guide to the Fungi of the Pacific Northwest. Backcountry Press, Kneeland, CA. 576 pp.",
+   "url": "https://www.backcountrypress.com/"
+  },
+  {
+   "id": "arora1986",
+   "type": "book",
+   "citation": "Arora, D. (1986). Mushrooms Demystified, 2nd ed. Ten Speed Press, Berkeley, CA. 959 pp.",
+   "url": "https://www.penguinrandomhouse.com/books/159442/mushrooms-demystified-by-david-arora/"
+  },
+  {
+   "id": "arora1991",
+   "type": "book",
+   "citation": "Arora, D. (1991). All That the Rain Promises and More: A Hip Pocket Guide to Western Mushrooms. Ten Speed Press, Berkeley, CA. 263 pp.",
+   "url": "https://www.penguinrandomhouse.com/books/159443/all-that-the-rain-promises-and-more-by-david-arora/"
+  },
+  {
+   "id": "thiers1975",
+   "type": "book",
+   "citation": "Thiers, H.D. (1975). California Mushrooms: A Field Guide to the Boletes. Hafner Press, New York. 261 pp. (online edition at MykoWeb)",
+   "url": "https://www.mykoweb.com/boletes/index.html"
+  },
+  {
+   "id": "methven1997",
+   "type": "book",
+   "citation": "Methven, A.S. (1997). The Agaricales (Gilled Fungi) of California. 10. Russulaceae II. Lactarius. Mad River Press, Eureka, CA.",
+   "url": "https://www.mykoweb.com/CAF/species/Lactarius_rubidus.html"
+  },
+  {
+   "id": "castellano2003",
+   "type": "paper",
+   "citation": "Castellano, M.A., Cázares, E., Fondrick, B. & Dreisbach, T. (2003). Handbook to Additional Fungal Species of Special Concern in the Northwest Forest Plan. USDA Forest Service Gen. Tech. Rep. PNW-GTR-572. (species sheets for Cantharellus subalbidus, Craterellus tubaeformis, Gyromitra esculenta reproduced on MykoWeb)",
+   "url": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr572.pdf"
+  },
+  {
+   "id": "pilz2003",
+   "type": "paper",
+   "citation": "Pilz, D., Norvell, L., Danell, E. & Molina, R. (2003). Ecology and Management of Commercially Harvested Chanterelle Mushrooms. USDA Forest Service Gen. Tech. Rep. PNW-GTR-576. 83 pp.",
+   "url": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr576.pdf"
+  },
+  {
+   "id": "arora_dunham2008",
+   "type": "paper",
+   "citation": "Arora, D. & Dunham, S.M. (2008). A new, commercially valuable chanterelle species, Cantharellus californicus sp. nov., associated with live oak in California, USA. Economic Botany 62(3): 376–391. doi:10.1007/s12231-008-9042-7",
+   "url": "https://doi.org/10.1007/s12231-008-9042-7"
+  },
+  {
+   "id": "perry2008",
+   "type": "website",
+   "citation": "Perry, B.A. (2008). An old friend gets a new name [summary of Arora & Dunham 2008]. Mycena News (Mycological Society of San Francisco), December 2008; reproduced on MykoWeb.",
+   "url": "https://www.mykoweb.com/articles/OldFriendNewName.html"
+  },
+  {
+   "id": "redhead1997",
+   "type": "paper",
+   "citation": "Redhead, S.A., Norvell, L.L. & Danell, E. (1997). Cantharellus formosus and the Pacific Golden Chanterelle harvest in Western North America. Mycotaxon 65: 285–322.",
+   "url": "https://www.mykoweb.com/CAF/PDF/Cantharellus%20formosus%20and%20the%20pacific%20golden%20chanterelle%20harvest%20in%20W%20NA.pdf"
+  },
+  {
+   "id": "dunham2003",
+   "type": "paper",
+   "citation": "Dunham, S.M., O'Dell, T.E. & Molina, R. (2003). Analysis of nrDNA sequences and microsatellite allele frequencies reveals a cryptic chanterelle species Cantharellus cascadensis sp. nov. from the American Pacific Northwest. Mycological Research 107(10): 1163–1177.",
+   "url": "https://doi.org/10.1017/S0953756203008475"
+  },
+  {
+   "id": "smith_morse1947",
+   "type": "paper",
+   "citation": "Smith, A.H. & Morse, E.E. (1947). The genus Cantharellus in the western United States. Mycologia 39(5): 497–534.",
+   "url": "https://doi.org/10.1080/00275514.1947.12017635"
+  },
+  {
+   "id": "arora2008",
+   "type": "paper",
+   "citation": "Arora, D. (2008). California porcini: three new taxa, observations on their harvest, and the tragedy of no commons. Economic Botany 62(3): 356–375 (appendix with D. Arora & G. Simonini: Boletus rex-veris, B. regineus, B. edulis var. grandedulis). doi:10.1007/s12231-008-9050-7",
+   "url": "https://doi.org/10.1007/s12231-008-9050-7"
+  },
+  {
+   "id": "arora_frank2014",
+   "type": "paper",
+   "citation": "Arora, D. & Frank, J.L. (2014). Clarifying the butter Boletes: a new genus, Butyriboletus, is established to accommodate Boletus sect. Appendiculati, and six new species are described. Mycologia 106(3): 464–480. doi:10.3852/13-052",
+   "url": "https://doi.org/10.3852/13-052"
+  },
+  {
+   "id": "trudell2017",
+   "type": "paper",
+   "citation": "Trudell, S.A., Xu, J., Saar, I., Justo, A. & Cifuentes, J. (2017). North American matsutake: names clarified and a new species described. Mycologia 109(3): 379–390. doi:10.1080/00275514.2017.1326780",
+   "url": "https://doi.org/10.1080/00275514.2017.1326780"
+  },
+  {
+   "id": "niskanen2018",
+   "type": "paper",
+   "citation": "Niskanen, T., Liimatainen, K., Nuytinck, J., Kirk, P., Ibarguren, I.O., Garibay-Orijel, R., Norvell, L., et al. (2018). Identifying and naming the currently known diversity of the genus Hydnum, with an emphasis on European and North American taxa. Mycologia 110(5): 890–918. doi:10.1080/00275514.2018.1477004",
+   "url": "https://doi.org/10.1080/00275514.2018.1477004"
+  },
+  {
+   "id": "swenie2018",
+   "type": "paper",
+   "citation": "Swenie, R.A., Baroni, T.J. & Matheny, P.B. (2018). Six new species and reports of Hydnum (Cantharellales) from eastern North America. MycoKeys 42: 35–72. doi:10.3897/mycokeys.42.27369",
+   "url": "https://doi.org/10.3897/mycokeys.42.27369"
+  },
+  {
+   "id": "pringle2009",
+   "type": "paper",
+   "citation": "Pringle, A., Adams, R.I., Cross, H.B. & Bruns, T.D. (2009). The ectomycorrhizal fungus Amanita phalloides was introduced and is expanding its range on the west coast of North America. Molecular Ecology 18(5): 817–833. doi:10.1111/j.1365-294X.2008.04030.x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19207260/"
+  },
+  {
+   "id": "wolfe2010",
+   "type": "paper",
+   "citation": "Wolfe, B.E., Richard, F., Cross, H.B. & Pringle, A. (2010). Distribution and abundance of the introduced ectomycorrhizal fungus Amanita phalloides in North America. New Phytologist 185(3): 803–816. doi:10.1111/j.1469-8137.2009.03097.x",
+   "url": "https://doi.org/10.1111/j.1469-8137.2009.03097.x"
+  },
+  {
+   "id": "tulloss_amanitaceae",
+   "type": "database",
+   "citation": "Tulloss, R.E. & Yang, Z.L. (eds.) Amanitaceae.org – Studies in the Amanitaceae (species pages, distributions and toxicology notes).",
+   "url": "http://www.amanitaceae.org/"
+  },
+  {
+   "id": "geml2006",
+   "type": "paper",
+   "citation": "Geml, J., Laursen, G.A., O'Neill, K., Nusbaum, H.C. & Taylor, D.L. (2006). Beringian origins and cryptic speciation events in the fly agaric (Amanita muscaria). Molecular Ecology 15(1): 225–239. doi:10.1111/j.1365-294X.2005.02799.x",
+   "url": "https://doi.org/10.1111/j.1365-294X.2005.02799.x"
+  },
+  {
+   "id": "richard2015",
+   "type": "paper",
+   "citation": "Richard, F., Bellanger, J.-M., Clowez, P., Hansen, K., O'Donnell, K., Urban, A., Sauve, M., Courtecuisse, R. & Moreau, P.-A. (2015). True morels (Morchella, Pezizales) of Europe and North America: evolutionary relationships inferred from multilocus data and a unified taxonomy. Mycologia 107(2): 359–382. doi:10.3852/14-166",
+   "url": "https://doi.org/10.3852/14-166"
+  },
+  {
+   "id": "kuo2012",
+   "type": "paper",
+   "citation": "Kuo, M., Dewsbury, D.R., O'Donnell, K., Carter, M.C., Rehner, S.A., Moore, J.D., Moncalvo, J.-M., Canfield, S.A., Stephenson, S.L., Methven, A.S. & Volk, T.J. (2012). Taxonomic revision of true morels (Morchella) in Canada and the United States. Mycologia 104(5): 1159–1177. doi:10.3852/11-375",
+   "url": "https://doi.org/10.3852/11-375"
+  },
+  {
+   "id": "burdsall_banik2001",
+   "type": "paper",
+   "citation": "Burdsall, H.H. & Banik, M.T. (2001). The genus Laetiporus in North America. Harvard Papers in Botany 6(1): 43–55.",
+   "url": "https://www.jstor.org/stable/41761630"
+  },
+  {
+   "id": "boddy2014",
+   "type": "paper",
+   "citation": "Boddy, L., Büntgen, U., Egli, S., Gange, A.C., Heegaard, E., Kirk, P.M., Mohammad, A. & Kauserud, H. (2014). Climate variation effects on fungal fruiting. Fungal Ecology 10: 20–33. doi:10.1016/j.funeco.2013.10.006",
+   "url": "https://doi.org/10.1016/j.funeco.2013.10.006"
+  },
+  {
+   "id": "kauserud2008",
+   "type": "paper",
+   "citation": "Kauserud, H., Stige, L.C., Vik, J.O., Økland, R.H., Høiland, K. & Stenseth, N.C. (2008). Mushroom fruiting and climate change. PNAS 105(10): 3811–3814. doi:10.1073/pnas.0709037105",
+   "url": "https://doi.org/10.1073/pnas.0709037105"
+  },
+  {
+   "id": "bams",
+   "type": "website",
+   "citation": "Bay Area Mycological Society – species notes, forays and identification resources.",
+   "url": "https://www.bayareamushrooms.org/"
+  },
+  {
+   "id": "mssf",
+   "type": "website",
+   "citation": "Mycological Society of San Francisco – Mycena News archive, toxic mushroom and poisoning information.",
+   "url": "https://www.mssf.org/"
+  },
+  {
+   "id": "soma",
+   "type": "website",
+   "citation": "Sonoma County Mycological Association (SOMA) – regional foray and species information (Salt Point area).",
+   "url": "https://www.somamushrooms.org/"
+  },
+  {
+   "id": "nama_toxicology",
+   "type": "website",
+   "citation": "North American Mycological Association – Mushroom Poisoning Case Registry and toxicology resources.",
+   "url": "https://namyco.org/mushroom-poisoning-syndromes/"
+  },
+  {
+   "id": "inat",
+   "type": "database",
+   "citation": "iNaturalist. Taxon pages, taxon photos (CC-licensed) and observation counts via api.inaturalist.org/v1 (accessed 2026-11-27).",
+   "url": "https://www.inaturalist.org/"
+  },
+  {
+   "id": "gbif",
+   "type": "database",
+   "citation": "GBIF Backbone Taxonomy and Index Fungorum checklist via api.gbif.org/v1 (accessed 2026-11-27).",
+   "url": "https://www.gbif.org/"
+  },
+  {
+   "id": "commons",
+   "type": "database",
+   "citation": "Wikimedia Commons – freely licensed photographs (license and author recorded per photo).",
+   "url": "https://commons.wikimedia.org/"
+  },
+  {
+   "id": "jepson",
+   "type": "database",
+   "citation": "Jepson Flora Project (eds.) Jepson eFlora – taxon treatments for California vascular plants. University of California, Berkeley.",
+   "url": "https://ucjeps.berkeley.edu/eflora/"
+  },
+  {
+   "id": "calflora",
+   "type": "database",
+   "citation": "Calflora: Information on California plants for education, research and conservation. Berkeley, CA.",
+   "url": "https://www.calflora.org/"
+  },
+  {
+   "id": "fna",
+   "type": "book",
+   "citation": "Flora of North America Editorial Committee (eds.) (1993+). Flora of North America North of Mexico, vols. 2 (conifers) and 3 (Fagaceae, Betulaceae). Oxford University Press.",
+   "url": "https://floranorthamerica.org/"
+  },
+  {
+   "id": "silvics1990",
+   "type": "book",
+   "citation": "Burns, R.M. & Honkala, B.H. (tech. coords.) (1990). Silvics of North America. Vol. 1 Conifers; Vol. 2 Hardwoods. USDA Agriculture Handbook 654.",
+   "url": "https://www.srs.fs.usda.gov/pubs/misc/ag_654/table_of_contents.htm"
+  },
+  {
+   "id": "mykoweb-agaricus-augustus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Agaricus augustus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Agaricus_augustus.html"
+  },
+  {
+   "id": "mykoweb-agaricus-californicus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Agaricus californicus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Agaricus_californicus.html"
+  },
+  {
+   "id": "mykoweb-agaricus-xanthodermus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Agaricus xanthodermus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Agaricus_xanthodermus.html"
+  },
+  {
+   "id": "mykoweb-amanita-aprica",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita aprica. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_aprica.html"
+  },
+  {
+   "id": "mykoweb-amanita-augusta",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita augusta. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_augusta.html"
+  },
+  {
+   "id": "mykoweb-amanita-calyptroderma",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita calyptroderma. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_calyptroderma.html"
+  },
+  {
+   "id": "mykoweb-amanita-gemmata",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita gemmata. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_gemmata.html"
+  },
+  {
+   "id": "mykoweb-amanita-muscaria",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita muscaria. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_muscaria.html"
+  },
+  {
+   "id": "mykoweb-amanita-ocreata",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita ocreata. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_ocreata.html"
+  },
+  {
+   "id": "mykoweb-amanita-pantherina",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita pantherina. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_pantherina.html"
+  },
+  {
+   "id": "mykoweb-amanita-phalloides",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita phalloides. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_phalloides.html"
+  },
+  {
+   "id": "mykoweb-amanita-smithiana",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita smithiana. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_smithiana.html"
+  },
+  {
+   "id": "mykoweb-amanita-velosa",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Amanita velosa. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_velosa.html"
+  },
+  {
+   "id": "mykoweb-armillaria-mellea",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Armillaria mellea. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Armillaria_mellea.html"
+  },
+  {
+   "id": "mykoweb-boletus-barrowsii",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Boletus barrowsii. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Boletus_barrowsii.html"
+  },
+  {
+   "id": "mykoweb-boletus-edulis",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Boletus edulis. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Boletus_edulis.html"
+  },
+  {
+   "id": "mykoweb-boletus-fibrillosus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Boletus fibrillosus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Boletus_fibrillosus.html"
+  },
+  {
+   "id": "mykoweb-boletus-regineus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Boletus regineus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Boletus_regineus.html"
+  },
+  {
+   "id": "mykoweb-boletus-rex-veris",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Boletus rex-veris. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Boletus_rex-veris.html"
+  },
+  {
+   "id": "mykoweb-butyriboletus-autumniregius",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Butyriboletus autumniregius. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Butyriboletus_autumniregius.html"
+  },
+  {
+   "id": "mykoweb-butyriboletus-querciregius",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Butyriboletus querciregius. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Butyriboletus_querciregius.html"
+  },
+  {
+   "id": "mykoweb-caloboletus-rubripes",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Caloboletus rubripes. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Caloboletus_rubripes.html"
+  },
+  {
+   "id": "mykoweb-cantharellus-californicus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Cantharellus californicus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Cantharellus_californicus.html"
+  },
+  {
+   "id": "mykoweb-cantharellus-cascadensis",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Cantharellus cascadensis. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Cantharellus_cascadensis.html"
+  },
+  {
+   "id": "mykoweb-cantharellus-formosus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Cantharellus formosus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Cantharellus_formosus.html"
+  },
+  {
+   "id": "mykoweb-cantharellus-roseocanus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Cantharellus roseocanus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Cantharellus_roseocanus.html"
+  },
+  {
+   "id": "mykoweb-cantharellus-subalbidus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Cantharellus subalbidus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Cantharellus_subalbidus.html"
+  },
+  {
+   "id": "mykoweb-chlorophyllum-brunneum",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Chlorophyllum brunneum. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Chlorophyllum_brunneum.html"
+  },
+  {
+   "id": "mykoweb-chlorophyllum-molybdites",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Chlorophyllum molybdites. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Chlorophyllum_molybdites.html"
+  },
+  {
+   "id": "mykoweb-clitocybe-rivulosa",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Clitocybe rivulosa. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Clitocybe_rivulosa.html"
+  },
+  {
+   "id": "mykoweb-clitopilus-prunulus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Clitopilus prunulus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Clitopilus_prunulus.html"
+  },
+  {
+   "id": "mykoweb-coprinus-comatus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Coprinus comatus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Coprinus_comatus.html"
+  },
+  {
+   "id": "mykoweb-craterellus-calicornucopioides",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Craterellus calicornucopioides. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Craterellus_calicornucopioides.html"
+  },
+  {
+   "id": "mykoweb-craterellus-tubaeformis",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Craterellus tubaeformis. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Craterellus_tubaeformis.html"
+  },
+  {
+   "id": "mykoweb-crucibulum-laeve",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Crucibulum laeve. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Crucibulum_laeve.html"
+  },
+  {
+   "id": "mykoweb-cyathus-olla",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Cyathus olla. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Cyathus_olla.html"
+  },
+  {
+   "id": "mykoweb-entoloma-medianox",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Entoloma medianox. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Entoloma_medianox.html"
+  },
+  {
+   "id": "mykoweb-galerina-marginata",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Galerina marginata. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Galerina_marginata.html"
+  },
+  {
+   "id": "mykoweb-geastrum-saccatum",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Geastrum saccatum. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Geastrum_saccatum.html"
+  },
+  {
+   "id": "mykoweb-gliophorus-psittacinus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Gliophorus psittacinus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Gliophorus_psittacinus.html"
+  },
+  {
+   "id": "mykoweb-gomphus-clavatus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Gomphus clavatus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Gomphus_clavatus.html"
+  },
+  {
+   "id": "mykoweb-gyromitra-esculenta",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Gyromitra esculenta. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Gyromitra_esculenta.html"
+  },
+  {
+   "id": "mykoweb-hebeloma-crustuliniforme",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hebeloma crustuliniforme. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hebeloma_crustuliniforme.html"
+  },
+  {
+   "id": "mykoweb-hericium-abietis",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hericium abietis. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hericium_abietis.html"
+  },
+  {
+   "id": "mykoweb-hericium-coralloides",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hericium coralloides. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hericium_coralloides.html"
+  },
+  {
+   "id": "mykoweb-hericium-erinaceus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hericium erinaceus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hericium_erinaceus.html"
+  },
+  {
+   "id": "mykoweb-hydnum-oregonense",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hydnum oregonense. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hydnum_oregonense.html"
+  },
+  {
+   "id": "mykoweb-hydnum-repandum",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hydnum repandum. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hydnum_repandum.html"
+  },
+  {
+   "id": "mykoweb-hygrocybe-coccinea",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hygrocybe coccinea. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hygrocybe_coccinea.html"
+  },
+  {
+   "id": "mykoweb-hygrocybe-singeri",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hygrocybe singeri. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hygrocybe_singeri.html"
+  },
+  {
+   "id": "mykoweb-hygrophoropsis-aurantiaca",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hygrophoropsis aurantiaca. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hygrophoropsis_aurantiaca.html"
+  },
+  {
+   "id": "mykoweb-hypholoma-fasciculare",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hypholoma fasciculare. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hypholoma_fasciculare.html"
+  },
+  {
+   "id": "mykoweb-hypomyces-lactifluorum",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Hypomyces lactifluorum. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Hypomyces_lactifluorum.html"
+  },
+  {
+   "id": "mykoweb-lactarius-rubidus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Lactarius rubidus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Lactarius_rubidus.html"
+  },
+  {
+   "id": "mykoweb-lactarius-rufulus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Lactarius rufulus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Lactarius_rufulus.html"
+  },
+  {
+   "id": "mykoweb-lactarius-xanthogalactus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Lactarius xanthogalactus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Lactarius_xanthogalactus.html"
+  },
+  {
+   "id": "mykoweb-laetiporus-gilbertsonii",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Laetiporus gilbertsonii. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Laetiporus_gilbertsonii.html"
+  },
+  {
+   "id": "mykoweb-leccinum-manzanitae",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Leccinum manzanitae. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Leccinum_manzanitae.html"
+  },
+  {
+   "id": "mykoweb-lepiota-subincarnata",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Lepiota subincarnata. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Lepiota_subincarnata.html"
+  },
+  {
+   "id": "mykoweb-lycoperdon-perlatum",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Lycoperdon perlatum. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Lycoperdon_perlatum.html"
+  },
+  {
+   "id": "mykoweb-morchella-importuna",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Morchella importuna. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Morchella_importuna.html"
+  },
+  {
+   "id": "mykoweb-morchella-rufobrunnea",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Morchella rufobrunnea. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Morchella_rufobrunnea.html"
+  },
+  {
+   "id": "mykoweb-nidula-niveotomentosa",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Nidula niveotomentosa. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Nidula_niveotomentosa.html"
+  },
+  {
+   "id": "mykoweb-omphalotus-olivascens",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Omphalotus olivascens. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Omphalotus_olivascens.html"
+  },
+  {
+   "id": "mykoweb-paxillus-cuprinus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Paxillus cuprinus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Paxillus_cuprinus.html"
+  },
+  {
+   "id": "mykoweb-paxillus-involutus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Paxillus involutus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Paxillus_involutus.html"
+  },
+  {
+   "id": "mykoweb-pholiotina-rugosa",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Pholiotina rugosa. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Pholiotina_rugosa.html"
+  },
+  {
+   "id": "mykoweb-pleurotus-ostreatus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Pleurotus ostreatus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Pleurotus_ostreatus.html"
+  },
+  {
+   "id": "mykoweb-pseudosperma-sororium",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Pseudosperma sororium. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Pseudosperma_sororium.html"
+  },
+  {
+   "id": "mykoweb-ramaria-araiospora",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Ramaria araiospora. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Ramaria_araiospora.html"
+  },
+  {
+   "id": "mykoweb-rubroboletus-eastwoodiae",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Rubroboletus eastwoodiae. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Rubroboletus_eastwoodiae.html"
+  },
+  {
+   "id": "mykoweb-rubroboletus-pulcherrimus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Rubroboletus pulcherrimus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Rubroboletus_pulcherrimus.html"
+  },
+  {
+   "id": "mykoweb-russula-brevipes",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Russula brevipes. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Russula_brevipes.html"
+  },
+  {
+   "id": "mykoweb-russula-xerampelina",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Russula xerampelina. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Russula_xerampelina.html"
+  },
+  {
+   "id": "mykoweb-scleroderma-cepa",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Scleroderma cepa. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Scleroderma_cepa.html"
+  },
+  {
+   "id": "mykoweb-sparassis-radicata",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Sparassis radicata. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Sparassis_radicata.html"
+  },
+  {
+   "id": "mykoweb-suillellus-amygdalinus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Suillellus amygdalinus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Suillellus_amygdalinus.html"
+  },
+  {
+   "id": "mykoweb-suillus-caerulescens",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Suillus caerulescens. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Suillus_caerulescens.html"
+  },
+  {
+   "id": "mykoweb-suillus-fuscotomentosus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Suillus fuscotomentosus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Suillus_fuscotomentosus.html"
+  },
+  {
+   "id": "mykoweb-suillus-lakei",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Suillus lakei. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Suillus_lakei.html"
+  },
+  {
+   "id": "mykoweb-suillus-pungens",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Suillus pungens. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Suillus_pungens.html"
+  },
+  {
+   "id": "mykoweb-trametes-versicolor",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Trametes versicolor. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Trametes_versicolor.html"
+  },
+  {
+   "id": "mykoweb-tricholoma-murrillianum",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Tricholoma murrillianum. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Tricholoma_murrillianum.html"
+  },
+  {
+   "id": "mykoweb-tricholoma-pardinum",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Tricholoma pardinum. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Tricholoma_pardinum.html"
+  },
+  {
+   "id": "mykoweb-turbinellus-floccosus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Turbinellus floccosus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Turbinellus_floccosus.html"
+  },
+  {
+   "id": "mykoweb-xerocomellus-atropurpureus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Xerocomellus atropurpureus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Xerocomellus_atropurpureus.html"
+  },
+  {
+   "id": "mykoweb-xerocomellus-dryophilus",
+   "type": "website",
+   "citation": "Wood, M. & Stevens, F. (eds.) California Fungi: Xerocomellus dryophilus. MykoWeb (species account; habitat, edibility and comments sections; accessed 2026-11-27).",
+   "url": "https://www.mykoweb.com/CAF/species/Xerocomellus_dryophilus.html"
+  },
+  {
+   "id": "dunham2006",
+   "type": "paper",
+   "citation": "Dunham, S.M., O'Dell, T.E. & Molina, R. (2006). Forest stand age and the occurrence of chanterelle (Cantharellus) species in Oregon's central Cascade Mountains. Mycological Research 110(12): 1433–1440. doi:10.1016/j.mycres.2006.09.007",
+   "url": "https://andrewsforest.oregonstate.edu/node/15422"
+  },
+  {
+   "id": "smith_morse1947_subalbidus",
+   "type": "paper",
+   "citation": "Smith, A.H. & Morse, E.E. (1947), protologue of Cantharellus subalbidus (habit, habitat and distribution: 'under conifers, particularly Douglas fir, Washington, Oregon and California'); reproduced on MykoWeb.",
+   "url": "https://www.mykoweb.com/CAF/protologue/Cantharellus_subalbidus.pdf"
+  },
+  {
+   "id": "gfrl_roseocanus",
+   "type": "website",
+   "citation": "Global Fungal Red List Initiative. Cantharellus roseocanus – assessment proposal (range and hosts: Picea sitchensis on the coast, P. engelmannii montane, and Pinus muricata in northern California).",
+   "url": "https://redlist.info/iucn/species_view/550056/"
+  },
+  {
+   "id": "kuo_roseocanus",
+   "type": "website",
+   "citation": "Kuo, M. Cantharellus roseocanus. MushroomExpert.com (hosts: spruces and two-needled pines incl. Bishop and lodgepole pine).",
+   "url": "https://www.mushroomexpert.com/cantharellus_roseocanus.html"
+  },
+  {
+   "id": "foltz2013",
+   "type": "paper",
+   "citation": "Foltz, M.J., Perez, K.E. & Volk, T.J. (2013). Molecular phylogeny and morphology reveal three new species of Cantharellus within 20 m of one another in western Wisconsin, USA. Mycologia 105(2): 447–461 (reviews elevation of C. cibarius var. roseocanus to species).",
+   "url": "https://doi.org/10.3852/12-181"
+  },
+  {
+   "id": "thiers1975_fibrillosus",
+   "type": "website",
+   "citation": "Thiers, H.D. (1975). California Mushrooms – A Field Guide to the Boletes: Boletus fibrillosus (online edition, MykoWeb).",
+   "url": "https://www.mykoweb.com/boletes/species/Boletus_fibrillosus.html"
+  },
+  {
+   "id": "mushroomexpert-craterellus-west",
+   "type": "website",
+   "citation": "Kuo, M. Craterellus species 02 [the West Coast 'yellowfoot' passing as Craterellus tubaeformis; 'C. neotubaeformis' provisional name]. MushroomExpert.com (accessed 2026-11-27).",
+   "url": "https://mushroomexpert.com/craterellus_species_02.html"
+  },
+  {
+   "id": "mushroomexpert-hydnum-oregonense",
+   "type": "website",
+   "citation": "Kuo, M. Hydnum oregonense. MushroomExpert.com (accessed 2026-11-27).",
+   "url": "https://mushroomexpert.com/hydnum_oregonense.html"
+  },
+  {
+   "id": "mushroomexpert-pleurotus-pulmonarius",
+   "type": "website",
+   "citation": "Kuo, M. Pleurotus pulmonarius. MushroomExpert.com (accessed 2026-11-27).",
+   "url": "https://www.mushroomexpert.com/pleurotus_pulmonarius.html"
+  },
+  {
+   "id": "baumgartner_rizzo2001",
+   "type": "paper",
+   "citation": "Baumgartner, K. & Rizzo, D.M. (2001). Distribution of Armillaria species in California. Mycologia 93(5): 821–830. doi:10.2307/3761748",
+   "url": "https://doi.org/10.2307/3761748"
+  },
+  {
+   "id": "guzman_tapia1998",
+   "type": "paper",
+   "citation": "Guzmán, G. & Tapia, F. (1998). The known morels in Mexico, a description of a new blushing species, Morchella rufobrunnea, and new data on M. guatemalensis. Mycologia 90(4): 705–714. (protologue reproduced on MykoWeb)",
+   "url": "https://www.mykoweb.com/CAF/protologue/Morchella_rufobrunnea.pdf"
+  },
+  {
+   "id": "tulloss_lindgren1992",
+   "type": "paper",
+   "citation": "Tulloss, R.E. & Lindgren, J.E. (1992). Amanita smithiana – taxonomy, distribution, and poisonings. Mycotaxon 45: 373–387.",
+   "url": "https://www.biodiversitylibrary.org/bibliography/7061"
+  },
+  {
+   "id": "west2009",
+   "type": "paper",
+   "citation": "West, P.L., Lindgren, J. & Horowitz, B.Z. (2009). Amanita smithiana mushroom ingestion: a case of delayed renal failure and literature review. Journal of Medical Toxicology 5(1): 32–38.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3550331/"
+  },
+  {
+   "id": "leathem1997",
+   "type": "paper",
+   "citation": "Leathem, A.M., Purssell, R.A., Chan, V.R. & Kroeger, P.D. (1997). Renal failure caused by mushroom poisoning. Journal of Toxicology – Clinical Toxicology 35(1): 67–75.",
+   "url": "https://doi.org/10.3109/15563659709001168"
+  },
+  {
+   "id": "tulloss_lindgren2005",
+   "type": "paper",
+   "citation": "Tulloss, R.E. & Lindgren, J.E. (2005). Amanita aprica – a new toxic species from western North America. Mycotaxon 91: 193–205.",
+   "url": "https://www.mykoweb.com/CAF/species/Amanita_aprica.html"
+  },
+  {
+   "id": "mushroomexpert_aprica",
+   "type": "website",
+   "citation": "Kuo, M. Amanita aprica. MushroomExpert.com (habitat: Douglas-fir and pines, sunlit patches).",
+   "url": "https://www.mushroomexpert.com/amanita_aprica.html"
+  },
+  {
+   "id": "gulden2001",
+   "type": "paper",
+   "citation": "Gulden, G., Dunham, S. & Stockman, J. (2001). DNA studies in the Galerina marginata complex. Mycological Research 105(4): 432–440.",
+   "url": "https://doi.org/10.1017/S0953756201003707"
+  },
+  {
+   "id": "brady1975",
+   "type": "paper",
+   "citation": "Brady, L.R., Benedict, R.G., Tyler, V.E., Stuntz, D.E. & Malone, M.H. (1975). Identification of Conocybe filaris as a toxic basidiomycete. Lloydia 38(2): 172–173.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1171631/"
+  },
+  {
+   "id": "sgambelluri2014",
+   "type": "paper",
+   "citation": "Sgambelluri, R.M., Epis, S., Sassera, D., Luo, H., Angelos, E.R. & Walton, J.D. (2014). Profiling of amatoxins and phallotoxins in the genus Lepiota by liquid chromatography combined with UV absorbance and mass spectrometry. Toxins 6(8): 2336–2347. doi:10.3390/toxins6082336",
+   "url": "https://doi.org/10.3390/toxins6082336"
+  },
+  {
+   "id": "haines1986",
+   "type": "paper",
+   "citation": "Haines, J.H., Lichstein, E. & Glickerman, D. (1986). A fatal poisoning from an amatoxin containing Lepiota. Mycopathologia 93: 15–17.",
+   "url": "https://nysm.nysed.gov/bibcite/reference/21516"
+  },
+  {
+   "id": "jargeat2014",
+   "type": "paper",
+   "citation": "Jargeat, P., Chaumeton, J.-P., Navaud, O., Vizzini, A. & Gryta, H. (2014). The Paxillus involutus (Boletales, Paxillaceae) complex in Europe: genetic diversity and morphological description of the new species Paxillus cuprinus, typification of P. involutus s.s., and synthesis of species boundaries. Fungal Biology 118(1): 12–31.",
+   "url": "https://doi.org/10.1016/j.funbio.2013.10.008"
+  },
+  {
+   "id": "stover2019",
+   "type": "paper",
+   "citation": "Stöver, A., Haberl, B., Helmreich, C., Müller, M., Tóth, R., Bosch, L., et al. (2019). Fatal immunohaemolysis after the consumption of the poison pax mushroom: a focus on the diagnosis of the Paxillus syndrome with the aid of two case reports. Diagnostics 9(4): 130.",
+   "url": "https://www.mdpi.com/2075-4418/9/4/130"
+  },
+  {
+   "id": "kosentka2013",
+   "type": "paper",
+   "citation": "Kosentka, P., Sprague, S.L., Ryberg, M., Gartz, J., May, A.L., Campagna, S.R. & Matheny, P.B. (2013). Evolution of the toxins muscarine and psilocybin in a family of mushroom-forming fungi. PLoS ONE 8(5): e64646.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3662758/"
+  },
+  {
+   "id": "matheny2020",
+   "type": "paper",
+   "citation": "Matheny, P.B., Hobbs, A.M. & Esteve-Raventós, F. (2020). Genera of Inocybaceae: new skin for the old ceremony. Mycologia 112(1): 83–120. (erects Pseudosperma, Inosperma)",
+   "url": "https://doi.org/10.1080/00275514.2019.1668906"
+  },
+  {
+   "id": "matheny_swenie2018",
+   "type": "paper",
+   "citation": "Matheny, P.B. & Swenie, R.A. (2018). The Inocybe geophylla group in North America: a revision of the lilac species surrounding I. lilacina. Mycologia 110(3): 618–634.",
+   "url": "https://doi.org/10.1080/00275514.2018.1469880"
+  },
+  {
+   "id": "michelot_toth1991",
+   "type": "paper",
+   "citation": "Michelot, D. & Toth, B. (1991). Poisoning by Gyromitra esculenta – a review. Journal of Applied Toxicology 11(4): 235–243.",
+   "url": "https://doi.org/10.1002/jat.2550110403"
+  },
+  {
+   "id": "he2023_clitocybaceae",
+   "type": "paper",
+   "citation": "He, Z.-M., Chen, Z.-H., Bau, T., Wang, G.-S. & Yang, Z.L. (2023). Systematic arrangement within the family Clitocybaceae (Tricholomatineae, Agaricales): phylogenetic and phylogenomic evidence, morphological data and muscarine-producing innovation. Fungal Diversity 123: 1–47. (basis for the Collybia placement used by iNaturalist; muscarine detected in 18 species forming one clade in Collybia subg. Collybia)",
+   "url": "https://doi.org/10.1007/s13225-023-00527-2"
+  },
+  {
+   "id": "diaz2005",
+   "type": "paper",
+   "citation": "Diaz, J.H. (2005). Syndromic diagnosis and management of confirmed mushroom poisonings. Critical Care Medicine 33(2): 427–436.",
+   "url": "https://doi.org/10.1097/01.CCM.0000153531.69448.49"
+  },
+  {
+   "id": "vellinga2004",
+   "type": "paper",
+   "citation": "Vellinga, E.C. (2004). Genera in the family Agaricaceae: evidence from nrITS and nrLSU sequences. Mycological Research 108(4): 354–377.",
+   "url": "https://doi.org/10.1017/S0953756204009700"
+  },
+  {
+   "id": "poison_control",
+   "type": "website",
+   "citation": "America's Poison Centers / Poison Control (USA): 1-800-222-1222, 24 h.",
+   "url": "https://www.poison.org/"
+  },
+  {
+   "id": "dinis_oliveira2016",
+   "type": "paper",
+   "citation": "Dinis-Oliveira, R.J., Soares, M., Rocha-Pereira, C. & Carvalho, F. (2016). Human and experimental toxicology of orellanine. Human & Experimental Toxicology 35(9): 1016–1029. doi:10.1177/0960327115613845",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26553321/"
+  },
+  {
+   "id": "judge2010",
+   "type": "paper",
+   "citation": "Judge, B.S., Ammirati, J.F., Lincoff, G.H., Trestrail, J.H. & Matheny, P.B. (2010). Ingestion of a newly described North American mushroom species from Michigan resulting in chronic renal failure: Cortinarius orellanosus. Clinical Toxicology 48(6): 545–549. doi:10.3109/15563650.2010.495346",
+   "url": "https://doi.org/10.3109/15563650.2010.495346"
+  },
+  {
+   "id": "shao2016",
+   "type": "paper",
+   "citation": "Shao, D., Tang, S., Healy, R.A., Imerman, P.M., Schrunk, D.E. & Rumbeiha, W.K. (2016). A novel orellanine containing mushroom Cortinarius armillatus. Toxicon 114: 65–74. doi:10.1016/j.toxicon.2016.02.011",
+   "url": "https://doi.org/10.1016/j.toxicon.2016.02.011"
+  },
+  {
+   "id": "duffy_tfwna_cortinarius",
+   "type": "website",
+   "citation": "Duffy, T.J. (2008). Toxic Fungi of Western North America: 'Delayed renal failure with Cortinarius species' (C. rubellus = C. rainirensis recorded from the Cascades and British Columbia; latency 2 days to 3 weeks). MykoWeb.",
+   "url": "https://www.mykoweb.com/TFWNA/P-32.html"
+  },
+  {
+   "id": "kuo_russula_cremoricolor",
+   "type": "website",
+   "citation": "Kuo, M. Russula cremoricolor. MushroomExpert.Com (species account; habitat, season, colour forms).",
+   "url": "https://www.mushroomexpert.com/russula_cremoricolor.html"
+  },
+  {
+   "id": "wikipedia_russula_cremoricolor",
+   "type": "website",
+   "citation": "Wikipedia contributors. Russula cremoricolor (toxicity and habitat statements citing Siegel & Schwarz 2016). Accessed 2026-11-27.",
+   "url": "https://en.wikipedia.org/wiki/Russula_cremoricolor"
+  },
+  {
+   "id": "beug_poisoning_talk",
+   "type": "website",
+   "citation": "Beug, M.W. (c. 2006). Mushroom poisoning (lecture handout), The Evergreen State College 'Fungal Kingdom' program archive – reports a fatality in Oregon attributed to Boletus pulcherrimus.",
+   "url": "https://archives.evergreen.edu/webpages/curricular/2006-2007/fungalkingdom/Handouts/MushroomPoisoningTalk.pdf"
+  },
+  {
+   "id": "wikipedia_rubroboletus_pulcherrimus",
+   "type": "website",
+   "citation": "Wikipedia contributors. Rubroboletus pulcherrimus (toxicity section: 1994 poisoning of a couple, one fatal). Accessed 2026-11-27.",
+   "url": "https://en.wikipedia.org/wiki/Rubroboletus_pulcherrimus"
+  },
+  {
+   "id": "zhao2014_rubroboletus",
+   "type": "paper",
+   "citation": "Zhao, K., Wu, G. & Yang, Z.L. (2014). A new genus, Rubroboletus, to accommodate Boletus sinicus and its allies. Phytotaxa 188(2): 61–77. doi:10.11646/phytotaxa.188.2.1",
+   "url": "https://doi.org/10.11646/phytotaxa.188.2.1"
+  },
+  {
+   "id": "thiers1975_suillus_pungens",
+   "type": "website",
+   "citation": "Thiers, H.D. (1975). California Mushrooms: A Field Guide to the Boletes – Suillus pungens (online edition, MykoWeb).",
+   "url": "https://www.mykoweb.com/boletes/species/Suillus_pungens.html"
+  },
+  {
+   "id": "thiers1975_boletus_rubripes",
+   "type": "website",
+   "citation": "Thiers, H.D. (1975). California Mushrooms: A Field Guide to the Boletes – Boletus rubripes (online edition, MykoWeb).",
+   "url": "https://www.mykoweb.com/boletes/species/Boletus_rubripes.html"
+  },
+  {
+   "id": "thiers1975_boletus_amygdalinus",
+   "type": "website",
+   "citation": "Thiers, H.D. (1975). California Mushrooms: A Field Guide to the Boletes – Boletus amygdalinus (online edition, MykoWeb).",
+   "url": "https://www.mykoweb.com/boletes/species/Boletus_amygdalinus.html"
+  },
+  {
+   "id": "nci_pdq_mushrooms",
+   "type": "website",
+   "citation": "National Cancer Institute. Medicinal Mushrooms (PDQ®) – Health Professional Version (Trametes versicolor / PSK, PSP).",
+   "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq"
+  }
+ ]
+}

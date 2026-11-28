@@ -1,0 +1,38 @@
+{
+ "dataset": "curated host trees",
+ "sources": [
+  {
+   "name": "iNaturalist API (taxa, taxon photos, observation counts)",
+   "url": "https://api.inaturalist.org/v1",
+   "license": "photos: per-photo CC licence (see each photo)",
+   "retrieved_at": "2026-11-28T00:38:25+00:00"
+  },
+  {
+   "name": "GBIF Backbone Taxonomy / Index Fungorum checklist",
+   "url": "https://api.gbif.org/v1",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-11-28T00:38:25+00:00"
+  },
+  {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/",
+   "license": "per-file free licence (see each photo)",
+   "retrieved_at": "2026-11-28T00:38:25+00:00"
+  },
+  {
+   "name": "MykoWeb California Fungi + literature (see references.json)",
+   "url": "https://www.mykoweb.com/CAF/",
+   "license": "facts paraphrased with citation",
+   "retrieved_at": "2026-11-28T00:38:25+00:00"
+  },
+  {
+   "name": "Jepson eFlora / Flora of North America / Silvics of North America",
+   "url": "https://ucjeps.berkeley.edu/eflora/",
+   "license": "facts paraphrased with citation",
+   "retrieved_at": "2026-11-28T00:38:25+00:00"
+  }
+ ],
+ "generated_at": "2026-11-28T00:38:25+00:00",
+ "record_count": 17,
+ "notes": "Identification text references: jepson, fna, silvics1990, calflora (ids in references.json). fungal_partners derived from species.hosts."
+}

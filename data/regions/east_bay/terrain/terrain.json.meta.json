@@ -1,0 +1,14 @@
+{
+  "dataset": "east_bay terrain overlays (hillshade/slope/aspect/TWI PNG)",
+  "sources": [
+    {
+      "name": "USGS 3D Elevation Program (3DEP) Bare Earth DEM, dynamic ImageServer (best-available, resampled to 10 m)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "license": "Public domain (U.S. Government work, USGS)",
+      "retrieved_at": "2026-11-27T21:22:22Z"
+    }
+  ],
+  "generated_at": "2026-11-27T22:16:06Z",
+  "record_count": 4,
+  "notes": "Derived from 3DEP 10 m DEM; reprojected to EPSG:3857 grid; transparent outside land mask (CA county shoreline minus mapped water bodies)."
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "jdsf vegetation polygons (layer 'veg')",
+  "sources": [
+    {
+      "name": "USFS CALVEG Existing Vegetation (EDW Region 5)",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_ExistingVegetationRegion05_01/MapServer/5",
+      "license": "Public domain (USDA Forest Service)",
+      "retrieved_at": "2026-11-27T21:52:09Z"
+    },
+    {
+      "name": "Vegetation – Mendocino Cypress and Related Vegetation [ds2805] (CDFW VegCAMP)",
+      "url": "https://filelib.wildlife.ca.gov/Public/BDB/GIS/BIOS/metadata/DS2805.html",
+      "service": "https://services2.arcgis.com/Uq9r85Potqm3MfRV/arcgis/rest/services/biosds2805_fpu/FeatureServer/0",
+      "license": "CDFW BIOS public dataset – free use with citation of CDFW VegCAMP and the map producers (see dataset metadata use constraints)",
+      "retrieved_at": "2026-11-27T21:28:44Z"
+    },
+    {
+      "name": "Vegetation – Northern California Coast [ds3196] (CDFW VegCAMP)",
+      "url": "https://filelib.wildlife.ca.gov/Public/BDB/GIS/BIOS/metadata/DS3196.html",
+      "service": "https://services2.arcgis.com/Uq9r85Potqm3MfRV/arcgis/rest/services/biosds3196_fpu/FeatureServer/0",
+      "license": "CDFW BIOS public dataset – free use with citation of CDFW VegCAMP and the map producers (see dataset metadata use constraints)",
+      "retrieved_at": "2026-11-27T21:28:40Z"
+    }
+  ],
+  "generated_at": "2026-11-27T22:34:00Z",
+  "record_count": 14516,
+  "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 2 m."
+}

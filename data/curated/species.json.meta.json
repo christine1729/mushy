@@ -1,0 +1,633 @@
+{
+ "dataset": "curated species",
+ "sources": [
+  {
+   "name": "iNaturalist API (taxa, taxon photos, observation counts)",
+   "url": "https://api.inaturalist.org/v1",
+   "license": "photos: per-photo CC licence (see each photo)",
+   "retrieved_at": "2026-11-28T00:38:25+00:00"
+  },
+  {
+   "name": "GBIF Backbone Taxonomy / Index Fungorum checklist",
+   "url": "https://api.gbif.org/v1",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-11-28T00:38:25+00:00"
+  },
+  {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/",
+   "license": "per-file free licence (see each photo)",
+   "retrieved_at": "2026-11-28T00:38:25+00:00"
+  },
+  {
+   "name": "MykoWeb California Fungi + literature (see references.json)",
+   "url": "https://www.mykoweb.com/CAF/",
+   "license": "facts paraphrased with citation",
+   "retrieved_at": "2026-11-28T00:38:25+00:00"
+  }
+ ],
+ "generated_at": "2026-11-28T00:38:25+00:00",
+ "record_count": 84,
+ "notes": "Hand-curated ecology/morphology/search guides with references; taxon ids, photos and regional iNat counts resolved by pipeline/ns/curated/build.py. See docs/species_sources.md.",
+ "regional_inat_counts": {
+  "cantharellus-californicus": {
+   "east_bay": 469,
+   "point_reyes": 111,
+   "salt_point": 25,
+   "jdsf": 35
+  },
+  "cantharellus-formosus": {
+   "east_bay": 0,
+   "point_reyes": 61,
+   "salt_point": 108,
+   "jdsf": 183
+  },
+  "cantharellus-subalbidus": {
+   "east_bay": 2,
+   "point_reyes": 14,
+   "salt_point": 29,
+   "jdsf": 85
+  },
+  "cantharellus-roseocanus": {
+   "east_bay": 1,
+   "point_reyes": 0,
+   "salt_point": 9,
+   "jdsf": 4
+  },
+  "cantharellus-cascadensis": {
+   "east_bay": 0,
+   "point_reyes": 6,
+   "salt_point": 3,
+   "jdsf": 20
+  },
+  "boletus-edulis-var-grandedulis": {
+   "east_bay": 146,
+   "point_reyes": 257,
+   "salt_point": 147,
+   "jdsf": 183
+  },
+  "boletus-regineus": {
+   "east_bay": 13,
+   "point_reyes": 22,
+   "salt_point": 28,
+   "jdsf": 33
+  },
+  "boletus-fibrillosus": {
+   "east_bay": 7,
+   "point_reyes": 78,
+   "salt_point": 2,
+   "jdsf": 19
+  },
+  "boletus-barrowsii": {
+   "east_bay": 118,
+   "point_reyes": 8,
+   "salt_point": 2,
+   "jdsf": 1
+  },
+  "butyriboletus-querciregius": {
+   "east_bay": 80,
+   "point_reyes": 1,
+   "salt_point": 3,
+   "jdsf": 6
+  },
+  "butyriboletus-autumniregius": {
+   "east_bay": 0,
+   "point_reyes": 0,
+   "salt_point": 6,
+   "jdsf": 7
+  },
+  "craterellus-calicornucopioides": {
+   "east_bay": 13,
+   "point_reyes": 15,
+   "salt_point": 315,
+   "jdsf": 170
+  },
+  "craterellus-tubaeformis": {
+   "east_bay": 3,
+   "point_reyes": 14,
+   "salt_point": 330,
+   "jdsf": 325
+  },
+  "hydnum-oregonense": {
+   "east_bay": 1,
+   "point_reyes": 14,
+   "salt_point": 136,
+   "jdsf": 183
+  },
+  "hydnum-washingtonianum": {
+   "east_bay": 1,
+   "point_reyes": 28,
+   "salt_point": 22,
+   "jdsf": 23
+  },
+  "lactarius-rubidus": {
+   "east_bay": 663,
+   "point_reyes": 298,
+   "salt_point": 205,
+   "jdsf": 166
+  },
+  "lactarius-rufulus": {
+   "east_bay": 288,
+   "point_reyes": 35,
+   "salt_point": 5,
+   "jdsf": 1
+  },
+  "tricholoma-murrillianum": {
+   "east_bay": 1,
+   "point_reyes": 24,
+   "salt_point": 47,
+   "jdsf": 45
+  },
+  "hypomyces-lactifluorum": {
+   "east_bay": 5,
+   "point_reyes": 1,
+   "salt_point": 13,
+   "jdsf": 156
+  },
+  "russula-brevipes": {
+   "east_bay": 183,
+   "point_reyes": 94,
+   "salt_point": 151,
+   "jdsf": 110
+  },
+  "russula-xerampelina": {
+   "east_bay": 37,
+   "point_reyes": 111,
+   "salt_point": 99,
+   "jdsf": 95
+  },
+  "hericium-erinaceus": {
+   "east_bay": 110,
+   "point_reyes": 19,
+   "salt_point": 0,
+   "jdsf": 4
+  },
+  "hericium-abietis": {
+   "east_bay": 4,
+   "point_reyes": 1,
+   "salt_point": 1,
+   "jdsf": 6
+  },
+  "hericium-coralloides": {
+   "east_bay": 148,
+   "point_reyes": 21,
+   "salt_point": 7,
+   "jdsf": 13
+  },
+  "pleurotus-ostreatus": {
+   "east_bay": 440,
+   "point_reyes": 128,
+   "salt_point": 61,
+   "jdsf": 55
+  },
+  "pleurotus-pulmonarius": {
+   "east_bay": 237,
+   "point_reyes": 74,
+   "salt_point": 43,
+   "jdsf": 53
+  },
+  "morchella-rufobrunnea": {
+   "east_bay": 154,
+   "point_reyes": 1,
+   "salt_point": 0,
+   "jdsf": 0
+  },
+  "morchella-importuna": {
+   "east_bay": 17,
+   "point_reyes": 0,
+   "salt_point": 1,
+   "jdsf": 5
+  },
+  "sparassis-radicata": {
+   "east_bay": 61,
+   "point_reyes": 70,
+   "salt_point": 56,
+   "jdsf": 72
+  },
+  "laetiporus-gilbertsonii": {
+   "east_bay": 1370,
+   "point_reyes": 46,
+   "salt_point": 2,
+   "jdsf": 3
+  },
+  "gomphus-clavatus": {
+   "east_bay": 0,
+   "point_reyes": 0,
+   "salt_point": 302,
+   "jdsf": 295
+  },
+  "amanita-calyptroderma": {
+   "east_bay": 329,
+   "point_reyes": 56,
+   "salt_point": 186,
+   "jdsf": 155
+  },
+  "agaricus-augustus": {
+   "east_bay": 143,
+   "point_reyes": 77,
+   "salt_point": 29,
+   "jdsf": 80
+  },
+  "coprinus-comatus": {
+   "east_bay": 421,
+   "point_reyes": 70,
+   "salt_point": 12,
+   "jdsf": 95
+  },
+  "armillaria-mellea": {
+   "east_bay": 1084,
+   "point_reyes": 121,
+   "salt_point": 29,
+   "jdsf": 35
+  },
+  "amanita-phalloides": {
+   "east_bay": 1064,
+   "point_reyes": 364,
+   "salt_point": 8,
+   "jdsf": 3
+  },
+  "amanita-ocreata": {
+   "east_bay": 137,
+   "point_reyes": 33,
+   "salt_point": 3,
+   "jdsf": 1
+  },
+  "amanita-smithiana": {
+   "east_bay": 11,
+   "point_reyes": 18,
+   "salt_point": 15,
+   "jdsf": 33
+  },
+  "amanita-muscaria-var-flavivolvata": {
+   "east_bay": 2332,
+   "point_reyes": 1121,
+   "salt_point": 534,
+   "jdsf": 614
+  },
+  "amanita-pantherinoides": {
+   "east_bay": 223,
+   "point_reyes": 161,
+   "salt_point": 38,
+   "jdsf": 38
+  },
+  "amanita-aprica": {
+   "east_bay": 13,
+   "point_reyes": 10,
+   "salt_point": 4,
+   "jdsf": 7
+  },
+  "galerina-marginata": {
+   "east_bay": 229,
+   "point_reyes": 84,
+   "salt_point": 31,
+   "jdsf": 65
+  },
+  "pholiotina-rugosa": {
+   "east_bay": 96,
+   "point_reyes": 17,
+   "salt_point": 0,
+   "jdsf": 12
+  },
+  "lepiota-subincarnata": {
+   "east_bay": 8,
+   "point_reyes": 0,
+   "salt_point": 0,
+   "jdsf": 0
+  },
+  "lepiota-castanea": {
+   "east_bay": 4,
+   "point_reyes": 5,
+   "salt_point": 3,
+   "jdsf": 11
+  },
+  "gyromitra-esculenta": {
+   "east_bay": 2,
+   "point_reyes": 1,
+   "salt_point": 2,
+   "jdsf": 3
+  },
+  "paxillus-involutus": {
+   "east_bay": 172,
+   "point_reyes": 15,
+   "salt_point": 0,
+   "jdsf": 3
+  },
+  "clitocybe-rivulosa": {
+   "east_bay": 24,
+   "point_reyes": 14,
+   "salt_point": 0,
+   "jdsf": 6
+  },
+  "pseudosperma-sororium": {
+   "east_bay": 73,
+   "point_reyes": 112,
+   "salt_point": 30,
+   "jdsf": 38
+  },
+  "inocybe-geophylla": {
+   "east_bay": 45,
+   "point_reyes": 77,
+   "salt_point": 26,
+   "jdsf": 46
+  },
+  "chlorophyllum-molybdites": {
+   "east_bay": 38,
+   "point_reyes": 0,
+   "salt_point": 0,
+   "jdsf": 0
+  },
+  "cortinarius-sect-orellani": {
+   "east_bay": 0,
+   "point_reyes": 0,
+   "salt_point": 0,
+   "jdsf": 0
+  },
+  "omphalotus-olivascens": {
+   "east_bay": 793,
+   "point_reyes": 27,
+   "salt_point": 29,
+   "jdsf": 9
+  },
+  "hygrophoropsis-aurantiaca": {
+   "east_bay": 138,
+   "point_reyes": 213,
+   "salt_point": 142,
+   "jdsf": 151
+  },
+  "turbinellus-floccosus": {
+   "east_bay": 3,
+   "point_reyes": 0,
+   "salt_point": 359,
+   "jdsf": 537
+  },
+  "rubroboletus-eastwoodiae": {
+   "east_bay": 55,
+   "point_reyes": 9,
+   "salt_point": 12,
+   "jdsf": 0
+  },
+  "rubroboletus-pulcherrimus": {
+   "east_bay": 1,
+   "point_reyes": 0,
+   "salt_point": 19,
+   "jdsf": 24
+  },
+  "suillellus-amygdalinus": {
+   "east_bay": 618,
+   "point_reyes": 34,
+   "salt_point": 14,
+   "jdsf": 7
+  },
+  "caloboletus-rubripes": {
+   "east_bay": 0,
+   "point_reyes": 0,
+   "salt_point": 9,
+   "jdsf": 40
+  },
+  "agaricus-xanthodermus": {
+   "east_bay": 738,
+   "point_reyes": 46,
+   "salt_point": 11,
+   "jdsf": 6
+  },
+  "agaricus-californicus": {
+   "east_bay": 649,
+   "point_reyes": 72,
+   "salt_point": 10,
+   "jdsf": 26
+  },
+  "hebeloma-crustuliniforme": {
+   "east_bay": 185,
+   "point_reyes": 36,
+   "salt_point": 8,
+   "jdsf": 20
+  },
+  "scleroderma-cepa": {
+   "east_bay": 108,
+   "point_reyes": 20,
+   "salt_point": 0,
+   "jdsf": 1
+  },
+  "hypholoma-fasciculare": {
+   "east_bay": 1191,
+   "point_reyes": 355,
+   "salt_point": 191,
+   "jdsf": 206
+  },
+  "russula-cremoricolor": {
+   "east_bay": 402,
+   "point_reyes": 65,
+   "salt_point": 155,
+   "jdsf": 99
+  },
+  "lactarius-xanthogalactus": {
+   "east_bay": 329,
+   "point_reyes": 50,
+   "salt_point": 113,
+   "jdsf": 87
+  },
+  "tricholoma-pardinum": {
+   "east_bay": 0,
+   "point_reyes": 1,
+   "salt_point": 39,
+   "jdsf": 27
+  },
+  "trametes-versicolor": {
+   "east_bay": 1770,
+   "point_reyes": 370,
+   "salt_point": 148,
+   "jdsf": 232
+  },
+  "ramaria-araiospora": {
+   "east_bay": 0,
+   "point_reyes": 1,
+   "salt_point": 75,
+   "jdsf": 261
+  },
+  "hygrocybe-singeri": {
+   "east_bay": 228,
+   "point_reyes": 120,
+   "salt_point": 245,
+   "jdsf": 246
+  },
+  "hygrocybe-coccinea": {
+   "east_bay": 147,
+   "point_reyes": 155,
+   "salt_point": 72,
+   "jdsf": 60
+  },
+  "gliophorus-psittacinus": {
+   "east_bay": 211,
+   "point_reyes": 71,
+   "salt_point": 143,
+   "jdsf": 183
+  },
+  "geastrum-saccatum": {
+   "east_bay": 42,
+   "point_reyes": 25,
+   "salt_point": 16,
+   "jdsf": 84
+  },
+  "crucibulum-laeve": {
+   "east_bay": 262,
+   "point_reyes": 20,
+   "salt_point": 0,
+   "jdsf": 15
+  },
+  "nidula-niveotomentosa": {
+   "east_bay": 8,
+   "point_reyes": 21,
+   "salt_point": 13,
+   "jdsf": 72
+  },
+  "cyathus-olla": {
+   "east_bay": 80,
+   "point_reyes": 5,
+   "salt_point": 0,
+   "jdsf": 6
+  },
+  "lycoperdon-perlatum": {
+   "east_bay": 158,
+   "point_reyes": 104,
+   "salt_point": 10,
+   "jdsf": 14
+  },
+  "leccinum-manzanitae": {
+   "east_bay": 24,
+   "point_reyes": 82,
+   "salt_point": 40,
+   "jdsf": 89
+  },
+  "suillus-pungens": {
+   "east_bay": 730,
+   "point_reyes": 267,
+   "salt_point": 18,
+   "jdsf": 65
+  },
+  "suillus-fuscotomentosus": {
+   "east_bay": 70,
+   "point_reyes": 19,
+   "salt_point": 8,
+   "jdsf": 8
+  },
+  "suillus-caerulescens": {
+   "east_bay": 42,
+   "point_reyes": 377,
+   "salt_point": 98,
+   "jdsf": 159
+  },
+  "suillus-lakei": {
+   "east_bay": 5,
+   "point_reyes": 23,
+   "salt_point": 66,
+   "jdsf": 106
+  },
+  "xerocomellus-atropurpureus": {
+   "east_bay": 35,
+   "point_reyes": 112,
+   "salt_point": 25,
+   "jdsf": 74
+  },
+  "xerocomellus-dryophilus": {
+   "east_bay": 174,
+   "point_reyes": 19,
+   "salt_point": 1,
+   "jdsf": 0
+  }
+ },
+ "taxon_resolution_notes": {
+  "cantharellus-californicus": [],
+  "cantharellus-formosus": [],
+  "cantharellus-subalbidus": [],
+  "cantharellus-roseocanus": [],
+  "cantharellus-cascadensis": [],
+  "boletus-edulis-var-grandedulis": [
+   "GBIF: Boletus edulis var. grandedulis D.Arora & Simonini is SYNONYM -> accepted key 5954958 (Boletus edulis)"
+  ],
+  "boletus-regineus": [],
+  "boletus-fibrillosus": [],
+  "boletus-barrowsii": [],
+  "butyriboletus-querciregius": [],
+  "butyriboletus-autumniregius": [],
+  "craterellus-calicornucopioides": [],
+  "craterellus-tubaeformis": [],
+  "hydnum-oregonense": [],
+  "hydnum-washingtonianum": [
+   "GBIF: Hydnum washingtonianum Ellis & Everh. is SYNONYM -> accepted key 2554716 (Hydnum repandum)"
+  ],
+  "lactarius-rubidus": [],
+  "lactarius-rufulus": [],
+  "tricholoma-murrillianum": [],
+  "hypomyces-lactifluorum": [],
+  "russula-brevipes": [],
+  "russula-xerampelina": [],
+  "hericium-erinaceus": [],
+  "hericium-abietis": [],
+  "hericium-coralloides": [],
+  "pleurotus-ostreatus": [],
+  "pleurotus-pulmonarius": [],
+  "morchella-rufobrunnea": [],
+  "morchella-importuna": [],
+  "sparassis-radicata": [],
+  "laetiporus-gilbertsonii": [],
+  "gomphus-clavatus": [],
+  "amanita-calyptroderma": [],
+  "agaricus-augustus": [],
+  "coprinus-comatus": [],
+  "armillaria-mellea": [],
+  "amanita-phalloides": [],
+  "amanita-ocreata": [],
+  "amanita-smithiana": [],
+  "amanita-muscaria-var-flavivolvata": [],
+  "amanita-pantherinoides": [],
+  "amanita-aprica": [],
+  "galerina-marginata": [],
+  "pholiotina-rugosa": [
+   "GBIF: Pholiotina rugosa (Peck) Singer is SYNONYM -> accepted key 2529907 (Conocybe rugosa)"
+  ],
+  "lepiota-subincarnata": [],
+  "lepiota-castanea": [],
+  "gyromitra-esculenta": [],
+  "paxillus-involutus": [],
+  "clitocybe-rivulosa": [],
+  "pseudosperma-sororium": [],
+  "inocybe-geophylla": [],
+  "chlorophyllum-molybdites": [],
+  "cortinarius-sect-orellani": [
+   "iNat concept: Orellani (section, id 1150712)",
+   "GBIF: no exact match (HIGHERRANK)"
+  ],
+  "omphalotus-olivascens": [],
+  "hygrophoropsis-aurantiaca": [],
+  "turbinellus-floccosus": [],
+  "rubroboletus-eastwoodiae": [],
+  "rubroboletus-pulcherrimus": [],
+  "suillellus-amygdalinus": [],
+  "caloboletus-rubripes": [],
+  "agaricus-xanthodermus": [],
+  "agaricus-californicus": [],
+  "hebeloma-crustuliniforme": [],
+  "scleroderma-cepa": [],
+  "hypholoma-fasciculare": [],
+  "russula-cremoricolor": [],
+  "lactarius-xanthogalactus": [],
+  "tricholoma-pardinum": [],
+  "trametes-versicolor": [],
+  "ramaria-araiospora": [],
+  "hygrocybe-singeri": [],
+  "hygrocybe-coccinea": [],
+  "gliophorus-psittacinus": [],
+  "geastrum-saccatum": [],
+  "crucibulum-laeve": [],
+  "nidula-niveotomentosa": [],
+  "cyathus-olla": [],
+  "lycoperdon-perlatum": [],
+  "leccinum-manzanitae": [],
+  "suillus-pungens": [],
+  "suillus-fuscotomentosus": [],
+  "suillus-caerulescens": [],
+  "suillus-lakei": [],
+  "xerocomellus-atropurpureus": [],
+  "xerocomellus-dryophilus": []
+ }
+}

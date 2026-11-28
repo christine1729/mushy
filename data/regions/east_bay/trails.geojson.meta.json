@@ -1,0 +1,20 @@
+{
+  "dataset": "trails:east_bay",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "retrieved_at": "2026-11-27T21:22:11Z"
+    },
+    {
+      "name": "EBRPD Roads and Trails (East Bay Regional Park District ArcGIS Online, layer 'Roads and Trails-by Access')",
+      "url": "https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/EBRPD_Roads_and_Trails/FeatureServer/13",
+      "license": "Public ArcGIS Online layer published by EBRPD; no explicit license stated (used for validation/attributes only)",
+      "retrieved_at": "2026-11-27T21:18:49Z"
+    }
+  ],
+  "generated_at": "2026-11-28T00:52:20Z",
+  "record_count": 9853,
+  "notes": "Display geometry (OSM ways). Non-routable ways (informal, abandoned, no foot access, unconnected) kept and flagged with routable=false."
+}

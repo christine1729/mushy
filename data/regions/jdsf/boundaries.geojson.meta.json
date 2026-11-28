@@ -1,0 +1,26 @@
+{
+  "dataset": "jdsf management unit boundaries",
+  "sources": [
+    {
+      "name": "California Protected Areas Database (CPAD) 2026a – Units (GreenInfo Network / CNRA)",
+      "url": "https://gis.cnra.ca.gov/arcgis/rest/services/Boundaries/CPAD_AccessType/MapServer/1",
+      "license": "CPAD license: free use with attribution 'CPAD – www.calands.org' (GreenInfo Network)",
+      "retrieved_at": "2026-11-27T21:22:19Z"
+    },
+    {
+      "name": "CAL FIRE Demonstration State Forest property boundaries (ca_state_forests)",
+      "url": "https://services1.arcgis.com/jUJYIo9tSA7EHvfZ/ArcGIS/rest/services/ca_state_forests/FeatureServer/1",
+      "license": "CAL FIRE open data (public; attribution requested)",
+      "retrieved_at": "2026-11-27T21:24:27Z"
+    },
+    {
+      "name": "Never Skunked curated regulations (regulations.json)",
+      "url": "data/curated/regulations.json",
+      "license": "project",
+      "retrieved_at": "2026-11-27"
+    }
+  ],
+  "generated_at": "2026-11-27T22:31:01Z",
+  "record_count": 39,
+  "notes": "Polygons clipped to the region acquisition bbox (clipped_to_bbox=true marks units extending beyond). Geometry simplified 3 m. status joined from regulations.json (see reg_match for the join rule used)."
+}

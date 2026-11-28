@@ -1,0 +1,26 @@
+{
+  "dataset": "trails:jdsf",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "retrieved_at": "2026-11-27T21:59:16Z"
+    },
+    {
+      "name": "California State Parks Recreational Routes",
+      "url": "https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/RecreationalRoutes/FeatureServer/0",
+      "license": "CA State Parks public GIS data (public record; used for validation/attributes only)",
+      "retrieved_at": "2026-11-27T21:18:51Z"
+    },
+    {
+      "name": "CAL FIRE Road_Services (roads from approved timber harvest plans; public & private roads)",
+      "url": "https://services1.arcgis.com/jUJYIo9tSA7EHvfZ/arcgis/rest/services/Road_Services_2_view_public/FeatureServer/0",
+      "license": "CAL FIRE public ArcGIS Online layer (public record; used for validation/attributes only)",
+      "retrieved_at": "2026-11-27T21:19:09Z"
+    }
+  ],
+  "generated_at": "2026-11-28T00:52:44Z",
+  "record_count": 1541,
+  "notes": "Display geometry (OSM ways). Non-routable ways (informal, abandoned, no foot access, unconnected) kept and flagged with routable=false."
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "east_bay vegetation polygons (layer 'veg')",
+  "sources": [
+    {
+      "name": "Vegetation – Alameda and Contra Costa County [ds3206] (EBRPD/CNPS/Tukman Geospatial fine-scale map; via CDFW BIOS)",
+      "url": "https://filelib.wildlife.ca.gov/Public/BDB/GIS/BIOS/metadata/DS3206.html",
+      "service": "https://services2.arcgis.com/Uq9r85Potqm3MfRV/arcgis/rest/services/biosds3206_fpu/FeatureServer/0",
+      "license": "CDFW BIOS public dataset – free use with citation of CDFW VegCAMP and the map producers (see dataset metadata use constraints)",
+      "retrieved_at": "2026-11-27T22:06:57Z"
+    }
+  ],
+  "generated_at": "2026-11-27T22:39:22Z",
+  "record_count": 39556,
+  "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 2 m."
+}

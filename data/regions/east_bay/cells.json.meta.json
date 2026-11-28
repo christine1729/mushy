@@ -1,0 +1,51 @@
+{
+  "dataset": "east_bay H3 res-9 static cell features",
+  "sources": [
+    {
+      "name": "USGS 3D Elevation Program (3DEP) Bare Earth DEM, dynamic ImageServer (best-available, resampled to 10 m)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "license": "Public domain (U.S. Government work, USGS)",
+      "retrieved_at": "2026-11-27T21:22:22Z"
+    },
+    {
+      "name": "NLCD / USFS Tree Canopy Cover 2021 (v2021-4), 30 m, via MRLC WCS",
+      "url": "https://www.mrlc.gov/data/nlcd-2021-usfs-tree-canopy-cover-conus",
+      "license": "Public domain (USDA Forest Service / MRLC)",
+      "retrieved_at": "2026-11-27T22:13:38Z"
+    },
+    {
+      "name": "California county boundaries (CA Dept. of Finance / CA State Geoportal, shoreline-clipped)",
+      "url": "https://services.gis.ca.gov/arcgis/rest/services/Boundaries/CA_Counties/FeatureServer/0",
+      "license": "CA open data (public)",
+      "retrieved_at": "2026-11-27T21:41:15Z"
+    },
+    {
+      "name": "Vegetation – Alameda and Contra Costa County [ds3206] (EBRPD/CNPS/Tukman Geospatial fine-scale map; via CDFW BIOS)",
+      "url": "https://filelib.wildlife.ca.gov/Public/BDB/GIS/BIOS/metadata/DS3206.html",
+      "service": "https://services2.arcgis.com/Uq9r85Potqm3MfRV/arcgis/rest/services/biosds3206_fpu/FeatureServer/0",
+      "license": "CDFW BIOS public dataset – free use with citation of CDFW VegCAMP and the map producers (see dataset metadata use constraints)",
+      "retrieved_at": "2026-11-27T22:06:57Z"
+    },
+    {
+      "name": "California Protected Areas Database (CPAD) 2026a – Units (GreenInfo Network / CNRA)",
+      "url": "https://gis.cnra.ca.gov/arcgis/rest/services/Boundaries/CPAD_AccessType/MapServer/1",
+      "license": "CPAD license: free use with attribution 'CPAD – www.calands.org' (GreenInfo Network)",
+      "retrieved_at": "2026-11-27T21:24:35Z"
+    },
+    {
+      "name": "NPS Land Resources Division boundary & tract data",
+      "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer",
+      "license": "Public domain (U.S. Government work, NPS)",
+      "retrieved_at": "2026-11-27T21:24:36Z"
+    },
+    {
+      "name": "Never Skunked curated regulations (regulations.json)",
+      "url": "data/curated/regulations.json",
+      "license": "project",
+      "retrieved_at": "2026-11-27"
+    }
+  ],
+  "generated_at": "2026-11-27T22:40:20Z",
+  "record_count": 6865,
+  "notes": "Zonal stats from 49 res-11 sample points per cell. dist_coast_m to Pacific/bay/tidal-estuary shoreline (county shoreline + fine-scale-map water). canopy_pct = NLCD/USFS TCC 2021 (30 m)."
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "trails:salt_point",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "retrieved_at": "2026-11-27T21:48:41Z"
+    },
+    {
+      "name": "California State Parks Recreational Routes",
+      "url": "https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/RecreationalRoutes/FeatureServer/0",
+      "license": "CA State Parks public GIS data (public record; used for validation/attributes only)",
+      "retrieved_at": "2026-11-27T21:18:50Z"
+    }
+  ],
+  "generated_at": "2026-11-28T00:52:34Z",
+  "record_count": 273,
+  "notes": "Display geometry (OSM ways). Non-routable ways (informal, abandoned, no foot access, unconnected) kept and flagged with routable=false."
+}

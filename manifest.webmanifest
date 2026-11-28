@@ -1,0 +1,83 @@
+{
+  "name": "永不空军 · Never Skunked",
+  "short_name": "永不空军",
+  "description": "Mushroom foraging intelligence for Northern California — map, species guide, routes, journal and offline field mode. Not an edibility guide.",
+  "lang": "zh-Hans",
+  "dir": "ltr",
+  "start_url": "/mushy/?source=pwa",
+  "scope": "/mushy/",
+  "id": "/mushy/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#12251a",
+  "theme_color": "#12251a",
+  "categories": [
+    "navigation",
+    "education",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "/mushy/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mushy/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mushy/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/mushy/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/mushy/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "今天去哪儿 · Today",
+      "url": "/mushy/today/",
+      "icons": [
+        {
+          "src": "/mushy/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "记录发现 · Record",
+      "url": "/mushy/journal/new/",
+      "icons": [
+        {
+          "src": "/mushy/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "野外模式 · Field mode",
+      "url": "/mushy/field/",
+      "icons": [
+        {
+          "src": "/mushy/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "regions/point_reyes/trail_labels.geojson",
+  "description": "Named trail/road lines merged from trails.geojson for map labelling only (not routing). lod=lo (~90 m, zoom < 13) / mid (~25 m, 13\u201315) / hi (~3 m, \u2265 15).",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors (via trails.geojson)",
+      "license": "ODbL 1.0"
+    }
+  ],
+  "license": "ODbL 1.0",
+  "derived_from": "regions/point_reyes/trails.geojson",
+  "generated_at": "2026-11-28T04:48:43Z",
+  "record_count": 201
+}

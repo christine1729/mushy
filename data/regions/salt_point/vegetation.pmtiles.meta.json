@@ -1,0 +1,15 @@
+{
+  "dataset": "salt_point vegetation polygons (layer 'veg')",
+  "sources": [
+    {
+      "name": "Vegetation – Sonoma County [ds2691] (Sonoma Veg Map fine-scale vegetation & habitat map; via CDFW BIOS)",
+      "url": "https://filelib.wildlife.ca.gov/Public/BDB/GIS/BIOS/metadata/DS2691.html",
+      "service": "https://services2.arcgis.com/Uq9r85Potqm3MfRV/arcgis/rest/services/biosds2691_fpu/FeatureServer/0",
+      "license": "CDFW BIOS public dataset – free use with citation of CDFW VegCAMP and the map producers (see dataset metadata use constraints)",
+      "retrieved_at": "2026-11-27T22:03:28Z"
+    }
+  ],
+  "generated_at": "2026-11-27T22:36:58Z",
+  "record_count": 8577,
+  "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 2 m."
+}

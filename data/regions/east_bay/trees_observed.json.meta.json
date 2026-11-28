@@ -1,0 +1,83 @@
+{
+ "dataset": "regions/east_bay/trees_observed.json",
+ "region": "east_bay",
+ "sources": [
+  {
+   "name": "iNaturalist",
+   "url": "https://www.inaturalist.org/",
+   "api": "https://api.inaturalist.org/v2/observations",
+   "license": "Per record (lic column): CC0 / CC-BY / CC-BY-NC / CC-BY-SA / CC-BY-NC-SA / CC-BY-ND / CC-BY-NC-ND or all-rights-reserved (null). Photos carry their own licenses; attribution required. Non-commercial use only for -NC records.",
+   "citation": "iNaturalist community. Observations of Fungi (excl. lichen classes) from https://www.inaturalist.org, accessed via the iNaturalist API.",
+   "retrieved_at": "2026-11-27T21:48:08Z",
+   "records": 7197
+  },
+  {
+   "name": "GBIF (Global Biodiversity Information Facility)",
+   "url": "https://www.gbif.org/",
+   "api": "https://api.gbif.org/v1/occurrence/search",
+   "license": "Per dataset (CC0 / CC-BY 4.0 / CC-BY-NC 4.0); see datasets list.",
+   "citation": "GBIF.org (2026) GBIF Occurrence Search via API. Records retrieved with the search API, not a DOI download; for formal publication cite a GBIF download DOI per https://www.gbif.org/citation-guidelines and each dataset below.",
+   "retrieved_at": "2026-11-27T21:23:09Z",
+   "records": 33,
+   "datasets": [
+    {
+     "key": "14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+     "title": "Pl@ntNet automatically identified occurrences",
+     "publisher": "Pl@ntNet",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 19,
+     "url": "https://www.gbif.org/dataset/14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+     "citation": "AFFOUARD A, JOLY A, LOMBARDO J, CHAMP J, GOEAU H, CHOUET M, GRESSE H, BOTELLA C, BONNET P (2023). Pl@ntNet automatically identified occurrences. Version 1.8. Pl@ntNet. Occurrence dataset https://doi.org/10.15468/mma2ec accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "7a3679ef-5582-4aaa-81f0-8c2545cafc81",
+     "title": "Pl@ntNet observations",
+     "publisher": "Pl@ntNet",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 11,
+     "url": "https://www.gbif.org/dataset/7a3679ef-5582-4aaa-81f0-8c2545cafc81",
+     "citation": "AFFOUARD A, JOLY A, LOMBARDO J, CHAMP J, GOEAU H, CHOUET M, GRESSE H, BONNET P (2025). Pl@ntNet observations. Version 1.9. Pl@ntNet. Occurrence dataset https://doi.org/10.15468/gtebaa accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "f56df26e-73f5-4d37-bfed-3d46c0834e82",
+     "title": "OBI - Robert F. Hoover Herbarium, Cal Poly State University",
+     "publisher": "California Polytechnic State University, San Luis Obispo",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 2,
+     "url": "https://www.gbif.org/dataset/f56df26e-73f5-4d37-bfed-3d46c0834e82",
+     "citation": "California Polytechnic State University, San Luis Obispo (2026). OBI - Robert F. Hoover Herbarium, Cal Poly State University. Occurrence dataset https://doi.org/10.15468/mypdjd accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "83a49751-4282-481e-a847-1c5c224a0551",
+     "title": "The University and Jepson Herbaria -- Vascular Plants",
+     "publisher": "Berkeley Natural History Museums",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/83a49751-4282-481e-a847-1c5c224a0551",
+     "citation": "Alexander J, Gross J (2025). The University and Jepson Herbaria -- Vascular Plants. Version 1.10. Berkeley Natural History Museums. Occurrence dataset https://doi.org/10.15468/nmny7h accessed via GBIF.org on 2026-11-27."
+    }
+   ]
+  }
+ ],
+ "generated_at": "2026-11-28T00:53:38Z",
+ "record_count": 7230,
+ "by_tree": {
+  "quercus_chrysolepis": 121,
+  "sequoia_sempervirens": 1385,
+  "quercus_agrifolia": 2052,
+  "umbellularia_californica": 1898,
+  "arbutus_menziesii": 873,
+  "chrysolepis_chrysophylla": 193,
+  "quercus_kelloggii": 119,
+  "pinus_radiata": 93,
+  "arctostaphylos": 365,
+  "pseudotsuga_menziesii": 116,
+  "alnus_rubra": 6,
+  "pinus_muricata": 2,
+  "notholithocarpus_densiflorus": 3,
+  "quercus_garryana": 3,
+  "tsuga_heterophylla": 1
+ },
+ "notes": "Direct occurrences of CONTRACTS §6 host trees: iNat research grade, open geoprivacy, positional accuracy <= 100 m; plus GBIF non-iNat plant records with coordinate uncertainty <= 100 m. taxa[].slug = tree slug; taxa[].name = the slug's taxon (infraspecific/hybrid records rolled up). Presence-only, strongly biased to trails/roads.",
+ "bytes": 1146189
+}

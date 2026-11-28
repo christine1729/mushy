@@ -1,0 +1,44 @@
+{
+  "dataset": "trail_graph:point_reyes",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "retrieved_at": "2026-11-27T21:30:03Z"
+    },
+    {
+      "name": "NPS Public Trails (National Park Service, NationalDatasets/NPS_Public_Trails)",
+      "url": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails_Geographic/FeatureServer/0",
+      "license": "US Government work (public domain)",
+      "retrieved_at": "2026-11-27T21:18:50Z"
+    },
+    {
+      "name": "California State Parks Recreational Routes",
+      "url": "https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/RecreationalRoutes/FeatureServer/0",
+      "license": "CA State Parks public GIS data (public record; used for validation/attributes only)",
+      "retrieved_at": "2026-11-27T21:18:50Z"
+    },
+    {
+      "name": "USGS 3DEP DEM (point_reyes_dem.tif, GIS agent)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "license": "Public domain (U.S. Government work, USGS)",
+      "retrieved_at": "2026-11-28T00:52:29Z"
+    },
+    {
+      "name": "Vegetation polygons (data/processed/vegetation/point_reyes.parquet, GIS agent)",
+      "url": "",
+      "license": "see vegetation meta",
+      "retrieved_at": "2026-11-28T00:52:31Z"
+    },
+    {
+      "name": "Management units (data/processed/boundaries/point_reyes.parquet, GIS agent)",
+      "url": "",
+      "license": "see boundaries meta",
+      "retrieved_at": "2026-11-28T00:52:32Z"
+    }
+  ],
+  "generated_at": "2026-11-28T00:52:32Z",
+  "record_count": 1199,
+  "notes": "1066 nodes, 1199 edges, 60 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (point_reyes_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"point_reyes.parquet\", \"enriched_at\": \"2026-11-28T00:52:32Z\"}"
+}

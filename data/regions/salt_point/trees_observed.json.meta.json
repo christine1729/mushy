@@ -1,0 +1,53 @@
+{
+ "dataset": "regions/salt_point/trees_observed.json",
+ "region": "salt_point",
+ "sources": [
+  {
+   "name": "iNaturalist",
+   "url": "https://www.inaturalist.org/",
+   "api": "https://api.inaturalist.org/v2/observations",
+   "license": "Per record (lic column): CC0 / CC-BY / CC-BY-NC / CC-BY-SA / CC-BY-NC-SA / CC-BY-ND / CC-BY-NC-ND or all-rights-reserved (null). Photos carry their own licenses; attribution required. Non-commercial use only for -NC records.",
+   "citation": "iNaturalist community. Observations of Fungi (excl. lichen classes) from https://www.inaturalist.org, accessed via the iNaturalist API.",
+   "retrieved_at": "2026-11-27T21:46:03Z",
+   "records": 591
+  },
+  {
+   "name": "GBIF (Global Biodiversity Information Facility)",
+   "url": "https://www.gbif.org/",
+   "api": "https://api.gbif.org/v1/occurrence/search",
+   "license": "Per dataset (CC0 / CC-BY 4.0 / CC-BY-NC 4.0); see datasets list.",
+   "citation": "GBIF.org (2026) GBIF Occurrence Search via API. Records retrieved with the search API, not a DOI download; for formal publication cite a GBIF download DOI per https://www.gbif.org/citation-guidelines and each dataset below.",
+   "retrieved_at": "2026-11-27T21:24:44Z",
+   "records": 1,
+   "datasets": [
+    {
+     "key": "b0515413-6d32-490a-83a0-f8c08f002c70",
+     "title": "CDA - California Department of Food and Agriculture",
+     "publisher": "California Department of Food and Agriculture (CDA)",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/b0515413-6d32-490a-83a0-f8c08f002c70",
+     "citation": "California Department of Food and Agriculture (CDA) (2026). CDA - California Department of Food and Agriculture. Occurrence dataset https://doi.org/10.15468/phc373 accessed via GBIF.org on 2026-11-27."
+    }
+   ]
+  }
+ ],
+ "generated_at": "2026-11-28T00:53:38Z",
+ "record_count": 592,
+ "by_tree": {
+  "chrysolepis_chrysophylla": 55,
+  "arctostaphylos": 132,
+  "notholithocarpus_densiflorus": 162,
+  "pinus_muricata": 53,
+  "umbellularia_californica": 14,
+  "arbutus_menziesii": 26,
+  "pseudotsuga_menziesii": 39,
+  "sequoia_sempervirens": 100,
+  "pinus_radiata": 4,
+  "quercus_agrifolia": 5,
+  "quercus_garryana": 1,
+  "quercus_kelloggii": 1
+ },
+ "notes": "Direct occurrences of CONTRACTS §6 host trees: iNat research grade, open geoprivacy, positional accuracy <= 100 m; plus GBIF non-iNat plant records with coordinate uncertainty <= 100 m. taxa[].slug = tree slug; taxa[].name = the slug's taxon (infraspecific/hybrid records rolled up). Presence-only, strongly biased to trails/roads.",
+ "bytes": 96948
+}

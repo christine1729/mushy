@@ -1,0 +1,465 @@
+{
+ "dataset": "regions/point_reyes/observations.json",
+ "region": "point_reyes",
+ "sources": [
+  {
+   "name": "iNaturalist",
+   "url": "https://www.inaturalist.org/",
+   "api": "https://api.inaturalist.org/v2/observations",
+   "license": "Per record (lic column): CC0 / CC-BY / CC-BY-NC / CC-BY-SA / CC-BY-NC-SA / CC-BY-ND / CC-BY-NC-ND or all-rights-reserved (null). Photos carry their own licenses; attribution required. Non-commercial use only for -NC records.",
+   "citation": "iNaturalist community. Observations of Fungi (excl. lichen classes) from https://www.inaturalist.org, accessed via the iNaturalist API.",
+   "retrieved_at": "2026-11-27T21:27:10Z",
+   "records": 42101
+  },
+  {
+   "name": "GBIF (Global Biodiversity Information Facility)",
+   "url": "https://www.gbif.org/",
+   "api": "https://api.gbif.org/v1/occurrence/search",
+   "license": "Per dataset (CC0 / CC-BY 4.0 / CC-BY-NC 4.0); see datasets list.",
+   "citation": "GBIF.org (2026) GBIF Occurrence Search via API. Records retrieved with the search API, not a DOI download; for formal publication cite a GBIF download DOI per https://www.gbif.org/citation-guidelines and each dataset below.",
+   "retrieved_at": "2026-11-27T21:24:04Z",
+   "records": 2098,
+   "datasets": [
+    {
+     "key": "d714382d-5890-4234-ae81-696eeb53658a",
+     "title": "Mushroom Observer",
+     "publisher": "Mushroom Observer, Inc.",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1285,
+     "url": "https://www.gbif.org/dataset/d714382d-5890-4234-ae81-696eeb53658a",
+     "citation": "Mushroom Observer, Inc. (2026). Mushroom Observer. Occurrence dataset https://doi.org/10.15468/wwcmna accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "d1a3b128-b406-46bb-a6d1-f3591dcc8a7b",
+     "title": "USDA United States National Fungus Collections",
+     "publisher": "USDA-ARS US National Fungus Collection",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 235,
+     "url": "https://www.gbif.org/dataset/d1a3b128-b406-46bb-a6d1-f3591dcc8a7b",
+     "citation": "USDA-ARS US National Fungus Collection (2026). USDA United States National Fungus Collections. Occurrence dataset https://doi.org/10.15468/w78rwb accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "d8cd16ba-bb74-4420-821e-083f2bac17c2",
+     "title": "INSDC Sequences",
+     "publisher": "European Nucleotide Archive (EMBL-EBI)",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 89,
+     "url": "https://www.gbif.org/dataset/d8cd16ba-bb74-4420-821e-083f2bac17c2",
+     "citation": "European Bioinformatics Institute (EMBL-EBI), GBIF Helpdesk (2026). INSDC Sequences. Version 1.194. European Nucleotide Archive (EMBL-EBI). Occurrence dataset https://doi.org/10.15468/sbmztx accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "4d69b363-9742-4124-946e-089072e4df00",
+     "title": "San Francisco State University, Harry D. Thiers Herbarium",
+     "publisher": "Harry D. Thiers Herbarium (SFSU)",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 80,
+     "url": "https://www.gbif.org/dataset/4d69b363-9742-4124-946e-089072e4df00",
+     "citation": "Harry D. Thiers Herbarium (SFSU) (2026). San Francisco State University, Harry D. Thiers Herbarium. Occurrence dataset https://doi.org/10.15468/zvmmvn accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "d415c253-4d61-4459-9d25-4015b9084fb0",
+     "title": "The New York Botanical Garden Herbarium (NY)",
+     "publisher": "The New York Botanical Garden",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 73,
+     "url": "https://www.gbif.org/dataset/d415c253-4d61-4459-9d25-4015b9084fb0",
+     "citation": "Ramirez J, Watson K, Feder L, Gjieli E, Sessa E (2026). The New York Botanical Garden Herbarium (NY). Version 1.106. The New York Botanical Garden. Occurrence dataset https://doi.org/10.15468/6e8nje accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "81e6cff2-b409-417e-8c72-e1bbafb7c61f",
+     "title": "Field Museum of Natural History (Botany) Fungi Collection",
+     "publisher": "Field Museum",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 58,
+     "url": "https://www.gbif.org/dataset/81e6cff2-b409-417e-8c72-e1bbafb7c61f",
+     "citation": "Grant S, Webbink K, von Konrat M (2024). Field Museum of Natural History (Botany) Fungi Collection. Version 4.14. Field Museum. Occurrence dataset https://doi.org/10.15468/x2hjnp accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "040c5662-da76-4782-a48e-cdea1892d14c",
+     "title": "International Barcode of Life project (iBOL)",
+     "publisher": "The International Barcode of Life Consortium",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 37,
+     "url": "https://www.gbif.org/dataset/040c5662-da76-4782-a48e-cdea1892d14c",
+     "citation": "The International Barcode of Life Consortium (2026). International Barcode of Life project (iBOL). Occurrence dataset https://doi.org/10.15468/inygc6 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "4aba74ef-8fe5-4f03-af31-9b57d0a80d08",
+     "title": "Wisconsin State Herbarium, Fungi",
+     "publisher": "University of Wisconsin - Madison",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 28,
+     "url": "https://www.gbif.org/dataset/4aba74ef-8fe5-4f03-af31-9b57d0a80d08",
+     "citation": "University of Wisconsin - Madison (2026). Wisconsin State Herbarium, Fungi. Occurrence dataset https://doi.org/10.15468/wmhgbn accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "c45bba0f-28ea-4166-b519-ae04673541f4",
+     "title": "University of Cincinnati, Margaret H. Fulford Herbarium - Fungi",
+     "publisher": "Margaret H. Fulford Herbarium, University of Cincinnati (CINC)",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 20,
+     "url": "https://www.gbif.org/dataset/c45bba0f-28ea-4166-b519-ae04673541f4",
+     "citation": "Margaret H. Fulford Herbarium, University of Cincinnati (CINC) (2026). University of Cincinnati, Margaret H. Fulford Herbarium - Fungi. Occurrence dataset https://doi.org/10.15468/rtw4uz accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "032f1fbe-d21f-407d-be46-5cd1bb1ea397",
+     "title": "University of Tennessee Fungal Herbarium",
+     "publisher": "University of Tennessee Herbarium",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 20,
+     "url": "https://www.gbif.org/dataset/032f1fbe-d21f-407d-be46-5cd1bb1ea397",
+     "citation": "University of Tennessee Herbarium (2026). University of Tennessee Fungal Herbarium. Occurrence dataset https://doi.org/10.15468/da30il accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "0f702193-7ac9-4f05-bc51-c43e7a01c612",
+     "title": "University of Illinois Fungarium - Fungi",
+     "publisher": "Illinois Natural History Survey",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 17,
+     "url": "https://www.gbif.org/dataset/0f702193-7ac9-4f05-bc51-c43e7a01c612",
+     "citation": "Illinois Natural History Survey (2026). University of Illinois Fungarium - Fungi. Occurrence dataset https://doi.org/10.15468/2uuehz accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "393b8c26-e4e0-4dd0-a218-93fc074ebf4e",
+     "title": "INSDC Host Organism Sequences",
+     "publisher": "European Nucleotide Archive (EMBL-EBI)",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 15,
+     "url": "https://www.gbif.org/dataset/393b8c26-e4e0-4dd0-a218-93fc074ebf4e",
+     "citation": "European Bioinformatics Institute (EMBL-EBI), GBIF Helpdesk (2026). INSDC Host Organism Sequences. Version 1.199. European Nucleotide Archive (EMBL-EBI). Occurrence dataset https://doi.org/10.15468/e97kmy accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "5a6538b8-e35c-46c4-8978-6858a657a75f",
+     "title": "Cornell University Plant Pathology Herbarium",
+     "publisher": "Cornell Plant Pathology Herbarium (CUP)",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 15,
+     "url": "https://www.gbif.org/dataset/5a6538b8-e35c-46c4-8978-6858a657a75f",
+     "citation": "Cornell Plant Pathology Herbarium (CUP) (2026). Cornell University Plant Pathology Herbarium. Occurrence dataset https://doi.org/10.15468/xzn5g5 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "eaabc211-f8a2-4d0f-8983-51fe16b71a36",
+     "title": "University of North Carolina at Chapel Hill Herbarium: Fungi",
+     "publisher": "University of North Carolina at Chapel Hill Herbarium (NCU)",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 15,
+     "url": "https://www.gbif.org/dataset/eaabc211-f8a2-4d0f-8983-51fe16b71a36",
+     "citation": "University of North Carolina at Chapel Hill Herbarium (NCU) (2026). University of North Carolina at Chapel Hill Herbarium: Fungi. Occurrence dataset https://doi.org/10.15468/trtzm3 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "0ec61c42-6eda-441e-b327-7ec241c8ec95",
+     "title": "Charles Gardner Shaw Mycological Herbarium, Washington State University",
+     "publisher": "Charles Gardner Shaw Mycological Herbarium, Washington State University",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 11,
+     "url": "https://www.gbif.org/dataset/0ec61c42-6eda-441e-b327-7ec241c8ec95",
+     "citation": "Charles Gardner Shaw Mycological Herbarium, Washington State University (2026). Charles Gardner Shaw Mycological Herbarium, Washington State University. Occurrence dataset https://doi.org/10.15468/uz8hza accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "58ffefab-20aa-4cec-b0c0-dd7330ed7280",
+     "title": "MARINe/PISCO: Intertidal: MARINe Coastal Biodiversity Surveys: Point Contact Surveys Summarized",
+     "publisher": "NOAA Integrated Ocean Observing System",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 10,
+     "url": "https://www.gbif.org/dataset/58ffefab-20aa-4cec-b0c0-dd7330ed7280",
+     "citation": "Multi-Agency Rocky Intertidal Network (MARINe), Partnership Interdisciplinary Studies Coastal Oceans for of (PISCO), Hakai Institute, & Pete Raimondi. (2025). MARINe/PISCO: Intertidal: MARINe Coastal Biodiversity Surveys: Point Contact Surveys Summarized. PISCO MN. https://doi.org/10.6085/AA/marine_cbs.5.7 accessed via GBIF.org on 2026-09-25. accessed via GBIF.org on 2026-09-25. accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "96ccdb74-f762-11e1-a439-00145eb45e9a",
+     "title": "University of Washington Herbarium (WTU) - Macrofungi Collection",
+     "publisher": "University of Washington Burke Museum",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 10,
+     "url": "https://www.gbif.org/dataset/96ccdb74-f762-11e1-a439-00145eb45e9a",
+     "citation": "Giblin D (2025). University of Washington Herbarium (WTU) - Macrofungi Collection. University of Washington Burke Museum. Occurrence dataset https://doi.org/10.15468/ajny5r accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "eeaf050f-23d0-4557-9084-ec545cd3d9a7",
+     "title": "NSW DPI Biosecurity Collections",
+     "publisher": "NSW Department of Primary Industries",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 9,
+     "url": "https://www.gbif.org/dataset/eeaf050f-23d0-4557-9084-ec545cd3d9a7",
+     "citation": "NSW Department of Primary Industries (2026). NSW DPI Biosecurity Collections. Occurrence dataset https://doi.org/10.15468/7k7b25 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "b0a8bd29-e038-43c7-82cc-383141123890",
+     "title": "University of Georgia, Julian H. Miller Mycological Herbarium",
+     "publisher": "Georgia Museum of Natural History (GMNH)",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 7,
+     "url": "https://www.gbif.org/dataset/b0a8bd29-e038-43c7-82cc-383141123890",
+     "citation": "Georgia Museum of Natural History (GMNH) (2026). University of Georgia, Julian H. Miller Mycological Herbarium. Occurrence dataset https://doi.org/10.15468/vuunxw accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "f662a646-1c95-47c4-bd92-ef1fa8834725",
+     "title": "University of Nebraska State Museum, C.E. Bessey Herbarium - Fungi",
+     "publisher": "University of Nebraska State Museum",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 7,
+     "url": "https://www.gbif.org/dataset/f662a646-1c95-47c4-bd92-ef1fa8834725",
+     "citation": "University of Nebraska State Museum (2026). University of Nebraska State Museum, C.E. Bessey Herbarium - Fungi. Occurrence dataset https://doi.org/10.15468/j9s93a accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "48fa6173-8db2-40a3-9ef3-90a1651a506d",
+     "title": "Brown University Herbarium - Fungi",
+     "publisher": "Brown University Herbarium",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 7,
+     "url": "https://www.gbif.org/dataset/48fa6173-8db2-40a3-9ef3-90a1651a506d",
+     "citation": "Brown University Herbarium (2026). Brown University Herbarium - Fungi. Occurrence dataset https://doi.org/10.15468/njgg1a accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "790ddaee-885f-4915-ab0c-e54e9e17521a",
+     "title": "The University and Jepson Herbaria -- Lichen",
+     "publisher": "Berkeley Natural History Museums",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 6,
+     "url": "https://www.gbif.org/dataset/790ddaee-885f-4915-ab0c-e54e9e17521a",
+     "citation": "Alexander J, Gross J (2024). The University and Jepson Herbaria -- Lichen. Version 1.7. Berkeley Natural History Museums. Occurrence dataset https://doi.org/10.15468/w3heee accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "4cd7ef6c-1ddd-4c6a-b578-1d9e553a2815",
+     "title": "University of Illinois, Illinois Natural History Survey Fungarium - Fungi",
+     "publisher": "Illinois Natural History Survey",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 5,
+     "url": "https://www.gbif.org/dataset/4cd7ef6c-1ddd-4c6a-b578-1d9e553a2815",
+     "citation": "Illinois Natural History Survey (2026). University of Illinois, Illinois Natural History Survey Fungarium - Fungi. Occurrence dataset https://doi.org/10.15468/4eknz8 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "16951588-c045-4055-9c3c-6ac4b3bbdb56",
+     "title": "Miami University, Willard Sherman Turrell Herbarium",
+     "publisher": "W.S. Turrell Herbarium (MU)",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 5,
+     "url": "https://www.gbif.org/dataset/16951588-c045-4055-9c3c-6ac4b3bbdb56",
+     "citation": "W.S. Turrell Herbarium (MU) (2026). Miami University, Willard Sherman Turrell Herbarium. Occurrence dataset https://doi.org/10.15468/qfmms4 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "0f83123f-0c04-4556-8f4d-5a4e2a9bac66",
+     "title": "Aphyllophorales externi",
+     "publisher": "Finnish Museum of Natural History -  Botany and Mycology Unit",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 5,
+     "url": "https://www.gbif.org/dataset/0f83123f-0c04-4556-8f4d-5a4e2a9bac66",
+     "citation": "Finnish Museum of Natural History -  Botany and Mycology Unit (2026). Aphyllophorales externi. Version 20261115. Occurrence dataset https://doi.org/10.15468/grb76u accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "8fe64528-38fe-47c8-938a-b2ab603a653a",
+     "title": "Michigan State University Herbarium non-lichenized fungi",
+     "publisher": "Michigan State University Herbarium",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 4,
+     "url": "https://www.gbif.org/dataset/8fe64528-38fe-47c8-938a-b2ab603a653a",
+     "citation": "Michigan State University Herbarium (2026). Michigan State University Herbarium non-lichenized fungi. Occurrence dataset https://doi.org/10.15468/q3a54h accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+     "title": "National Herbarium of Victoria (MEL) AVH data",
+     "publisher": "Royal Botanic Gardens Victoria",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 4,
+     "url": "https://www.gbif.org/dataset/4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+     "citation": "Klazenga N (2026). National Herbarium of Victoria (MEL) AVH data. Royal Botanic Gardens Victoria. Occurrence dataset https://doi.org/10.15468/rhzrxw accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "d7fed01a-ef29-4c53-ab83-b231c73b0daa",
+     "title": "University of Florida Herbarium - Fungi",
+     "publisher": "Florida Museum of Natural History",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 3,
+     "url": "https://www.gbif.org/dataset/d7fed01a-ef29-4c53-ab83-b231c73b0daa",
+     "citation": "Florida Museum of Natural History (2026). University of Florida Herbarium - Fungi. Occurrence dataset https://doi.org/10.15468/ytj8rh accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "a4f29a62-d170-4775-b29a-09deaf138ee4",
+     "title": "Denver Botanic Gardens, Sam Mitchel Herbarium of Fungi",
+     "publisher": "Sam Mitchel Herbarium of Fungi (Denver Botanic Gardens)",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 2,
+     "url": "https://www.gbif.org/dataset/a4f29a62-d170-4775-b29a-09deaf138ee4",
+     "citation": "Sam Mitchel Herbarium of Fungi (Denver Botanic Gardens) (2026). Denver Botanic Gardens, Sam Mitchel Herbarium of Fungi. Occurrence dataset https://doi.org/10.15468/kuqgug accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "df0919e5-3028-4ff3-ae3c-a20a79f8c3a0",
+     "title": "University of Wyoming, Wilhelm G. Solheim Mycological Herbarium",
+     "publisher": "University of Wyoming Rocky Mountain Herbarium",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 2,
+     "url": "https://www.gbif.org/dataset/df0919e5-3028-4ff3-ae3c-a20a79f8c3a0",
+     "citation": "University of Wyoming Rocky Mountain Herbarium (2026). University of Wyoming, Wilhelm G. Solheim Mycological Herbarium. Occurrence dataset https://doi.org/10.15468/xznhyk accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "fb9d7c38-5759-4c30-9e09-5b6bd43f78a6",
+     "title": "Agaricales externi",
+     "publisher": "Finnish Museum of Natural History -  Botany and Mycology Unit",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 2,
+     "url": "https://www.gbif.org/dataset/fb9d7c38-5759-4c30-9e09-5b6bd43f78a6",
+     "citation": "Finnish Museum of Natural History -  Botany and Mycology Unit (2026). Agaricales externi. Version 20261115. Occurrence dataset https://doi.org/10.15468/4kr67v accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "8642acf1-68f2-42b2-8ce3-97798e383cb2",
+     "title": "The University of Melbourne Herbarium (MELU) AVH data",
+     "publisher": "The University of Melbourne",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/8642acf1-68f2-42b2-8ce3-97798e383cb2",
+     "citation": "Birch J (2026). The University of Melbourne Herbarium (MELU) AVH data. The University of Melbourne. Occurrence dataset https://doi.org/10.15468/2yyu7i accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+     "title": "NABU|naturgucker",
+     "publisher": "naturgucker.de",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+     "citation": "naturgucker.de. NABU|naturgucker. Occurrence dataset https://doi.org/10.15468/uc1apo accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "a7ef675a-9851-4919-ac77-a0f956e70d2b",
+     "title": "University of Tartu Natural History Museum and Botanical Garden Mycological Collections",
+     "publisher": "University of Tartu, Natural History Museum and Botanical Garden",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/a7ef675a-9851-4919-ac77-a0f956e70d2b",
+     "citation": "Suija A. University of Tartu Natural History Museum and Botanical Garden Mycological Collections. University of Tartu, Natural History Museum and Botanical Garden. Occurrence dataset https://doi.org/10.15468/d59dmk accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "989d0279-05c2-4488-9c57-48fa1b6af3cf",
+     "title": "Bell Museum fungi",
+     "publisher": "University of Minnesota Bell Museum",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/989d0279-05c2-4488-9c57-48fa1b6af3cf",
+     "citation": "University of Minnesota Bell Museum (2026). Bell Museum fungi. Occurrence dataset https://doi.org/10.15468/ewjq2a accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "b318ccf0-3c99-4eff-ac4b-a28488852e4e",
+     "title": "Occurrence data from outside the Netherlands published in Dutch botanical journals",
+     "publisher": "FLORON Plant Conservation Netherlands",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/b318ccf0-3c99-4eff-ac4b-a28488852e4e",
+     "citation": "Sparrius L (2026). Occurrence data from outside the Netherlands published in Dutch botanical journals. FLORON Plant Conservation Netherlands. Occurrence dataset https://doi.org/10.15468/ztr58m accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "e7c31c32-27e2-43d8-9d64-5d76a264664b",
+     "title": "University of California Santa Cruz Fungal Herbarium",
+     "publisher": "Kenneth S. Norris Center for Natural History",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/e7c31c32-27e2-43d8-9d64-5d76a264664b",
+     "citation": "Kenneth S. Norris Center for Natural History (2026). University of California Santa Cruz Fungal Herbarium. Occurrence dataset https://doi.org/10.15468/hpmk35 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "0d4af118-b79e-40c7-9cc6-142c5027cb16",
+     "title": "Louisiana State University, Bernard Lowy Mycological Herbarium",
+     "publisher": "Louisiana State University Herbarium",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/0d4af118-b79e-40c7-9cc6-142c5027cb16",
+     "citation": "Louisiana State University Herbarium (2026). Louisiana State University, Bernard Lowy Mycological Herbarium. Occurrence dataset https://doi.org/10.15468/hsuifb accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "695cef75-b65f-4776-b2ed-74565eebb16e",
+     "title": "Canadian National Mycological Herbarium",
+     "publisher": "Agriculture and Agri-Food Canada",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/695cef75-b65f-4776-b2ed-74565eebb16e",
+     "citation": "Agriculture and Agri-Food Canada (2026). Canadian National Mycological Herbarium. Occurrence dataset https://doi.org/10.15468/dchmcy accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "c8d12f8a-7e39-4e2c-92d7-825d590ad15b",
+     "title": "University of Michigan Herbarium",
+     "publisher": "University of Michigan Herbarium",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/c8d12f8a-7e39-4e2c-92d7-825d590ad15b",
+     "citation": "UM Herbarium Data Group, IPT Admin L (2026). University of Michigan Herbarium. Version 1.130. University of Michigan Herbarium. Occurrence dataset https://doi.org/10.15468/nl8bvi accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "61a9ca38-b62f-11e2-afcb-00145eb45e9a",
+     "title": "Fungus Collections at Staatliches Museum für Naturkunde Karlsruhe (Herbarium KR)",
+     "publisher": "Staatliche Naturwissenschaftliche Sammlungen Bayerns",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/61a9ca38-b62f-11e2-afcb-00145eb45e9a",
+     "citation": "Staatliche Naturwissenschaftliche Sammlungen Bayerns. Fungus Collections at Staatliches Museum für Naturkunde Karlsruhe (Herbarium KR). Occurrence dataset https://doi.org/10.15468/0bhhip accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "1f917113-dd55-4000-9f80-6266fab1af03",
+     "title": "Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Mycological Herbarium",
+     "publisher": "Estonian University of Life Sciences",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/1f917113-dd55-4000-9f80-6266fab1af03",
+     "citation": "Pärtel K. Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Mycological Herbarium. Estonian University of Life Sciences. Occurrence dataset https://doi.org/10.15468/sztngd accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "c5843752-6eae-4869-ba5c-b5fe0996cfca",
+     "title": "ARC-PPRI: National Collection Of Fungi(1817-2009)",
+     "publisher": "South African National Biodiversity Institute",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/c5843752-6eae-4869-ba5c-b5fe0996cfca",
+     "citation": "Jacobs R, Ranwashe F (2017). ARC-PPRI: National Collection Of Fungi(1817-2009). Version 1.2. South African National Biodiversity Institute. Occurrence dataset https://doi.org/10.15468/dxv8da accessed via GBIF.org on 2026-11-27."
+    }
+   ]
+  },
+  {
+   "name": "MyCoPortal (Mycology Collections Portal, Symbiota)",
+   "url": "https://mycoportal.org/",
+   "api": "https://mycoportal.org/portal/api/v2/occurrence",
+   "license": "Per contributing collection (see MyCoPortal data usage policy); cite the source herbarium. Only records not already republished on GBIF are kept as canonical.",
+   "citation": "Mycology Collections Portal (MyCoPortal). https://mycoportal.org/, accessed via API v2.",
+   "retrieved_at": "2026-11-27T21:32:02Z",
+   "records": 1803,
+   "collections": {
+    "MyCoPortal MUOB": 995,
+    "MyCoPortal UC": 415,
+    "MyCoPortal CHSC": 222,
+    "MyCoPortal EIU": 59,
+    "MyCoPortal HAY": 42,
+    "MyCoPortal ISC": 25,
+    "MyCoPortal BPI": 9,
+    "MyCoPortal MP": 8,
+    "MyCoPortal BPI BPI": 7,
+    "MyCoPortal KE": 6,
+    "MyCoPortal PUR": 4,
+    "MyCoPortal WSP": 2,
+    "MyCoPortal WTU": 1,
+    "MyCoPortal ILL": 1,
+    "MyCoPortal F Botany": 1,
+    "MyCoPortal NEB": 1,
+    "MyCoPortal MU": 1,
+    "MyCoPortal NCU Fungi": 1,
+    "MyCoPortal KR SMNKfungicoll": 1,
+    "MyCoPortal F": 1,
+    "MyCoPortal PUL": 1
+   }
+  }
+ ],
+ "generated_at": "2026-11-28T00:53:23Z",
+ "record_count": 46002,
+ "taxa_count": 2432,
+ "by_quality": {
+  "research": 13328,
+  "needs_id": 28563,
+  "casual": 210,
+  "unknown": 2427,
+  "specimen": 1474
+ },
+ "by_source": {
+  "inaturalist": 42101,
+  "gbif": 2098,
+  "mycoportal": 1803
+ },
+ "obscured": 1699,
+ "dropped_for_size": {},
+ "species_json": "data/curated/species.json",
+ "notes": "Canonical (non-duplicate) records only; GBIF copies of iNat records removed (CONTRACTS §5). Lichen classes (Lecanoromycetes, Arthoniomycetes, Lichinomycetes) excluded. Obscured records (obs=1): coordinates are the public randomized point; acc >= 28000 m. Render only as large uncertainty circles / aggregates. photo = iNat 'square' thumbnail (replace '/square.' with '/medium.' for larger); GBIF media URL as given. lic = license of the photo itself (iNat photo license_code / GBIF media license); null = all rights reserved or unknown -> do not display the photo without permission. Observation-record licenses are in the parquet/API (obs_license). acc = null when positional accuracy is unknown (parquet: acc_unknown=true). date may be partial (YYYY or YYYY-MM) for some herbarium specimens. q: research|needs_id|casual (iNat), specimen (herbarium/fungarium), unknown (other GBIF, eDNA). Presence-only data: absence of records is not evidence of absence.",
+ "bytes": 7485166
+}

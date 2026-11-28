@@ -1,0 +1,14 @@
+{
+  "dataset": "jdsf modeled drainage network",
+  "sources": [
+    {
+      "name": "USGS 3D Elevation Program (3DEP) Bare Earth DEM, dynamic ImageServer (best-available, resampled to 10 m)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "license": "Public domain (U.S. Government work, USGS)",
+      "retrieved_at": "2026-11-27T21:19:43Z"
+    }
+  ],
+  "generated_at": "2026-11-27T22:23:16Z",
+  "record_count": 5262,
+  "notes": "D8 channels derived from 3DEP 10 m DEM (pysheds, depression-filled) where contributing area >= 0.1 km^2. MODELED: channel heads and positions are approximate; not the NHD. Ocean portions removed with land mask."
+}
