@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T18:50:33.011Z",
+ "generated_at": "2026-11-29T06:44:54.541Z",
  "generator": "web/scripts/prepare.mjs",
  "files": {
   "curated/references.json": {
@@ -32,8 +32,8 @@
    }
   },
   "curated/species.json": {
-   "bytes": 888950,
-   "modified": "2026-11-28T01:13:26.164Z",
+   "bytes": 889904,
+   "modified": "2026-11-29T01:35:08.230Z",
    "meta": {
     "dataset": "curated species",
     "sources": [
@@ -711,12 +711,12 @@
    }
   },
   "model/metrics.json": {
-   "bytes": 336731,
-   "modified": "2026-11-28T01:20:12.365Z",
+   "bytes": 336748,
+   "modified": "2026-11-29T01:44:36.210Z",
    "meta": {
     "dataset": "model/metrics.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:20:12Z",
+    "generated_at": "2026-11-29T01:44:36Z",
     "record_count": 84,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
@@ -752,8 +752,8 @@
    }
   },
   "regions/east_bay/cells.json": {
-   "bytes": 1494785,
-   "modified": "2026-11-27T22:40:20.899Z",
+   "bytes": 1522297,
+   "modified": "2026-11-29T01:37:13.989Z",
    "meta": {
     "dataset": "east_bay H3 res-9 static cell features",
     "sources": [
@@ -801,7 +801,7 @@
       "retrieved_at": "2026-11-27"
      }
     ],
-    "generated_at": "2026-11-27T22:40:20Z",
+    "generated_at": "2026-11-29T01:37:14Z",
     "record_count": 6865,
     "notes": "Zonal stats from 49 res-11 sample points per cell. dist_coast_m to Pacific/bay/tidal-estuary shoreline (county shoreline + fine-scale-map water). canopy_pct = NLCD/USFS TCC 2021 (30 m)."
    }
@@ -825,937 +825,937 @@
    }
   },
   "regions/east_bay/habitat/agaricus-augustus.json": {
-   "bytes": 331826,
-   "modified": "2026-11-28T01:19:45.973Z",
+   "bytes": 331887,
+   "modified": "2026-11-29T01:43:46.079Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/agaricus-augustus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:15Z",
+    "generated_at": "2026-11-29T01:43:35Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/agaricus-californicus.json": {
-   "bytes": 328403,
-   "modified": "2026-11-28T01:19:46.794Z",
+   "bytes": 328211,
+   "modified": "2026-11-29T01:43:46.523Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/agaricus-californicus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:26Z",
+    "generated_at": "2026-11-29T01:43:40Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/agaricus-xanthodermus.json": {
-   "bytes": 328322,
-   "modified": "2026-11-28T01:19:46.772Z",
+   "bytes": 328063,
+   "modified": "2026-11-29T01:43:46.505Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/agaricus-xanthodermus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:25Z",
-    "record_count": 6865,
+    "generated_at": "2026-11-29T01:43:40Z",
+    "record_count": 6862,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/amanita-aprica.json": {
    "bytes": 2227,
-   "modified": "2026-11-28T01:19:46.227Z",
+   "modified": "2026-11-29T01:43:46.215Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/amanita-aprica.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:18Z",
+    "generated_at": "2026-11-29T01:43:37Z",
     "record_count": 14,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/amanita-calyptroderma.json": {
-   "bytes": 282067,
-   "modified": "2026-11-28T01:19:45.944Z",
+   "bytes": 286011,
+   "modified": "2026-11-29T01:43:46.062Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/amanita-calyptroderma.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:14Z",
-    "record_count": 5562,
+    "generated_at": "2026-11-29T01:43:35Z",
+    "record_count": 5673,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/amanita-muscaria-var-flavivolvata.json": {
-   "bytes": 334992,
-   "modified": "2026-11-28T01:19:46.191Z",
+   "bytes": 334842,
+   "modified": "2026-11-29T01:43:46.194Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/amanita-muscaria-var-flavivolvata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:17Z",
-    "record_count": 6857,
+    "generated_at": "2026-11-29T01:43:36Z",
+    "record_count": 6856,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/amanita-ocreata.json": {
-   "bytes": 337193,
-   "modified": "2026-11-28T01:19:46.124Z",
+   "bytes": 337278,
+   "modified": "2026-11-29T01:43:46.157Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/amanita-ocreata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:16Z",
-    "record_count": 6861,
+    "generated_at": "2026-11-29T01:43:36Z",
+    "record_count": 6862,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/amanita-pantherinoides.json": {
-   "bytes": 311634,
-   "modified": "2026-11-28T01:19:46.218Z",
+   "bytes": 272876,
+   "modified": "2026-11-29T01:43:46.210Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/amanita-pantherinoides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:17Z",
-    "record_count": 6479,
+    "generated_at": "2026-11-29T01:43:36Z",
+    "record_count": 5603,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/amanita-phalloides.json": {
-   "bytes": 344409,
-   "modified": "2026-11-28T01:19:46.099Z",
+   "bytes": 344865,
+   "modified": "2026-11-29T01:43:46.139Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/amanita-phalloides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:16Z",
+    "generated_at": "2026-11-29T01:43:35Z",
     "record_count": 6861,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/amanita-smithiana.json": {
-   "bytes": 338931,
-   "modified": "2026-11-28T01:19:46.157Z",
+   "bytes": 338597,
+   "modified": "2026-11-29T01:43:46.175Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/amanita-smithiana.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:16Z",
+    "generated_at": "2026-11-29T01:43:36Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/armillaria-mellea.json": {
-   "bytes": 334569,
-   "modified": "2026-11-28T01:19:46.054Z",
+   "bytes": 334641,
+   "modified": "2026-11-29T01:43:46.120Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/armillaria-mellea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:15Z",
-    "record_count": 6823,
+    "generated_at": "2026-11-29T01:43:35Z",
+    "record_count": 6826,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/boletus-barrowsii.json": {
-   "bytes": 316360,
-   "modified": "2026-11-28T01:19:45.424Z",
+   "bytes": 318342,
+   "modified": "2026-11-29T01:43:45.746Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/boletus-barrowsii.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:07Z",
-    "record_count": 6590,
+    "generated_at": "2026-11-29T01:43:31Z",
+    "record_count": 6580,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/boletus-edulis-var-grandedulis.json": {
-   "bytes": 284752,
-   "modified": "2026-11-28T01:19:45.356Z",
+   "bytes": 295828,
+   "modified": "2026-11-29T01:43:45.704Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/boletus-edulis-var-grandedulis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:06Z",
-    "record_count": 6108,
+    "generated_at": "2026-11-29T01:43:30Z",
+    "record_count": 6216,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/boletus-fibrillosus.json": {
-   "bytes": 147490,
-   "modified": "2026-11-28T01:19:45.396Z",
+   "bytes": 102577,
+   "modified": "2026-11-29T01:43:45.730Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/boletus-fibrillosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:07Z",
-    "record_count": 3235,
+    "generated_at": "2026-11-29T01:43:30Z",
+    "record_count": 2255,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/boletus-regineus.json": {
-   "bytes": 317866,
-   "modified": "2026-11-28T01:19:45.382Z",
+   "bytes": 313026,
+   "modified": "2026-11-29T01:43:45.721Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/boletus-regineus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:06Z",
-    "record_count": 6402,
+    "generated_at": "2026-11-29T01:43:30Z",
+    "record_count": 6310,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/butyriboletus-autumniregius.json": {
-   "bytes": 229503,
-   "modified": "2026-11-28T01:19:45.464Z",
+   "bytes": 229098,
+   "modified": "2026-11-29T01:43:45.776Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/butyriboletus-autumniregius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:08Z",
-    "record_count": 4463,
+    "generated_at": "2026-11-29T01:43:31Z",
+    "record_count": 4461,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/butyriboletus-querciregius.json": {
-   "bytes": 250148,
-   "modified": "2026-11-28T01:19:45.445Z",
+   "bytes": 251209,
+   "modified": "2026-11-29T01:43:45.762Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/butyriboletus-querciregius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:07Z",
-    "record_count": 4808,
+    "generated_at": "2026-11-29T01:43:31Z",
+    "record_count": 4831,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/caloboletus-rubripes.json": {
-   "bytes": 232113,
-   "modified": "2026-11-28T01:19:46.747Z",
+   "bytes": 230554,
+   "modified": "2026-11-29T01:43:46.487Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/caloboletus-rubripes.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:25Z",
-    "record_count": 4528,
+    "generated_at": "2026-11-29T01:43:40Z",
+    "record_count": 4503,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/cantharellus-californicus.json": {
-   "bytes": 338811,
-   "modified": "2026-11-28T01:19:45.246Z",
+   "bytes": 337239,
+   "modified": "2026-11-29T01:43:45.630Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/cantharellus-californicus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:03Z",
-    "record_count": 6853,
+    "generated_at": "2026-11-29T01:43:29Z",
+    "record_count": 6833,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/cantharellus-cascadensis.json": {
-   "bytes": 290407,
-   "modified": "2026-11-28T01:19:45.329Z",
+   "bytes": 292213,
+   "modified": "2026-11-29T01:43:45.688Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/cantharellus-cascadensis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:05Z",
-    "record_count": 5861,
+    "generated_at": "2026-11-29T01:43:30Z",
+    "record_count": 5925,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/cantharellus-formosus.json": {
-   "bytes": 164766,
-   "modified": "2026-11-28T01:19:45.262Z",
+   "bytes": 171648,
+   "modified": "2026-11-29T01:43:45.642Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/cantharellus-formosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:03Z",
-    "record_count": 3712,
+    "generated_at": "2026-11-29T01:43:29Z",
+    "record_count": 3868,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/cantharellus-roseocanus.json": {
-   "bytes": 298147,
-   "modified": "2026-11-28T01:19:45.306Z",
+   "bytes": 298602,
+   "modified": "2026-11-29T01:43:45.672Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/cantharellus-roseocanus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:05Z",
-    "record_count": 6041,
+    "generated_at": "2026-11-29T01:43:30Z",
+    "record_count": 6075,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/cantharellus-subalbidus.json": {
-   "bytes": 254503,
-   "modified": "2026-11-28T01:19:45.282Z",
+   "bytes": 257129,
+   "modified": "2026-11-29T01:43:45.657Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/cantharellus-subalbidus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:04Z",
-    "record_count": 5355,
+    "generated_at": "2026-11-29T01:43:29Z",
+    "record_count": 5432,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/chlorophyllum-molybdites.json": {
-   "bytes": 324514,
-   "modified": "2026-11-28T01:19:46.501Z",
+   "bytes": 324727,
+   "modified": "2026-11-29T01:43:46.372Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/chlorophyllum-molybdites.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:21Z",
-    "record_count": 6846,
+    "generated_at": "2026-11-29T01:43:38Z",
+    "record_count": 6851,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/clitocybe-rivulosa.json": {
-   "bytes": 336411,
-   "modified": "2026-11-28T01:19:46.410Z",
+   "bytes": 336282,
+   "modified": "2026-11-29T01:43:46.321Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/clitocybe-rivulosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:20Z",
+    "generated_at": "2026-11-29T01:43:38Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/coprinus-comatus.json": {
-   "bytes": 333038,
-   "modified": "2026-11-28T01:19:46.011Z",
+   "bytes": 333082,
+   "modified": "2026-11-29T01:43:46.098Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/coprinus-comatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:15Z",
-    "record_count": 6862,
+    "generated_at": "2026-11-29T01:43:35Z",
+    "record_count": 6863,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/cortinarius-sect-orellani.json": {
-   "bytes": 260050,
-   "modified": "2026-11-28T01:19:46.523Z",
+   "bytes": 256128,
+   "modified": "2026-11-29T01:43:46.386Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/cortinarius-sect-orellani.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:22Z",
-    "record_count": 5154,
+    "generated_at": "2026-11-29T01:43:39Z",
+    "record_count": 5074,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/craterellus-calicornucopioides.json": {
-   "bytes": 132075,
-   "modified": "2026-11-28T01:19:45.477Z",
+   "bytes": 120745,
+   "modified": "2026-11-29T01:43:45.786Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/craterellus-calicornucopioides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:08Z",
-    "record_count": 2851,
+    "generated_at": "2026-11-29T01:43:31Z",
+    "record_count": 2611,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/craterellus-tubaeformis.json": {
-   "bytes": 7622,
-   "modified": "2026-11-28T01:19:45.484Z",
+   "bytes": 5832,
+   "modified": "2026-11-29T01:43:45.791Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/craterellus-tubaeformis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:08Z",
-    "record_count": 133,
+    "generated_at": "2026-11-29T01:43:31Z",
+    "record_count": 94,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/crucibulum-laeve.json": {
-   "bytes": 330447,
-   "modified": "2026-11-28T01:19:47.111Z",
+   "bytes": 329943,
+   "modified": "2026-11-29T01:43:46.715Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/crucibulum-laeve.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:31Z",
-    "record_count": 6857,
+    "generated_at": "2026-11-29T01:43:43Z",
+    "record_count": 6863,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/cyathus-olla.json": {
-   "bytes": 334663,
-   "modified": "2026-11-28T01:19:47.142Z",
+   "bytes": 334548,
+   "modified": "2026-11-29T01:43:46.738Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/cyathus-olla.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:31Z",
-    "record_count": 6855,
+    "generated_at": "2026-11-29T01:43:43Z",
+    "record_count": 6854,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/galerina-marginata.json": {
-   "bytes": 338169,
-   "modified": "2026-11-28T01:19:46.253Z",
+   "bytes": 337230,
+   "modified": "2026-11-29T01:43:46.231Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/galerina-marginata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:18Z",
-    "record_count": 6861,
+    "generated_at": "2026-11-29T01:43:37Z",
+    "record_count": 6863,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/geastrum-saccatum.json": {
-   "bytes": 295961,
-   "modified": "2026-11-28T01:19:47.086Z",
+   "bytes": 304887,
+   "modified": "2026-11-29T01:43:46.698Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/geastrum-saccatum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:31Z",
-    "record_count": 6278,
+    "generated_at": "2026-11-29T01:43:43Z",
+    "record_count": 6408,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/gliophorus-psittacinus.json": {
-   "bytes": 148445,
-   "modified": "2026-11-28T01:19:47.059Z",
+   "bytes": 145100,
+   "modified": "2026-11-29T01:43:46.684Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/gliophorus-psittacinus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:30Z",
-    "record_count": 2740,
+    "generated_at": "2026-11-29T01:43:43Z",
+    "record_count": 2681,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/gomphus-clavatus.json": {
-   "bytes": 4853,
-   "modified": "2026-11-28T01:19:45.916Z",
+   "bytes": 3627,
+   "modified": "2026-11-29T01:43:46.045Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/gomphus-clavatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:14Z",
-    "record_count": 71,
+    "generated_at": "2026-11-29T01:43:34Z",
+    "record_count": 43,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/gyromitra-esculenta.json": {
    "bytes": 12292,
-   "modified": "2026-11-28T01:19:46.346Z",
+   "modified": "2026-11-29T01:43:46.287Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/gyromitra-esculenta.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:19Z",
+    "generated_at": "2026-11-29T01:43:37Z",
     "record_count": 217,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hebeloma-crustuliniforme.json": {
-   "bytes": 341788,
-   "modified": "2026-11-28T01:19:46.816Z",
+   "bytes": 341814,
+   "modified": "2026-11-29T01:43:46.542Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hebeloma-crustuliniforme.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:26Z",
+    "generated_at": "2026-11-29T01:43:40Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hericium-abietis.json": {
-   "bytes": 264667,
-   "modified": "2026-11-28T01:19:45.711Z",
+   "bytes": 256576,
+   "modified": "2026-11-29T01:43:45.929Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hericium-abietis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:11Z",
-    "record_count": 5149,
+    "generated_at": "2026-11-29T01:43:33Z",
+    "record_count": 4982,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hericium-coralloides.json": {
-   "bytes": 230602,
-   "modified": "2026-11-28T01:19:45.736Z",
+   "bytes": 228929,
+   "modified": "2026-11-29T01:43:45.944Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hericium-coralloides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:12Z",
-    "record_count": 4458,
+    "generated_at": "2026-11-29T01:43:33Z",
+    "record_count": 4442,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hericium-erinaceus.json": {
-   "bytes": 335342,
-   "modified": "2026-11-28T01:19:45.687Z",
+   "bytes": 334752,
+   "modified": "2026-11-29T01:43:45.915Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hericium-erinaceus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:11Z",
+    "generated_at": "2026-11-29T01:43:33Z",
     "record_count": 6725,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hydnum-oregonense.json": {
-   "bytes": 3347,
-   "modified": "2026-11-28T01:19:45.490Z",
+   "bytes": 3262,
+   "modified": "2026-11-29T01:43:45.795Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hydnum-oregonense.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:08Z",
-    "record_count": 37,
+    "generated_at": "2026-11-29T01:43:31Z",
+    "record_count": 35,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hydnum-washingtonianum.json": {
-   "bytes": 15254,
-   "modified": "2026-11-28T01:19:45.496Z",
+   "bytes": 12359,
+   "modified": "2026-11-29T01:43:45.800Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hydnum-washingtonianum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:08Z",
-    "record_count": 309,
+    "generated_at": "2026-11-29T01:43:31Z",
+    "record_count": 243,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hygrocybe-coccinea.json": {
-   "bytes": 195620,
-   "modified": "2026-11-28T01:19:47.041Z",
+   "bytes": 194792,
+   "modified": "2026-11-29T01:43:46.675Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hygrocybe-coccinea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:30Z",
-    "record_count": 3802,
+    "generated_at": "2026-11-29T01:43:42Z",
+    "record_count": 3812,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hygrocybe-singeri.json": {
-   "bytes": 223482,
-   "modified": "2026-11-28T01:19:47.024Z",
+   "bytes": 219082,
+   "modified": "2026-11-29T01:43:46.664Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hygrocybe-singeri.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:30Z",
-    "record_count": 4449,
+    "generated_at": "2026-11-29T01:43:42Z",
+    "record_count": 4375,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hygrophoropsis-aurantiaca.json": {
-   "bytes": 315803,
-   "modified": "2026-11-28T01:19:46.573Z",
+   "bytes": 318560,
+   "modified": "2026-11-29T01:43:46.422Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hygrophoropsis-aurantiaca.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:23Z",
-    "record_count": 6435,
+    "generated_at": "2026-11-29T01:43:39Z",
+    "record_count": 6498,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hypholoma-fasciculare.json": {
-   "bytes": 338912,
-   "modified": "2026-11-28T01:19:46.880Z",
+   "bytes": 338303,
+   "modified": "2026-11-29T01:43:46.580Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hypholoma-fasciculare.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:27Z",
+    "generated_at": "2026-11-29T01:43:41Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/hypomyces-lactifluorum.json": {
-   "bytes": 220224,
-   "modified": "2026-11-28T01:19:45.598Z",
+   "bytes": 215504,
+   "modified": "2026-11-29T01:43:45.863Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/hypomyces-lactifluorum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:10Z",
-    "record_count": 4992,
+    "generated_at": "2026-11-29T01:43:32Z",
+    "record_count": 4889,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/inocybe-geophylla.json": {
-   "bytes": 329297,
-   "modified": "2026-11-28T01:19:46.475Z",
+   "bytes": 330163,
+   "modified": "2026-11-29T01:43:46.356Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/inocybe-geophylla.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:21Z",
-    "record_count": 6812,
+    "generated_at": "2026-11-29T01:43:38Z",
+    "record_count": 6845,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/lactarius-rubidus.json": {
-   "bytes": 287778,
-   "modified": "2026-11-28T01:19:45.517Z",
+   "bytes": 287087,
+   "modified": "2026-11-29T01:43:45.814Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/lactarius-rubidus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:09Z",
-    "record_count": 5773,
+    "generated_at": "2026-11-29T01:43:31Z",
+    "record_count": 5771,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/lactarius-rufulus.json": {
-   "bytes": 333092,
-   "modified": "2026-11-28T01:19:45.542Z",
+   "bytes": 334498,
+   "modified": "2026-11-29T01:43:45.831Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/lactarius-rufulus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:09Z",
-    "record_count": 6763,
+    "generated_at": "2026-11-29T01:43:32Z",
+    "record_count": 6782,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/lactarius-xanthogalactus.json": {
-   "bytes": 321358,
-   "modified": "2026-11-28T01:19:46.937Z",
+   "bytes": 324621,
+   "modified": "2026-11-29T01:43:46.614Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/lactarius-xanthogalactus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:28Z",
-    "record_count": 6483,
+    "generated_at": "2026-11-29T01:43:41Z",
+    "record_count": 6563,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/laetiporus-gilbertsonii.json": {
-   "bytes": 327976,
-   "modified": "2026-11-28T01:19:45.903Z",
+   "bytes": 328376,
+   "modified": "2026-11-29T01:43:46.039Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/laetiporus-gilbertsonii.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:14Z",
+    "generated_at": "2026-11-29T01:43:34Z",
     "record_count": 6860,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/leccinum-manzanitae.json": {
-   "bytes": 194014,
-   "modified": "2026-11-28T01:19:47.182Z",
+   "bytes": 167599,
+   "modified": "2026-11-29T01:43:46.763Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/leccinum-manzanitae.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:32Z",
-    "record_count": 4163,
+    "generated_at": "2026-11-29T01:43:43Z",
+    "record_count": 3604,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/lepiota-castanea.json": {
-   "bytes": 321750,
-   "modified": "2026-11-28T01:19:46.338Z",
+   "bytes": 321512,
+   "modified": "2026-11-29T01:43:46.282Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/lepiota-castanea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:19Z",
-    "record_count": 6481,
+    "generated_at": "2026-11-29T01:43:37Z",
+    "record_count": 6475,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/lepiota-subincarnata.json": {
-   "bytes": 329891,
-   "modified": "2026-11-28T01:19:46.314Z",
+   "bytes": 329655,
+   "modified": "2026-11-29T01:43:46.266Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/lepiota-subincarnata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:19Z",
+    "generated_at": "2026-11-29T01:43:37Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/lycoperdon-perlatum.json": {
-   "bytes": 336651,
-   "modified": "2026-11-28T01:19:47.165Z",
+   "bytes": 255160,
+   "modified": "2026-11-29T01:43:46.753Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/lycoperdon-perlatum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:32Z",
-    "record_count": 6858,
+    "generated_at": "2026-11-29T01:43:43Z",
+    "record_count": 5031,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/morchella-importuna.json": {
-   "bytes": 255294,
-   "modified": "2026-11-28T01:19:45.850Z",
+   "bytes": 255634,
+   "modified": "2026-11-29T01:43:46.011Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/morchella-importuna.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:13Z",
-    "record_count": 5272,
+    "generated_at": "2026-11-29T01:43:34Z",
+    "record_count": 5286,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/morchella-rufobrunnea.json": {
-   "bytes": 241490,
-   "modified": "2026-11-28T01:19:45.825Z",
+   "bytes": 240635,
+   "modified": "2026-11-29T01:43:45.997Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/morchella-rufobrunnea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:13Z",
-    "record_count": 4909,
+    "generated_at": "2026-11-29T01:43:34Z",
+    "record_count": 4886,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/nidula-niveotomentosa.json": {
-   "bytes": 36503,
-   "modified": "2026-11-28T01:19:47.120Z",
+   "bytes": 36701,
+   "modified": "2026-11-29T01:43:46.721Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/nidula-niveotomentosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:31Z",
-    "record_count": 760,
+    "generated_at": "2026-11-29T01:43:43Z",
+    "record_count": 769,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/omphalotus-olivascens.json": {
-   "bytes": 343945,
-   "modified": "2026-11-28T01:19:46.548Z",
+   "bytes": 344288,
+   "modified": "2026-11-29T01:43:46.404Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/omphalotus-olivascens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:23Z",
-    "record_count": 6850,
+    "generated_at": "2026-11-29T01:43:39Z",
+    "record_count": 6856,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/paxillus-involutus.json": {
-   "bytes": 328306,
-   "modified": "2026-11-28T01:19:46.378Z",
+   "bytes": 328931,
+   "modified": "2026-11-29T01:43:46.303Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/paxillus-involutus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:19Z",
-    "record_count": 6841,
+    "generated_at": "2026-11-29T01:43:38Z",
+    "record_count": 6857,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/pholiotina-rugosa.json": {
-   "bytes": 332426,
-   "modified": "2026-11-28T01:19:46.287Z",
+   "bytes": 332123,
+   "modified": "2026-11-29T01:43:46.249Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/pholiotina-rugosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:18Z",
-    "record_count": 6848,
+    "generated_at": "2026-11-29T01:43:37Z",
+    "record_count": 6857,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/pleurotus-ostreatus.json": {
-   "bytes": 342079,
-   "modified": "2026-11-28T01:19:45.765Z",
+   "bytes": 341197,
+   "modified": "2026-11-29T01:43:45.962Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/pleurotus-ostreatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:12Z",
+    "generated_at": "2026-11-29T01:43:33Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/pleurotus-pulmonarius.json": {
-   "bytes": 331328,
-   "modified": "2026-11-28T01:19:45.797Z",
+   "bytes": 331726,
+   "modified": "2026-11-29T01:43:45.980Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/pleurotus-pulmonarius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:13Z",
-    "record_count": 6684,
+    "generated_at": "2026-11-29T01:43:33Z",
+    "record_count": 6711,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/pseudosperma-sororium.json": {
-   "bytes": 338619,
-   "modified": "2026-11-28T01:19:46.441Z",
+   "bytes": 336941,
+   "modified": "2026-11-29T01:43:46.339Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/pseudosperma-sororium.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:21Z",
-    "record_count": 6851,
+    "generated_at": "2026-11-29T01:43:38Z",
+    "record_count": 6823,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/ramaria-araiospora.json": {
-   "bytes": 5247,
-   "modified": "2026-11-28T01:19:47.006Z",
+   "bytes": 6374,
+   "modified": "2026-11-29T01:43:46.653Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/ramaria-araiospora.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:29Z",
-    "record_count": 82,
+    "generated_at": "2026-11-29T01:43:42Z",
+    "record_count": 105,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/rubroboletus-eastwoodiae.json": {
-   "bytes": 241788,
-   "modified": "2026-11-28T01:19:46.604Z",
+   "bytes": 242683,
+   "modified": "2026-11-29T01:43:46.439Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/rubroboletus-eastwoodiae.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:23Z",
-    "record_count": 4614,
+    "generated_at": "2026-11-29T01:43:39Z",
+    "record_count": 4630,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/rubroboletus-pulcherrimus.json": {
-   "bytes": 265556,
-   "modified": "2026-11-28T01:19:46.632Z",
+   "bytes": 260962,
+   "modified": "2026-11-29T01:43:46.454Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/rubroboletus-pulcherrimus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:24Z",
-    "record_count": 5292,
+    "generated_at": "2026-11-29T01:43:39Z",
+    "record_count": 5190,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/russula-brevipes.json": {
-   "bytes": 330082,
-   "modified": "2026-11-28T01:19:45.624Z",
+   "bytes": 329626,
+   "modified": "2026-11-29T01:43:45.881Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/russula-brevipes.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:10Z",
-    "record_count": 6696,
+    "generated_at": "2026-11-29T01:43:32Z",
+    "record_count": 6693,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/russula-cremoricolor.json": {
-   "bytes": 278281,
-   "modified": "2026-11-28T01:19:46.906Z",
+   "bytes": 279305,
+   "modified": "2026-11-29T01:43:46.596Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/russula-cremoricolor.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:27Z",
-    "record_count": 5672,
+    "generated_at": "2026-11-29T01:43:41Z",
+    "record_count": 5704,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/russula-xerampelina.json": {
-   "bytes": 257877,
-   "modified": "2026-11-28T01:19:45.651Z",
+   "bytes": 262952,
+   "modified": "2026-11-29T01:43:45.897Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/russula-xerampelina.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:11Z",
-    "record_count": 5300,
+    "generated_at": "2026-11-29T01:43:32Z",
+    "record_count": 5362,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/scleroderma-cepa.json": {
-   "bytes": 324196,
-   "modified": "2026-11-28T01:19:46.846Z",
+   "bytes": 324159,
+   "modified": "2026-11-29T01:43:46.561Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/scleroderma-cepa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:26Z",
+    "generated_at": "2026-11-29T01:43:41Z",
     "record_count": 6781,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/sparassis-radicata.json": {
-   "bytes": 195605,
-   "modified": "2026-11-28T01:19:45.874Z",
+   "bytes": 205330,
+   "modified": "2026-11-29T01:43:46.024Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/sparassis-radicata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:14Z",
-    "record_count": 4074,
+    "generated_at": "2026-11-29T01:43:34Z",
+    "record_count": 4301,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/suillellus-amygdalinus.json": {
-   "bytes": 337369,
-   "modified": "2026-11-28T01:19:46.726Z",
+   "bytes": 336904,
+   "modified": "2026-11-29T01:43:46.473Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/suillellus-amygdalinus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:24Z",
-    "record_count": 6760,
+    "generated_at": "2026-11-29T01:43:40Z",
+    "record_count": 6711,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/suillus-caerulescens.json": {
-   "bytes": 126054,
-   "modified": "2026-11-28T01:19:47.241Z",
+   "bytes": 130134,
+   "modified": "2026-11-29T01:43:46.807Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/suillus-caerulescens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:33Z",
-    "record_count": 2743,
+    "generated_at": "2026-11-29T01:43:44Z",
+    "record_count": 2837,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/suillus-fuscotomentosus.json": {
-   "bytes": 338915,
-   "modified": "2026-11-28T01:19:47.228Z",
+   "bytes": 338471,
+   "modified": "2026-11-29T01:43:46.797Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/suillus-fuscotomentosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:33Z",
-    "record_count": 6863,
+    "generated_at": "2026-11-29T01:43:44Z",
+    "record_count": 6861,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/suillus-lakei.json": {
-   "bytes": 242295,
-   "modified": "2026-11-28T01:19:47.264Z",
+   "bytes": 244410,
+   "modified": "2026-11-29T01:43:46.819Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/suillus-lakei.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:33Z",
-    "record_count": 5514,
+    "generated_at": "2026-11-29T01:43:44Z",
+    "record_count": 5561,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/suillus-pungens.json": {
-   "bytes": 337290,
-   "modified": "2026-11-28T01:19:47.204Z",
+   "bytes": 337417,
+   "modified": "2026-11-29T01:43:46.778Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/suillus-pungens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:32Z",
+    "generated_at": "2026-11-29T01:43:44Z",
     "record_count": 6859,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/summary.json": {
-   "bytes": 163232,
-   "modified": "2026-11-28T01:19:47.331Z",
+   "bytes": 163868,
+   "modified": "2026-11-29T01:43:46.855Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/summary.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:19:47Z",
+    "generated_at": "2026-11-29T01:43:46Z",
     "record_count": 84,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/trametes-versicolor.json": {
-   "bytes": 330679,
-   "modified": "2026-11-28T01:19:46.994Z",
+   "bytes": 329730,
+   "modified": "2026-11-29T01:43:46.648Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/trametes-versicolor.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:29Z",
+    "generated_at": "2026-11-29T01:43:42Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/tricholoma-murrillianum.json": {
-   "bytes": 332399,
-   "modified": "2026-11-28T01:19:45.574Z",
+   "bytes": 331991,
+   "modified": "2026-11-29T01:43:45.849Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/tricholoma-murrillianum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:09Z",
+    "generated_at": "2026-11-29T01:43:32Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/tricholoma-pardinum.json": {
-   "bytes": 333599,
-   "modified": "2026-11-28T01:19:46.965Z",
+   "bytes": 333648,
+   "modified": "2026-11-29T01:43:46.632Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/tricholoma-pardinum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:28Z",
+    "generated_at": "2026-11-29T01:43:42Z",
     "record_count": 6865,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/turbinellus-floccosus.json": {
-   "bytes": 9493,
-   "modified": "2026-11-28T01:19:46.582Z",
+   "bytes": 9797,
+   "modified": "2026-11-29T01:43:46.427Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/turbinellus-floccosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:23Z",
-    "record_count": 178,
+    "generated_at": "2026-11-29T01:43:39Z",
+    "record_count": 185,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/xerocomellus-atropurpureus.json": {
-   "bytes": 309975,
-   "modified": "2026-11-28T01:19:47.296Z",
+   "bytes": 303553,
+   "modified": "2026-11-29T01:43:46.836Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/xerocomellus-atropurpureus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:34Z",
-    "record_count": 6246,
+    "generated_at": "2026-11-29T01:43:44Z",
+    "record_count": 6145,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/east_bay/habitat/xerocomellus-dryophilus.json": {
-   "bytes": 337508,
-   "modified": "2026-11-28T01:19:47.329Z",
+   "bytes": 337072,
+   "modified": "2026-11-29T01:43:46.853Z",
    "meta": {
     "dataset": "regions/east_bay/habitat/xerocomellus-dryophilus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:34Z",
-    "record_count": 6864,
+    "generated_at": "2026-11-29T01:43:45Z",
+    "record_count": 6859,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
@@ -2426,8 +2426,8 @@
    "meta": null
   },
   "regions/east_bay/trail_graph.json": {
-   "bytes": 4949460,
-   "modified": "2026-11-28T00:52:20.603Z",
+   "bytes": 4944027,
+   "modified": "2026-11-29T01:37:34.771Z",
    "meta": {
     "dataset": "trail_graph:east_bay",
     "sources": [
@@ -2447,24 +2447,24 @@
       "name": "USGS 3DEP DEM (east_bay_dem.tif, GIS agent)",
       "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
       "license": "Public domain (U.S. Government work, USGS)",
-      "retrieved_at": "2026-11-28T00:52:03Z"
+      "retrieved_at": "2026-11-29T01:37:26Z"
      },
      {
       "name": "Vegetation polygons (data/processed/vegetation/east_bay.parquet, GIS agent)",
       "url": "",
       "license": "see vegetation meta",
-      "retrieved_at": "2026-11-28T00:52:10Z"
+      "retrieved_at": "2026-11-29T01:37:30Z"
      },
      {
       "name": "Management units (data/processed/boundaries/east_bay.parquet, GIS agent)",
       "url": "",
       "license": "see boundaries meta",
-      "retrieved_at": "2026-11-28T00:52:20Z"
+      "retrieved_at": "2026-11-29T01:37:34Z"
      }
     ],
-    "generated_at": "2026-11-28T00:52:20Z",
+    "generated_at": "2026-11-29T01:37:34Z",
     "record_count": 9860,
-    "notes": "7789 nodes, 9860 edges, 245 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (east_bay_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"east_bay.parquet\", \"enriched_at\": \"2026-11-28T00:52:20Z\"}"
+    "notes": "7789 nodes, 9860 edges, 245 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (east_bay_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"east_bay.parquet\", \"enriched_at\": \"2026-11-29T01:37:34Z\"}"
    }
   },
   "regions/east_bay/trail_labels.geojson": {
@@ -2487,7 +2487,7 @@
   },
   "regions/east_bay/trails.geojson": {
    "bytes": 4492572,
-   "modified": "2026-11-28T00:52:20.678Z",
+   "modified": "2026-11-29T01:37:34.828Z",
    "meta": {
     "dataset": "trails:east_bay",
     "sources": [
@@ -2504,7 +2504,7 @@
       "retrieved_at": "2026-11-27T21:18:49Z"
      }
     ],
-    "generated_at": "2026-11-28T00:52:20Z",
+    "generated_at": "2026-11-29T01:37:34Z",
     "record_count": 9853,
     "notes": "Display geometry (OSM ways). Non-routable ways (informal, abandoned, no foot access, unconnected) kept and flagged with routable=false."
    }
@@ -2597,8 +2597,8 @@
    }
   },
   "regions/east_bay/vegetation.pmtiles": {
-   "bytes": 28188858,
-   "modified": "2026-11-27T22:39:22.482Z",
+   "bytes": 28185072,
+   "modified": "2026-11-29T01:36:53.923Z",
    "meta": {
     "dataset": "east_bay vegetation polygons (layer 'veg')",
     "sources": [
@@ -2610,7 +2610,7 @@
       "retrieved_at": "2026-11-27T22:06:57Z"
      }
     ],
-    "generated_at": "2026-11-27T22:39:22Z",
+    "generated_at": "2026-11-29T01:36:53Z",
     "record_count": 39556,
     "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 2 m."
    }
@@ -2700,8 +2700,8 @@
    }
   },
   "regions/jdsf/cells.json": {
-   "bytes": 2460407,
-   "modified": "2026-11-27T22:39:37.360Z",
+   "bytes": 2498414,
+   "modified": "2026-11-29T01:37:00.733Z",
    "meta": {
     "dataset": "jdsf H3 res-9 static cell features",
     "sources": [
@@ -2762,7 +2762,7 @@
       "retrieved_at": "2026-11-27"
      }
     ],
-    "generated_at": "2026-11-27T22:39:37Z",
+    "generated_at": "2026-11-29T01:37:00Z",
     "record_count": 9497,
     "notes": "Zonal stats from 49 res-11 sample points per cell. dist_coast_m to Pacific/bay/tidal-estuary shoreline (county shoreline + fine-scale-map water). canopy_pct = NLCD/USFS TCC 2021 (30 m)."
    }
@@ -2786,937 +2786,937 @@
    }
   },
   "regions/jdsf/habitat/agaricus-augustus.json": {
-   "bytes": 449330,
-   "modified": "2026-11-28T01:19:58.050Z",
+   "bytes": 449638,
+   "modified": "2026-11-29T01:44:35.142Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/agaricus-augustus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:33Z",
+    "generated_at": "2026-11-29T01:44:21Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/agaricus-californicus.json": {
-   "bytes": 451933,
-   "modified": "2026-11-28T01:19:58.906Z",
+   "bytes": 451840,
+   "modified": "2026-11-29T01:44:35.691Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/agaricus-californicus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:54Z",
+    "generated_at": "2026-11-29T01:44:28Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/agaricus-xanthodermus.json": {
-   "bytes": 428440,
-   "modified": "2026-11-28T01:19:58.871Z",
+   "bytes": 400282,
+   "modified": "2026-11-29T01:44:35.669Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/agaricus-xanthodermus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:54Z",
-    "record_count": 9157,
+    "generated_at": "2026-11-29T01:44:27Z",
+    "record_count": 8511,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/amanita-aprica.json": {
    "bytes": 266120,
-   "modified": "2026-11-28T01:19:58.252Z",
+   "modified": "2026-11-29T01:44:35.288Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/amanita-aprica.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:41Z",
+    "generated_at": "2026-11-29T01:44:23Z",
     "record_count": 5327,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/amanita-calyptroderma.json": {
-   "bytes": 456340,
-   "modified": "2026-11-28T01:19:58.018Z",
+   "bytes": 456207,
+   "modified": "2026-11-29T01:44:35.120Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/amanita-calyptroderma.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:33Z",
-    "record_count": 9477,
+    "generated_at": "2026-11-29T01:44:21Z",
+    "record_count": 9483,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/amanita-muscaria-var-flavivolvata.json": {
-   "bytes": 460444,
-   "modified": "2026-11-28T01:19:58.209Z",
+   "bytes": 460237,
+   "modified": "2026-11-29T01:44:35.255Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/amanita-muscaria-var-flavivolvata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:40Z",
+    "generated_at": "2026-11-29T01:44:22Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/amanita-ocreata.json": {
-   "bytes": 219698,
-   "modified": "2026-11-28T01:19:58.148Z",
+   "bytes": 224262,
+   "modified": "2026-11-29T01:44:35.212Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/amanita-ocreata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:38Z",
-    "record_count": 4719,
+    "generated_at": "2026-11-29T01:44:22Z",
+    "record_count": 4797,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/amanita-pantherinoides.json": {
-   "bytes": 276619,
-   "modified": "2026-11-28T01:19:58.231Z",
+   "bytes": 285951,
+   "modified": "2026-11-29T01:44:35.272Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/amanita-pantherinoides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:41Z",
-    "record_count": 5595,
+    "generated_at": "2026-11-29T01:44:23Z",
+    "record_count": 5819,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/amanita-phalloides.json": {
-   "bytes": 94533,
-   "modified": "2026-11-28T01:19:58.130Z",
+   "bytes": 97933,
+   "modified": "2026-11-29T01:44:35.200Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/amanita-phalloides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:37Z",
-    "record_count": 1712,
+    "generated_at": "2026-11-29T01:44:22Z",
+    "record_count": 1761,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/amanita-smithiana.json": {
-   "bytes": 457412,
-   "modified": "2026-11-28T01:19:58.180Z",
+   "bytes": 457160,
+   "modified": "2026-11-29T01:44:35.233Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/amanita-smithiana.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:39Z",
+    "generated_at": "2026-11-29T01:44:22Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/armillaria-mellea.json": {
-   "bytes": 453623,
-   "modified": "2026-11-28T01:19:58.115Z",
+   "bytes": 454866,
+   "modified": "2026-11-29T01:44:35.190Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/armillaria-mellea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:36Z",
-    "record_count": 9454,
+    "generated_at": "2026-11-29T01:44:21Z",
+    "record_count": 9473,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/boletus-barrowsii.json": {
-   "bytes": 416546,
-   "modified": "2026-11-28T01:19:57.368Z",
+   "bytes": 346531,
+   "modified": "2026-11-29T01:44:34.643Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/boletus-barrowsii.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:10Z",
-    "record_count": 8993,
+    "generated_at": "2026-11-29T01:44:15Z",
+    "record_count": 7358,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/boletus-edulis-var-grandedulis.json": {
-   "bytes": 445153,
-   "modified": "2026-11-28T01:19:57.275Z",
+   "bytes": 456837,
+   "modified": "2026-11-29T01:44:34.580Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/boletus-edulis-var-grandedulis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:07Z",
-    "record_count": 9157,
+    "generated_at": "2026-11-29T01:44:14Z",
+    "record_count": 9420,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/boletus-fibrillosus.json": {
-   "bytes": 456419,
-   "modified": "2026-11-28T01:19:57.340Z",
+   "bytes": 455475,
+   "modified": "2026-11-29T01:44:34.624Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/boletus-fibrillosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:10Z",
-    "record_count": 9438,
+    "generated_at": "2026-11-29T01:44:15Z",
+    "record_count": 9410,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/boletus-regineus.json": {
-   "bytes": 457302,
-   "modified": "2026-11-28T01:19:57.307Z",
+   "bytes": 457059,
+   "modified": "2026-11-29T01:44:34.603Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/boletus-regineus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:08Z",
-    "record_count": 9423,
+    "generated_at": "2026-11-29T01:44:14Z",
+    "record_count": 9417,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/butyriboletus-autumniregius.json": {
-   "bytes": 447312,
-   "modified": "2026-11-28T01:19:57.427Z",
+   "bytes": 446610,
+   "modified": "2026-11-29T01:44:34.683Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/butyriboletus-autumniregius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:11Z",
-    "record_count": 9249,
+    "generated_at": "2026-11-29T01:44:15Z",
+    "record_count": 9235,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/butyriboletus-querciregius.json": {
-   "bytes": 396581,
-   "modified": "2026-11-28T01:19:57.397Z",
+   "bytes": 398467,
+   "modified": "2026-11-29T01:44:34.662Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/butyriboletus-querciregius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:10Z",
-    "record_count": 8532,
+    "generated_at": "2026-11-29T01:44:15Z",
+    "record_count": 8486,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/caloboletus-rubripes.json": {
-   "bytes": 448597,
-   "modified": "2026-11-28T01:19:58.838Z",
+   "bytes": 448322,
+   "modified": "2026-11-29T01:44:35.649Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/caloboletus-rubripes.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:53Z",
-    "record_count": 9372,
+    "generated_at": "2026-11-29T01:44:27Z",
+    "record_count": 9363,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/cantharellus-californicus.json": {
-   "bytes": 457053,
-   "modified": "2026-11-28T01:19:57.109Z",
+   "bytes": 453284,
+   "modified": "2026-11-29T01:44:34.470Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/cantharellus-californicus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:02Z",
-    "record_count": 9495,
+    "generated_at": "2026-11-29T01:44:13Z",
+    "record_count": 9439,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/cantharellus-cascadensis.json": {
-   "bytes": 456790,
-   "modified": "2026-11-28T01:19:57.238Z",
+   "bytes": 457133,
+   "modified": "2026-11-29T01:44:34.557Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/cantharellus-cascadensis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:06Z",
-    "record_count": 9464,
+    "generated_at": "2026-11-29T01:44:14Z",
+    "record_count": 9469,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/cantharellus-formosus.json": {
-   "bytes": 448153,
-   "modified": "2026-11-28T01:19:57.138Z",
+   "bytes": 448367,
+   "modified": "2026-11-29T01:44:34.491Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/cantharellus-formosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:03Z",
-    "record_count": 9451,
+    "generated_at": "2026-11-29T01:44:13Z",
+    "record_count": 9462,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/cantharellus-roseocanus.json": {
-   "bytes": 448814,
-   "modified": "2026-11-28T01:19:57.201Z",
+   "bytes": 448829,
+   "modified": "2026-11-29T01:44:34.533Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/cantharellus-roseocanus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:05Z",
+    "generated_at": "2026-11-29T01:44:14Z",
     "record_count": 9466,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/cantharellus-subalbidus.json": {
-   "bytes": 455092,
-   "modified": "2026-11-28T01:19:57.170Z",
+   "bytes": 454878,
+   "modified": "2026-11-29T01:44:34.513Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/cantharellus-subalbidus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:04Z",
-    "record_count": 9483,
+    "generated_at": "2026-11-29T01:44:14Z",
+    "record_count": 9484,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/chlorophyllum-molybdites.json": {
-   "bytes": 163734,
-   "modified": "2026-11-28T01:19:58.599Z",
+   "bytes": 151520,
+   "modified": "2026-11-29T01:44:35.490Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/chlorophyllum-molybdites.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:49Z",
-    "record_count": 3260,
+    "generated_at": "2026-11-29T01:44:25Z",
+    "record_count": 2981,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/clitocybe-rivulosa.json": {
-   "bytes": 391086,
-   "modified": "2026-11-28T01:19:58.476Z",
+   "bytes": 392531,
+   "modified": "2026-11-29T01:44:35.435Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/clitocybe-rivulosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:47Z",
-    "record_count": 8268,
+    "generated_at": "2026-11-29T01:44:24Z",
+    "record_count": 8299,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/coprinus-comatus.json": {
-   "bytes": 453684,
-   "modified": "2026-11-28T01:19:58.083Z",
+   "bytes": 453701,
+   "modified": "2026-11-29T01:44:35.166Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/coprinus-comatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:35Z",
-    "record_count": 9474,
+    "generated_at": "2026-11-29T01:44:21Z",
+    "record_count": 9475,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/cortinarius-sect-orellani.json": {
-   "bytes": 444366,
-   "modified": "2026-11-28T01:19:58.631Z",
+   "bytes": 444454,
+   "modified": "2026-11-29T01:44:35.512Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/cortinarius-sect-orellani.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:50Z",
-    "record_count": 9441,
+    "generated_at": "2026-11-29T01:44:25Z",
+    "record_count": 9442,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/craterellus-calicornucopioides.json": {
-   "bytes": 443382,
-   "modified": "2026-11-28T01:19:57.456Z",
+   "bytes": 441671,
+   "modified": "2026-11-29T01:44:34.705Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/craterellus-calicornucopioides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:12Z",
-    "record_count": 9239,
+    "generated_at": "2026-11-29T01:44:16Z",
+    "record_count": 9185,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/craterellus-tubaeformis.json": {
-   "bytes": 440459,
-   "modified": "2026-11-28T01:19:57.489Z",
+   "bytes": 438908,
+   "modified": "2026-11-29T01:44:34.727Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/craterellus-tubaeformis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:13Z",
-    "record_count": 9229,
+    "generated_at": "2026-11-29T01:44:16Z",
+    "record_count": 9192,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/crucibulum-laeve.json": {
-   "bytes": 433530,
-   "modified": "2026-11-28T01:19:59.317Z",
+   "bytes": 434721,
+   "modified": "2026-11-29T01:44:35.964Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/crucibulum-laeve.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:02Z",
-    "record_count": 9158,
+    "generated_at": "2026-11-29T01:44:31Z",
+    "record_count": 9199,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/cyathus-olla.json": {
-   "bytes": 399344,
-   "modified": "2026-11-28T01:19:59.378Z",
+   "bytes": 397322,
+   "modified": "2026-11-29T01:44:36.007Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/cyathus-olla.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:03Z",
-    "record_count": 8331,
+    "generated_at": "2026-11-29T01:44:32Z",
+    "record_count": 8286,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/galerina-marginata.json": {
-   "bytes": 447728,
-   "modified": "2026-11-28T01:19:58.282Z",
+   "bytes": 447487,
+   "modified": "2026-11-29T01:44:35.309Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/galerina-marginata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:43Z",
-    "record_count": 9487,
+    "generated_at": "2026-11-29T01:44:23Z",
+    "record_count": 9492,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/geastrum-saccatum.json": {
-   "bytes": 455420,
-   "modified": "2026-11-28T01:19:59.282Z",
+   "bytes": 455419,
+   "modified": "2026-11-29T01:44:35.943Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/geastrum-saccatum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:01Z",
+    "generated_at": "2026-11-29T01:44:31Z",
     "record_count": 9496,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/gliophorus-psittacinus.json": {
-   "bytes": 439624,
-   "modified": "2026-11-28T01:19:59.250Z",
+   "bytes": 439478,
+   "modified": "2026-11-29T01:44:35.918Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/gliophorus-psittacinus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:01Z",
-    "record_count": 9275,
+    "generated_at": "2026-11-29T01:44:31Z",
+    "record_count": 9271,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/gomphus-clavatus.json": {
-   "bytes": 438726,
-   "modified": "2026-11-28T01:19:57.989Z",
+   "bytes": 436405,
+   "modified": "2026-11-29T01:44:35.098Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/gomphus-clavatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:31Z",
-    "record_count": 9100,
+    "generated_at": "2026-11-29T01:44:20Z",
+    "record_count": 9052,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/gyromitra-esculenta.json": {
    "bytes": 427823,
-   "modified": "2026-11-28T01:19:58.411Z",
+   "modified": "2026-11-29T01:44:35.394Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/gyromitra-esculenta.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:46Z",
+    "generated_at": "2026-11-29T01:44:24Z",
     "record_count": 9091,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hebeloma-crustuliniforme.json": {
-   "bytes": 452253,
-   "modified": "2026-11-28T01:19:58.940Z",
+   "bytes": 452167,
+   "modified": "2026-11-29T01:44:35.712Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hebeloma-crustuliniforme.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:55Z",
-    "record_count": 9491,
+    "generated_at": "2026-11-29T01:44:28Z",
+    "record_count": 9490,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hericium-abietis.json": {
-   "bytes": 442127,
-   "modified": "2026-11-28T01:19:57.810Z",
+   "bytes": 441775,
+   "modified": "2026-11-29T01:44:34.972Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hericium-abietis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:23Z",
-    "record_count": 9170,
+    "generated_at": "2026-11-29T01:44:19Z",
+    "record_count": 9164,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hericium-coralloides.json": {
-   "bytes": 242633,
-   "modified": "2026-11-28T01:19:57.830Z",
+   "bytes": 243754,
+   "modified": "2026-11-29T01:44:34.985Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hericium-coralloides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:25Z",
-    "record_count": 4858,
+    "generated_at": "2026-11-29T01:44:19Z",
+    "record_count": 4884,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hericium-erinaceus.json": {
-   "bytes": 258235,
-   "modified": "2026-11-28T01:19:57.781Z",
+   "bytes": 258296,
+   "modified": "2026-11-29T01:44:34.952Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hericium-erinaceus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:22Z",
-    "record_count": 5025,
+    "generated_at": "2026-11-29T01:44:18Z",
+    "record_count": 5028,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hydnum-oregonense.json": {
-   "bytes": 429393,
-   "modified": "2026-11-28T01:19:57.519Z",
+   "bytes": 429519,
+   "modified": "2026-11-29T01:44:34.748Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hydnum-oregonense.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:14Z",
-    "record_count": 9042,
+    "generated_at": "2026-11-29T01:44:16Z",
+    "record_count": 9052,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hydnum-washingtonianum.json": {
-   "bytes": 447903,
-   "modified": "2026-11-28T01:19:57.547Z",
+   "bytes": 444438,
+   "modified": "2026-11-29T01:44:34.770Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hydnum-washingtonianum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:15Z",
-    "record_count": 9314,
+    "generated_at": "2026-11-29T01:44:16Z",
+    "record_count": 9237,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hygrocybe-coccinea.json": {
-   "bytes": 442546,
-   "modified": "2026-11-28T01:19:59.217Z",
+   "bytes": 443006,
+   "modified": "2026-11-29T01:44:35.897Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hygrocybe-coccinea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:00Z",
-    "record_count": 9350,
+    "generated_at": "2026-11-29T01:44:30Z",
+    "record_count": 9359,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hygrocybe-singeri.json": {
-   "bytes": 444326,
-   "modified": "2026-11-28T01:19:59.185Z",
+   "bytes": 443753,
+   "modified": "2026-11-29T01:44:35.876Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hygrocybe-singeri.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:59Z",
-    "record_count": 9406,
+    "generated_at": "2026-11-29T01:44:30Z",
+    "record_count": 9385,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hygrophoropsis-aurantiaca.json": {
-   "bytes": 452932,
-   "modified": "2026-11-28T01:19:58.683Z",
+   "bytes": 453071,
+   "modified": "2026-11-29T01:44:35.549Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hygrophoropsis-aurantiaca.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:51Z",
-    "record_count": 9459,
+    "generated_at": "2026-11-29T01:44:26Z",
+    "record_count": 9462,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hypholoma-fasciculare.json": {
-   "bytes": 454715,
-   "modified": "2026-11-28T01:19:58.987Z",
+   "bytes": 454825,
+   "modified": "2026-11-29T01:44:35.743Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hypholoma-fasciculare.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:56Z",
+    "generated_at": "2026-11-29T01:44:28Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/hypomyces-lactifluorum.json": {
-   "bytes": 447539,
-   "modified": "2026-11-28T01:19:57.687Z",
+   "bytes": 447381,
+   "modified": "2026-11-29T01:44:34.860Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/hypomyces-lactifluorum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:19Z",
-    "record_count": 9441,
+    "generated_at": "2026-11-29T01:44:18Z",
+    "record_count": 9438,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/inocybe-geophylla.json": {
-   "bytes": 447188,
-   "modified": "2026-11-28T01:19:58.582Z",
+   "bytes": 447904,
+   "modified": "2026-11-29T01:44:35.479Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/inocybe-geophylla.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:49Z",
-    "record_count": 9454,
+    "generated_at": "2026-11-29T01:44:25Z",
+    "record_count": 9469,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/lactarius-rubidus.json": {
-   "bytes": 443544,
-   "modified": "2026-11-28T01:19:57.580Z",
+   "bytes": 443576,
+   "modified": "2026-11-29T01:44:34.793Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/lactarius-rubidus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:16Z",
-    "record_count": 9489,
+    "generated_at": "2026-11-29T01:44:17Z",
+    "record_count": 9488,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/lactarius-rufulus.json": {
-   "bytes": 414053,
-   "modified": "2026-11-28T01:19:57.613Z",
+   "bytes": 417923,
+   "modified": "2026-11-29T01:44:34.814Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/lactarius-rufulus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:17Z",
-    "record_count": 9342,
+    "generated_at": "2026-11-29T01:44:17Z",
+    "record_count": 9383,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/lactarius-xanthogalactus.json": {
-   "bytes": 455946,
-   "modified": "2026-11-28T01:19:59.053Z",
+   "bytes": 455944,
+   "modified": "2026-11-29T01:44:35.786Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/lactarius-xanthogalactus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:57Z",
+    "generated_at": "2026-11-29T01:44:29Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/laetiporus-gilbertsonii.json": {
-   "bytes": 88903,
-   "modified": "2026-11-28T01:19:57.959Z",
+   "bytes": 87026,
+   "modified": "2026-11-29T01:44:35.077Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/laetiporus-gilbertsonii.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:30Z",
-    "record_count": 1620,
+    "generated_at": "2026-11-29T01:44:20Z",
+    "record_count": 1632,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/leccinum-manzanitae.json": {
-   "bytes": 441138,
-   "modified": "2026-11-28T01:19:59.442Z",
+   "bytes": 438384,
+   "modified": "2026-11-29T01:44:36.053Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/leccinum-manzanitae.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:05Z",
-    "record_count": 9171,
+    "generated_at": "2026-11-29T01:44:32Z",
+    "record_count": 9111,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/lepiota-castanea.json": {
-   "bytes": 454013,
-   "modified": "2026-11-28T01:19:58.380Z",
+   "bytes": 453542,
+   "modified": "2026-11-29T01:44:35.372Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/lepiota-castanea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:45Z",
-    "record_count": 9448,
+    "generated_at": "2026-11-29T01:44:24Z",
+    "record_count": 9440,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/lepiota-subincarnata.json": {
-   "bytes": 444910,
-   "modified": "2026-11-28T01:19:58.341Z",
+   "bytes": 444675,
+   "modified": "2026-11-29T01:44:35.351Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/lepiota-subincarnata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:45Z",
+    "generated_at": "2026-11-29T01:44:24Z",
     "record_count": 9492,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/lycoperdon-perlatum.json": {
-   "bytes": 453367,
-   "modified": "2026-11-28T01:19:59.410Z",
+   "bytes": 450845,
+   "modified": "2026-11-29T01:44:36.030Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/lycoperdon-perlatum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:04Z",
-    "record_count": 9497,
+    "generated_at": "2026-11-29T01:44:32Z",
+    "record_count": 9441,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/morchella-importuna.json": {
-   "bytes": 199541,
-   "modified": "2026-11-28T01:19:57.921Z",
+   "bytes": 211708,
+   "modified": "2026-11-29T01:44:35.048Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/morchella-importuna.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:28Z",
-    "record_count": 4073,
+    "generated_at": "2026-11-29T01:44:20Z",
+    "record_count": 4339,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/morchella-rufobrunnea.json": {
-   "bytes": 63284,
-   "modified": "2026-11-28T01:19:57.905Z",
+   "bytes": 63237,
+   "modified": "2026-11-29T01:44:35.036Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/morchella-rufobrunnea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:28Z",
-    "record_count": 1207,
+    "generated_at": "2026-11-29T01:44:20Z",
+    "record_count": 1200,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/nidula-niveotomentosa.json": {
-   "bytes": 439473,
-   "modified": "2026-11-28T01:19:59.349Z",
+   "bytes": 439440,
+   "modified": "2026-11-29T01:44:35.987Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/nidula-niveotomentosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:03Z",
-    "record_count": 9267,
+    "generated_at": "2026-11-29T01:44:31Z",
+    "record_count": 9269,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/omphalotus-olivascens.json": {
-   "bytes": 172505,
-   "modified": "2026-11-28T01:19:58.650Z",
+   "bytes": 249732,
+   "modified": "2026-11-29T01:44:35.528Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/omphalotus-olivascens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:50Z",
-    "record_count": 3295,
+    "generated_at": "2026-11-29T01:44:26Z",
+    "record_count": 5067,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/paxillus-involutus.json": {
-   "bytes": 392701,
-   "modified": "2026-11-28T01:19:58.447Z",
+   "bytes": 377442,
+   "modified": "2026-11-29T01:44:35.415Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/paxillus-involutus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:47Z",
-    "record_count": 8284,
+    "generated_at": "2026-11-29T01:44:24Z",
+    "record_count": 7948,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/pholiotina-rugosa.json": {
-   "bytes": 402621,
-   "modified": "2026-11-28T01:19:58.311Z",
+   "bytes": 381856,
+   "modified": "2026-11-29T01:44:35.330Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/pholiotina-rugosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:44Z",
-    "record_count": 8379,
+    "generated_at": "2026-11-29T01:44:23Z",
+    "record_count": 7922,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/pleurotus-ostreatus.json": {
-   "bytes": 455238,
-   "modified": "2026-11-28T01:19:57.862Z",
+   "bytes": 455309,
+   "modified": "2026-11-29T01:44:35.006Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/pleurotus-ostreatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:25Z",
-    "record_count": 9491,
+    "generated_at": "2026-11-29T01:44:19Z",
+    "record_count": 9495,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/pleurotus-pulmonarius.json": {
-   "bytes": 452534,
-   "modified": "2026-11-28T01:19:57.892Z",
+   "bytes": 452214,
+   "modified": "2026-11-29T01:44:35.027Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/pleurotus-pulmonarius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:27Z",
-    "record_count": 9408,
+    "generated_at": "2026-11-29T01:44:19Z",
+    "record_count": 9396,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/pseudosperma-sororium.json": {
-   "bytes": 443359,
-   "modified": "2026-11-28T01:19:58.510Z",
+   "bytes": 435027,
+   "modified": "2026-11-29T01:44:35.457Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/pseudosperma-sororium.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:48Z",
-    "record_count": 9228,
+    "generated_at": "2026-11-29T01:44:25Z",
+    "record_count": 9040,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/ramaria-araiospora.json": {
-   "bytes": 442765,
-   "modified": "2026-11-28T01:19:59.154Z",
+   "bytes": 444591,
+   "modified": "2026-11-29T01:44:35.855Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/ramaria-araiospora.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:59Z",
-    "record_count": 9202,
+    "generated_at": "2026-11-29T01:44:30Z",
+    "record_count": 9240,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/rubroboletus-eastwoodiae.json": {
-   "bytes": 191969,
-   "modified": "2026-11-28T01:19:58.739Z",
+   "bytes": 198493,
+   "modified": "2026-11-29T01:44:35.585Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/rubroboletus-eastwoodiae.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:52Z",
-    "record_count": 4126,
+    "generated_at": "2026-11-29T01:44:26Z",
+    "record_count": 4238,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/rubroboletus-pulcherrimus.json": {
-   "bytes": 451217,
-   "modified": "2026-11-28T01:19:58.786Z",
+   "bytes": 451116,
+   "modified": "2026-11-29T01:44:35.608Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/rubroboletus-pulcherrimus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:53Z",
-    "record_count": 9405,
+    "generated_at": "2026-11-29T01:44:27Z",
+    "record_count": 9404,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/russula-brevipes.json": {
-   "bytes": 456390,
-   "modified": "2026-11-28T01:19:57.724Z",
+   "bytes": 456480,
+   "modified": "2026-11-29T01:44:34.915Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/russula-brevipes.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:20Z",
+    "generated_at": "2026-11-29T01:44:18Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/russula-cremoricolor.json": {
-   "bytes": 450407,
-   "modified": "2026-11-28T01:19:59.019Z",
+   "bytes": 450476,
+   "modified": "2026-11-29T01:44:35.764Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/russula-cremoricolor.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:56Z",
+    "generated_at": "2026-11-29T01:44:29Z",
     "record_count": 9477,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/russula-xerampelina.json": {
-   "bytes": 446528,
-   "modified": "2026-11-28T01:19:57.759Z",
+   "bytes": 446148,
+   "modified": "2026-11-29T01:44:34.937Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/russula-xerampelina.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:21Z",
-    "record_count": 9468,
+    "generated_at": "2026-11-29T01:44:18Z",
+    "record_count": 9469,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/scleroderma-cepa.json": {
-   "bytes": 96164,
-   "modified": "2026-11-28T01:19:58.954Z",
+   "bytes": 96169,
+   "modified": "2026-11-29T01:44:35.722Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/scleroderma-cepa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:55Z",
+    "generated_at": "2026-11-29T01:44:28Z",
     "record_count": 1695,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/sparassis-radicata.json": {
-   "bytes": 374430,
-   "modified": "2026-11-28T01:19:57.946Z",
+   "bytes": 370422,
+   "modified": "2026-11-29T01:44:35.068Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/sparassis-radicata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:30Z",
-    "record_count": 7643,
+    "generated_at": "2026-11-29T01:44:20Z",
+    "record_count": 7544,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/suillellus-amygdalinus.json": {
-   "bytes": 205399,
-   "modified": "2026-11-28T01:19:58.805Z",
+   "bytes": 371013,
+   "modified": "2026-11-29T01:44:35.626Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/suillellus-amygdalinus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:53Z",
-    "record_count": 4501,
+    "generated_at": "2026-11-29T01:44:27Z",
+    "record_count": 8210,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/suillus-caerulescens.json": {
-   "bytes": 456541,
-   "modified": "2026-11-28T01:19:59.552Z",
+   "bytes": 456837,
+   "modified": "2026-11-29T01:44:36.120Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/suillus-caerulescens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:06Z",
-    "record_count": 9410,
+    "generated_at": "2026-11-29T01:44:33Z",
+    "record_count": 9413,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/suillus-fuscotomentosus.json": {
-   "bytes": 451377,
-   "modified": "2026-11-28T01:19:59.512Z",
+   "bytes": 451701,
+   "modified": "2026-11-29T01:44:36.097Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/suillus-fuscotomentosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:06Z",
+    "generated_at": "2026-11-29T01:44:33Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/suillus-lakei.json": {
-   "bytes": 453420,
-   "modified": "2026-11-28T01:19:59.586Z",
+   "bytes": 453193,
+   "modified": "2026-11-29T01:44:36.143Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/suillus-lakei.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:07Z",
+    "generated_at": "2026-11-29T01:44:33Z",
     "record_count": 9457,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/suillus-pungens.json": {
-   "bytes": 388714,
-   "modified": "2026-11-28T01:19:59.473Z",
+   "bytes": 418128,
+   "modified": "2026-11-29T01:44:36.074Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/suillus-pungens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:05Z",
-    "record_count": 7958,
+    "generated_at": "2026-11-29T01:44:32Z",
+    "record_count": 8623,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/summary.json": {
-   "bytes": 167495,
-   "modified": "2026-11-28T01:19:59.657Z",
+   "bytes": 167516,
+   "modified": "2026-11-29T01:44:36.185Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/summary.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:19:59Z",
+    "generated_at": "2026-11-29T01:44:36Z",
     "record_count": 84,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/trametes-versicolor.json": {
-   "bytes": 445421,
-   "modified": "2026-11-28T01:19:59.120Z",
+   "bytes": 445347,
+   "modified": "2026-11-29T01:44:35.832Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/trametes-versicolor.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:58Z",
+    "generated_at": "2026-11-29T01:44:29Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/tricholoma-murrillianum.json": {
-   "bytes": 460666,
-   "modified": "2026-11-28T01:19:57.651Z",
+   "bytes": 460634,
+   "modified": "2026-11-29T01:44:34.836Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/tricholoma-murrillianum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:18Z",
+    "generated_at": "2026-11-29T01:44:17Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/tricholoma-pardinum.json": {
-   "bytes": 453749,
-   "modified": "2026-11-28T01:19:59.086Z",
+   "bytes": 453992,
+   "modified": "2026-11-29T01:44:35.808Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/tricholoma-pardinum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:58Z",
+    "generated_at": "2026-11-29T01:44:29Z",
     "record_count": 9497,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/turbinellus-floccosus.json": {
-   "bytes": 444523,
-   "modified": "2026-11-28T01:19:58.720Z",
+   "bytes": 444634,
+   "modified": "2026-11-29T01:44:35.570Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/turbinellus-floccosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:14:52Z",
-    "record_count": 9268,
+    "generated_at": "2026-11-29T01:44:26Z",
+    "record_count": 9272,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/xerocomellus-atropurpureus.json": {
-   "bytes": 455291,
-   "modified": "2026-11-28T01:19:59.620Z",
+   "bytes": 455253,
+   "modified": "2026-11-29T01:44:36.166Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/xerocomellus-atropurpureus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:07Z",
-    "record_count": 9492,
+    "generated_at": "2026-11-29T01:44:33Z",
+    "record_count": 9493,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/jdsf/habitat/xerocomellus-dryophilus.json": {
-   "bytes": 392463,
-   "modified": "2026-11-28T01:19:59.654Z",
+   "bytes": 334680,
+   "modified": "2026-11-29T01:44:36.184Z",
    "meta": {
     "dataset": "regions/jdsf/habitat/xerocomellus-dryophilus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:15:07Z",
-    "record_count": 8528,
+    "generated_at": "2026-11-29T01:44:33Z",
+    "record_count": 7228,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
@@ -4254,7 +4254,7 @@
   },
   "regions/jdsf/trail_graph.json": {
    "bytes": 2022658,
-   "modified": "2026-11-28T00:52:44.875Z",
+   "modified": "2026-11-29T01:37:40.425Z",
    "meta": {
     "dataset": "trail_graph:jdsf",
     "sources": [
@@ -4280,24 +4280,24 @@
       "name": "USGS 3DEP DEM (jdsf_dem.tif, GIS agent)",
       "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
       "license": "Public domain (U.S. Government work, USGS)",
-      "retrieved_at": "2026-11-28T00:52:41Z"
+      "retrieved_at": "2026-11-29T01:37:38Z"
      },
      {
       "name": "Vegetation polygons (data/processed/vegetation/jdsf.parquet, GIS agent)",
       "url": "",
       "license": "see vegetation meta",
-      "retrieved_at": "2026-11-28T00:52:43Z"
+      "retrieved_at": "2026-11-29T01:37:39Z"
      },
      {
       "name": "Management units (data/processed/boundaries/jdsf.parquet, GIS agent)",
       "url": "",
       "license": "see boundaries meta",
-      "retrieved_at": "2026-11-28T00:52:44Z"
+      "retrieved_at": "2026-11-29T01:37:40Z"
      }
     ],
-    "generated_at": "2026-11-28T00:52:44Z",
+    "generated_at": "2026-11-29T01:37:40Z",
     "record_count": 2631,
-    "notes": "2253 nodes, 2631 edges, 124 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (jdsf_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"jdsf.parquet\", \"enriched_at\": \"2026-11-28T00:52:44Z\"}"
+    "notes": "2253 nodes, 2631 edges, 124 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (jdsf_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"jdsf.parquet\", \"enriched_at\": \"2026-11-29T01:37:40Z\"}"
    }
   },
   "regions/jdsf/trail_labels.geojson": {
@@ -4320,7 +4320,7 @@
   },
   "regions/jdsf/trails.geojson": {
    "bytes": 1383908,
-   "modified": "2026-11-28T00:52:44.906Z",
+   "modified": "2026-11-29T01:37:40.448Z",
    "meta": {
     "dataset": "trails:jdsf",
     "sources": [
@@ -4343,7 +4343,7 @@
       "retrieved_at": "2026-11-27T21:19:09Z"
      }
     ],
-    "generated_at": "2026-11-28T00:52:44Z",
+    "generated_at": "2026-11-29T01:37:40Z",
     "record_count": 1541,
     "notes": "Display geometry (OSM ways). Non-routable ways (informal, abandoned, no foot access, unconnected) kept and flagged with routable=false."
    }
@@ -4428,8 +4428,8 @@
    }
   },
   "regions/jdsf/vegetation.pmtiles": {
-   "bytes": 15211801,
-   "modified": "2026-11-27T22:34:00.076Z",
+   "bytes": 15212294,
+   "modified": "2026-11-29T01:35:50.607Z",
    "meta": {
     "dataset": "jdsf vegetation polygons (layer 'veg')",
     "sources": [
@@ -4454,7 +4454,7 @@
       "retrieved_at": "2026-11-27T21:28:40Z"
      }
     ],
-    "generated_at": "2026-11-27T22:34:00Z",
+    "generated_at": "2026-11-29T01:35:50Z",
     "record_count": 14516,
     "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 2 m."
    }
@@ -4544,8 +4544,8 @@
    }
   },
   "regions/point_reyes/cells.json": {
-   "bytes": 1527665,
-   "modified": "2026-11-27T22:39:52.725Z",
+   "bytes": 1552338,
+   "modified": "2026-11-29T01:37:07.770Z",
    "meta": {
     "dataset": "point_reyes H3 res-9 static cell features",
     "sources": [
@@ -4600,7 +4600,7 @@
       "retrieved_at": "2026-11-27"
      }
     ],
-    "generated_at": "2026-11-27T22:39:52Z",
+    "generated_at": "2026-11-29T01:37:07Z",
     "record_count": 6151,
     "notes": "Zonal stats from 49 res-11 sample points per cell. dist_coast_m to Pacific/bay/tidal-estuary shoreline (county shoreline + fine-scale-map water). canopy_pct = NLCD/USFS TCC 2021 (30 m)."
    }
@@ -4624,937 +4624,937 @@
    }
   },
   "regions/point_reyes/habitat/agaricus-augustus.json": {
-   "bytes": 298659,
-   "modified": "2026-11-28T01:19:50.726Z",
+   "bytes": 298465,
+   "modified": "2026-11-29T01:44:02.180Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/agaricus-augustus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:50Z",
+    "generated_at": "2026-11-29T01:43:51Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/agaricus-californicus.json": {
-   "bytes": 303697,
-   "modified": "2026-11-28T01:19:51.406Z",
+   "bytes": 303477,
+   "modified": "2026-11-29T01:44:02.618Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/agaricus-californicus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:03Z",
+    "generated_at": "2026-11-29T01:43:57Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/agaricus-xanthodermus.json": {
-   "bytes": 305278,
-   "modified": "2026-11-28T01:19:51.383Z",
+   "bytes": 304388,
+   "modified": "2026-11-29T01:44:02.601Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/agaricus-xanthodermus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:03Z",
-    "record_count": 6149,
+    "generated_at": "2026-11-29T01:43:56Z",
+    "record_count": 6140,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/amanita-aprica.json": {
    "bytes": 92173,
-   "modified": "2026-11-28T01:19:50.908Z",
+   "modified": "2026-11-29T01:44:02.313Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/amanita-aprica.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:53Z",
+    "generated_at": "2026-11-29T01:43:53Z",
     "record_count": 1409,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/amanita-calyptroderma.json": {
-   "bytes": 303016,
-   "modified": "2026-11-28T01:19:50.704Z",
+   "bytes": 302425,
+   "modified": "2026-11-29T01:44:02.164Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/amanita-calyptroderma.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:49Z",
-    "record_count": 6050,
+    "generated_at": "2026-11-29T01:43:51Z",
+    "record_count": 6068,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/amanita-muscaria-var-flavivolvata.json": {
-   "bytes": 309962,
-   "modified": "2026-11-28T01:19:50.875Z",
+   "bytes": 310422,
+   "modified": "2026-11-29T01:44:02.289Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/amanita-muscaria-var-flavivolvata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:52Z",
-    "record_count": 6119,
+    "generated_at": "2026-11-29T01:43:53Z",
+    "record_count": 6135,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/amanita-ocreata.json": {
-   "bytes": 298773,
-   "modified": "2026-11-28T01:19:50.821Z",
+   "bytes": 299511,
+   "modified": "2026-11-29T01:44:02.254Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/amanita-ocreata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:52Z",
-    "record_count": 6074,
+    "generated_at": "2026-11-29T01:43:52Z",
+    "record_count": 6106,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/amanita-pantherinoides.json": {
-   "bytes": 278044,
-   "modified": "2026-11-28T01:19:50.898Z",
+   "bytes": 279158,
+   "modified": "2026-11-29T01:44:02.304Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/amanita-pantherinoides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:53Z",
-    "record_count": 5600,
+    "generated_at": "2026-11-29T01:43:53Z",
+    "record_count": 5656,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/amanita-phalloides.json": {
-   "bytes": 306352,
-   "modified": "2026-11-28T01:19:50.797Z",
+   "bytes": 305589,
+   "modified": "2026-11-29T01:44:02.235Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/amanita-phalloides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:51Z",
-    "record_count": 6126,
+    "generated_at": "2026-11-29T01:43:52Z",
+    "record_count": 6129,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/amanita-smithiana.json": {
-   "bytes": 309223,
-   "modified": "2026-11-28T01:19:50.851Z",
+   "bytes": 309189,
+   "modified": "2026-11-29T01:44:02.272Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/amanita-smithiana.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:52Z",
+    "generated_at": "2026-11-29T01:43:52Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/armillaria-mellea.json": {
-   "bytes": 302027,
-   "modified": "2026-11-28T01:19:50.772Z",
+   "bytes": 302183,
+   "modified": "2026-11-29T01:44:02.216Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/armillaria-mellea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:51Z",
-    "record_count": 6045,
+    "generated_at": "2026-11-29T01:43:52Z",
+    "record_count": 6081,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/boletus-barrowsii.json": {
-   "bytes": 283553,
-   "modified": "2026-11-28T01:19:50.182Z",
+   "bytes": 299656,
+   "modified": "2026-11-29T01:44:01.863Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/boletus-barrowsii.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:41Z",
-    "record_count": 5719,
+    "generated_at": "2026-11-29T01:43:48Z",
+    "record_count": 6084,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/boletus-edulis-var-grandedulis.json": {
-   "bytes": 272475,
-   "modified": "2026-11-28T01:19:50.117Z",
+   "bytes": 279911,
+   "modified": "2026-11-29T01:44:01.816Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/boletus-edulis-var-grandedulis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:40Z",
-    "record_count": 5287,
+    "generated_at": "2026-11-29T01:43:47Z",
+    "record_count": 5463,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/boletus-fibrillosus.json": {
-   "bytes": 246141,
-   "modified": "2026-11-28T01:19:50.159Z",
+   "bytes": 232240,
+   "modified": "2026-11-29T01:44:01.846Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/boletus-fibrillosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:41Z",
-    "record_count": 4720,
+    "generated_at": "2026-11-29T01:43:48Z",
+    "record_count": 4409,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/boletus-regineus.json": {
-   "bytes": 278705,
-   "modified": "2026-11-28T01:19:50.138Z",
+   "bytes": 274605,
+   "modified": "2026-11-29T01:44:01.832Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/boletus-regineus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:41Z",
-    "record_count": 5491,
+    "generated_at": "2026-11-29T01:43:48Z",
+    "record_count": 5383,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/butyriboletus-autumniregius.json": {
-   "bytes": 265735,
-   "modified": "2026-11-28T01:19:50.223Z",
+   "bytes": 265535,
+   "modified": "2026-11-29T01:44:01.893Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/butyriboletus-autumniregius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:42Z",
-    "record_count": 5316,
+    "generated_at": "2026-11-29T01:43:48Z",
+    "record_count": 5310,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/butyriboletus-querciregius.json": {
-   "bytes": 286601,
-   "modified": "2026-11-28T01:19:50.201Z",
+   "bytes": 279977,
+   "modified": "2026-11-29T01:44:01.879Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/butyriboletus-querciregius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:42Z",
-    "record_count": 5781,
+    "generated_at": "2026-11-29T01:43:48Z",
+    "record_count": 5736,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/caloboletus-rubripes.json": {
-   "bytes": 221986,
-   "modified": "2026-11-28T01:19:51.360Z",
+   "bytes": 218816,
+   "modified": "2026-11-29T01:44:02.584Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/caloboletus-rubripes.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:02Z",
-    "record_count": 4381,
+    "generated_at": "2026-11-29T01:43:56Z",
+    "record_count": 4310,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/cantharellus-californicus.json": {
-   "bytes": 307843,
-   "modified": "2026-11-28T01:19:50.008Z",
+   "bytes": 307045,
+   "modified": "2026-11-29T01:44:01.735Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/cantharellus-californicus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:38Z",
-    "record_count": 6143,
+    "generated_at": "2026-11-29T01:43:47Z",
+    "record_count": 6150,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/cantharellus-cascadensis.json": {
-   "bytes": 304090,
-   "modified": "2026-11-28T01:19:50.095Z",
+   "bytes": 305349,
+   "modified": "2026-11-29T01:44:01.800Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/cantharellus-cascadensis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:40Z",
-    "record_count": 6033,
-    "notes": "provenance read from the file itself (no .meta.json sidecar)"
-   }
-  },
-  "regions/point_reyes/habitat/cantharellus-formosus.json": {
-   "bytes": 276067,
-   "modified": "2026-11-28T01:19:50.028Z",
-   "meta": {
-    "dataset": "regions/point_reyes/habitat/cantharellus-formosus.json",
-    "sources": [],
-    "generated_at": "2026-11-28T01:12:39Z",
-    "record_count": 5467,
-    "notes": "provenance read from the file itself (no .meta.json sidecar)"
-   }
-  },
-  "regions/point_reyes/habitat/cantharellus-roseocanus.json": {
-   "bytes": 297267,
-   "modified": "2026-11-28T01:19:50.071Z",
-   "meta": {
-    "dataset": "regions/point_reyes/habitat/cantharellus-roseocanus.json",
-    "sources": [],
-    "generated_at": "2026-11-28T01:12:40Z",
+    "generated_at": "2026-11-29T01:43:47Z",
     "record_count": 6063,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
+  "regions/point_reyes/habitat/cantharellus-formosus.json": {
+   "bytes": 277638,
+   "modified": "2026-11-29T01:44:01.750Z",
+   "meta": {
+    "dataset": "regions/point_reyes/habitat/cantharellus-formosus.json",
+    "sources": [],
+    "generated_at": "2026-11-29T01:43:47Z",
+    "record_count": 5652,
+    "notes": "provenance read from the file itself (no .meta.json sidecar)"
+   }
+  },
+  "regions/point_reyes/habitat/cantharellus-roseocanus.json": {
+   "bytes": 298146,
+   "modified": "2026-11-29T01:44:01.783Z",
+   "meta": {
+    "dataset": "regions/point_reyes/habitat/cantharellus-roseocanus.json",
+    "sources": [],
+    "generated_at": "2026-11-29T01:43:47Z",
+    "record_count": 6086,
+    "notes": "provenance read from the file itself (no .meta.json sidecar)"
+   }
+  },
   "regions/point_reyes/habitat/cantharellus-subalbidus.json": {
-   "bytes": 291500,
-   "modified": "2026-11-28T01:19:50.050Z",
+   "bytes": 293484,
+   "modified": "2026-11-29T01:44:01.767Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/cantharellus-subalbidus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:39Z",
-    "record_count": 5943,
+    "generated_at": "2026-11-29T01:43:47Z",
+    "record_count": 6009,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/chlorophyllum-molybdites.json": {
-   "bytes": 272752,
-   "modified": "2026-11-28T01:19:51.171Z",
+   "bytes": 272273,
+   "modified": "2026-11-29T01:44:02.464Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/chlorophyllum-molybdites.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:58Z",
-    "record_count": 5670,
+    "generated_at": "2026-11-29T01:43:55Z",
+    "record_count": 5656,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/clitocybe-rivulosa.json": {
-   "bytes": 305021,
-   "modified": "2026-11-28T01:19:51.055Z",
+   "bytes": 304852,
+   "modified": "2026-11-29T01:44:02.416Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/clitocybe-rivulosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:56Z",
+    "generated_at": "2026-11-29T01:43:54Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/coprinus-comatus.json": {
-   "bytes": 304129,
-   "modified": "2026-11-28T01:19:50.749Z",
+   "bytes": 304253,
+   "modified": "2026-11-29T01:44:02.198Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/coprinus-comatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:50Z",
-    "record_count": 6145,
+    "generated_at": "2026-11-29T01:43:52Z",
+    "record_count": 6146,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/cortinarius-sect-orellani.json": {
-   "bytes": 296750,
-   "modified": "2026-11-28T01:19:51.193Z",
+   "bytes": 297084,
+   "modified": "2026-11-29T01:44:02.482Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/cortinarius-sect-orellani.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:58Z",
-    "record_count": 6060,
-    "notes": "provenance read from the file itself (no .meta.json sidecar)"
-   }
-  },
-  "regions/point_reyes/habitat/craterellus-calicornucopioides.json": {
-   "bytes": 133950,
-   "modified": "2026-11-28T01:19:50.243Z",
-   "meta": {
-    "dataset": "regions/point_reyes/habitat/craterellus-calicornucopioides.json",
-    "sources": [],
-    "generated_at": "2026-11-28T01:12:42Z",
-    "record_count": 2655,
-    "notes": "provenance read from the file itself (no .meta.json sidecar)"
-   }
-  },
-  "regions/point_reyes/habitat/craterellus-tubaeformis.json": {
-   "bytes": 59542,
-   "modified": "2026-11-28T01:19:50.256Z",
-   "meta": {
-    "dataset": "regions/point_reyes/habitat/craterellus-tubaeformis.json",
-    "sources": [],
-    "generated_at": "2026-11-28T01:12:42Z",
-    "record_count": 1247,
-    "notes": "provenance read from the file itself (no .meta.json sidecar)"
-   }
-  },
-  "regions/point_reyes/habitat/crucibulum-laeve.json": {
-   "bytes": 289537,
-   "modified": "2026-11-28T01:19:51.668Z",
-   "meta": {
-    "dataset": "regions/point_reyes/habitat/crucibulum-laeve.json",
-    "sources": [],
-    "generated_at": "2026-11-28T01:13:12Z",
-    "record_count": 5782,
-    "notes": "provenance read from the file itself (no .meta.json sidecar)"
-   }
-  },
-  "regions/point_reyes/habitat/cyathus-olla.json": {
-   "bytes": 297964,
-   "modified": "2026-11-28T01:19:51.701Z",
-   "meta": {
-    "dataset": "regions/point_reyes/habitat/cyathus-olla.json",
-    "sources": [],
-    "generated_at": "2026-11-28T01:13:14Z",
-    "record_count": 5960,
-    "notes": "provenance read from the file itself (no .meta.json sidecar)"
-   }
-  },
-  "regions/point_reyes/habitat/galerina-marginata.json": {
-   "bytes": 304439,
-   "modified": "2026-11-28T01:19:50.930Z",
-   "meta": {
-    "dataset": "regions/point_reyes/habitat/galerina-marginata.json",
-    "sources": [],
-    "generated_at": "2026-11-28T01:12:53Z",
+    "generated_at": "2026-11-29T01:43:55Z",
     "record_count": 6067,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
+  "regions/point_reyes/habitat/craterellus-calicornucopioides.json": {
+   "bytes": 100293,
+   "modified": "2026-11-29T01:44:01.902Z",
+   "meta": {
+    "dataset": "regions/point_reyes/habitat/craterellus-calicornucopioides.json",
+    "sources": [],
+    "generated_at": "2026-11-29T01:43:48Z",
+    "record_count": 2042,
+    "notes": "provenance read from the file itself (no .meta.json sidecar)"
+   }
+  },
+  "regions/point_reyes/habitat/craterellus-tubaeformis.json": {
+   "bytes": 28777,
+   "modified": "2026-11-29T01:44:01.908Z",
+   "meta": {
+    "dataset": "regions/point_reyes/habitat/craterellus-tubaeformis.json",
+    "sources": [],
+    "generated_at": "2026-11-29T01:43:48Z",
+    "record_count": 588,
+    "notes": "provenance read from the file itself (no .meta.json sidecar)"
+   }
+  },
+  "regions/point_reyes/habitat/crucibulum-laeve.json": {
+   "bytes": 289876,
+   "modified": "2026-11-29T01:44:02.848Z",
+   "meta": {
+    "dataset": "regions/point_reyes/habitat/crucibulum-laeve.json",
+    "sources": [],
+    "generated_at": "2026-11-29T01:43:59Z",
+    "record_count": 5808,
+    "notes": "provenance read from the file itself (no .meta.json sidecar)"
+   }
+  },
+  "regions/point_reyes/habitat/cyathus-olla.json": {
+   "bytes": 297323,
+   "modified": "2026-11-29T01:44:02.873Z",
+   "meta": {
+    "dataset": "regions/point_reyes/habitat/cyathus-olla.json",
+    "sources": [],
+    "generated_at": "2026-11-29T01:43:59Z",
+    "record_count": 5953,
+    "notes": "provenance read from the file itself (no .meta.json sidecar)"
+   }
+  },
+  "regions/point_reyes/habitat/galerina-marginata.json": {
+   "bytes": 299958,
+   "modified": "2026-11-29T01:44:02.329Z",
+   "meta": {
+    "dataset": "regions/point_reyes/habitat/galerina-marginata.json",
+    "sources": [],
+    "generated_at": "2026-11-29T01:43:53Z",
+    "record_count": 5989,
+    "notes": "provenance read from the file itself (no .meta.json sidecar)"
+   }
+  },
   "regions/point_reyes/habitat/geastrum-saccatum.json": {
-   "bytes": 289381,
-   "modified": "2026-11-28T01:19:51.646Z",
+   "bytes": 292496,
+   "modified": "2026-11-29T01:44:02.832Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/geastrum-saccatum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:11Z",
-    "record_count": 5779,
+    "generated_at": "2026-11-29T01:43:59Z",
+    "record_count": 5852,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/gliophorus-psittacinus.json": {
-   "bytes": 207730,
-   "modified": "2026-11-28T01:19:51.625Z",
+   "bytes": 195022,
+   "modified": "2026-11-29T01:44:02.816Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/gliophorus-psittacinus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:10Z",
-    "record_count": 4085,
+    "generated_at": "2026-11-29T01:43:59Z",
+    "record_count": 3816,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/gomphus-clavatus.json": {
-   "bytes": 93863,
-   "modified": "2026-11-28T01:19:50.676Z",
+   "bytes": 54899,
+   "modified": "2026-11-29T01:44:02.147Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/gomphus-clavatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:49Z",
-    "record_count": 1297,
+    "generated_at": "2026-11-29T01:43:51Z",
+    "record_count": 1171,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/gyromitra-esculenta.json": {
    "bytes": 92051,
-   "modified": "2026-11-28T01:19:51.006Z",
+   "modified": "2026-11-29T01:44:02.384Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/gyromitra-esculenta.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:55Z",
+    "generated_at": "2026-11-29T01:43:54Z",
     "record_count": 1490,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hebeloma-crustuliniforme.json": {
-   "bytes": 307163,
-   "modified": "2026-11-28T01:19:51.429Z",
+   "bytes": 307270,
+   "modified": "2026-11-29T01:44:02.636Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hebeloma-crustuliniforme.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:04Z",
-    "record_count": 6149,
+    "generated_at": "2026-11-29T01:43:57Z",
+    "record_count": 6150,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hericium-abietis.json": {
-   "bytes": 231195,
-   "modified": "2026-11-28T01:19:50.515Z",
+   "bytes": 227590,
+   "modified": "2026-11-29T01:44:02.051Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hericium-abietis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:46Z",
-    "record_count": 4500,
+    "generated_at": "2026-11-29T01:43:50Z",
+    "record_count": 4420,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hericium-coralloides.json": {
-   "bytes": 217339,
-   "modified": "2026-11-28T01:19:50.543Z",
+   "bytes": 215729,
+   "modified": "2026-11-29T01:44:02.064Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hericium-coralloides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:46Z",
-    "record_count": 4226,
+    "generated_at": "2026-11-29T01:43:50Z",
+    "record_count": 4223,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hericium-erinaceus.json": {
-   "bytes": 187160,
-   "modified": "2026-11-28T01:19:50.491Z",
+   "bytes": 186090,
+   "modified": "2026-11-29T01:44:02.039Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hericium-erinaceus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:45Z",
-    "record_count": 3425,
+    "generated_at": "2026-11-29T01:43:50Z",
+    "record_count": 3436,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hydnum-oregonense.json": {
-   "bytes": 46988,
-   "modified": "2026-11-28T01:19:50.267Z",
+   "bytes": 45825,
+   "modified": "2026-11-29T01:44:01.914Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hydnum-oregonense.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:43Z",
-    "record_count": 909,
+    "generated_at": "2026-11-29T01:43:48Z",
+    "record_count": 880,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hydnum-washingtonianum.json": {
-   "bytes": 181427,
-   "modified": "2026-11-28T01:19:50.285Z",
+   "bytes": 167384,
+   "modified": "2026-11-29T01:44:01.924Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hydnum-washingtonianum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:43Z",
-    "record_count": 3293,
+    "generated_at": "2026-11-29T01:43:49Z",
+    "record_count": 2977,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hygrocybe-coccinea.json": {
-   "bytes": 270769,
-   "modified": "2026-11-28T01:19:51.609Z",
+   "bytes": 278836,
+   "modified": "2026-11-29T01:44:02.804Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hygrocybe-coccinea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:09Z",
-    "record_count": 5460,
+    "generated_at": "2026-11-29T01:43:58Z",
+    "record_count": 5667,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hygrocybe-singeri.json": {
-   "bytes": 296809,
-   "modified": "2026-11-28T01:19:51.588Z",
+   "bytes": 295956,
+   "modified": "2026-11-29T01:44:02.755Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hygrocybe-singeri.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:08Z",
-    "record_count": 6128,
+    "generated_at": "2026-11-29T01:43:58Z",
+    "record_count": 6125,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hygrophoropsis-aurantiaca.json": {
-   "bytes": 277446,
-   "modified": "2026-11-28T01:19:51.238Z",
+   "bytes": 278804,
+   "modified": "2026-11-29T01:44:02.515Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hygrophoropsis-aurantiaca.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:59Z",
-    "record_count": 5546,
+    "generated_at": "2026-11-29T01:43:55Z",
+    "record_count": 5578,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hypholoma-fasciculare.json": {
-   "bytes": 305785,
-   "modified": "2026-11-28T01:19:51.469Z",
+   "bytes": 304899,
+   "modified": "2026-11-29T01:44:02.665Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hypholoma-fasciculare.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:04Z",
+    "generated_at": "2026-11-29T01:43:57Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/hypomyces-lactifluorum.json": {
-   "bytes": 283534,
-   "modified": "2026-11-28T01:19:50.389Z",
+   "bytes": 285060,
+   "modified": "2026-11-29T01:44:01.991Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/hypomyces-lactifluorum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:44Z",
-    "record_count": 6017,
+    "generated_at": "2026-11-29T01:43:49Z",
+    "record_count": 6000,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/inocybe-geophylla.json": {
-   "bytes": 293068,
-   "modified": "2026-11-28T01:19:51.111Z",
+   "bytes": 297567,
+   "modified": "2026-11-29T01:44:02.449Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/inocybe-geophylla.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:57Z",
-    "record_count": 6034,
+    "generated_at": "2026-11-29T01:43:55Z",
+    "record_count": 6143,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/lactarius-rubidus.json": {
-   "bytes": 302033,
-   "modified": "2026-11-28T01:19:50.310Z",
+   "bytes": 301888,
+   "modified": "2026-11-29T01:44:01.940Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/lactarius-rubidus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:43Z",
-    "record_count": 6115,
+    "generated_at": "2026-11-29T01:43:49Z",
+    "record_count": 6118,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/lactarius-rufulus.json": {
-   "bytes": 300843,
-   "modified": "2026-11-28T01:19:50.337Z",
+   "bytes": 299883,
+   "modified": "2026-11-29T01:44:01.957Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/lactarius-rufulus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:43Z",
-    "record_count": 6117,
+    "generated_at": "2026-11-29T01:43:49Z",
+    "record_count": 6111,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/lactarius-xanthogalactus.json": {
-   "bytes": 304785,
-   "modified": "2026-11-28T01:19:51.516Z",
+   "bytes": 303900,
+   "modified": "2026-11-29T01:44:02.699Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/lactarius-xanthogalactus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:06Z",
-    "record_count": 6108,
+    "generated_at": "2026-11-29T01:43:57Z",
+    "record_count": 6107,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/laetiporus-gilbertsonii.json": {
-   "bytes": 286413,
-   "modified": "2026-11-28T01:19:50.664Z",
+   "bytes": 286217,
+   "modified": "2026-11-29T01:44:02.140Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/laetiporus-gilbertsonii.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:48Z",
-    "record_count": 5842,
+    "generated_at": "2026-11-29T01:43:51Z",
+    "record_count": 5840,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/leccinum-manzanitae.json": {
-   "bytes": 171122,
-   "modified": "2026-11-28T01:19:51.735Z",
+   "bytes": 133640,
+   "modified": "2026-11-29T01:44:02.901Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/leccinum-manzanitae.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:16Z",
-    "record_count": 3209,
+    "generated_at": "2026-11-29T01:44:00Z",
+    "record_count": 2440,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/lepiota-castanea.json": {
-   "bytes": 262870,
-   "modified": "2026-11-28T01:19:50.995Z",
+   "bytes": 257294,
+   "modified": "2026-11-29T01:44:02.376Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/lepiota-castanea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:55Z",
-    "record_count": 5286,
+    "generated_at": "2026-11-29T01:43:54Z",
+    "record_count": 5154,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/lepiota-subincarnata.json": {
-   "bytes": 301617,
-   "modified": "2026-11-28T01:19:50.974Z",
+   "bytes": 300354,
+   "modified": "2026-11-29T01:44:02.361Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/lepiota-subincarnata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:54Z",
+    "generated_at": "2026-11-29T01:43:53Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/lycoperdon-perlatum.json": {
-   "bytes": 304450,
-   "modified": "2026-11-28T01:19:51.721Z",
+   "bytes": 304324,
+   "modified": "2026-11-29T01:44:02.890Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/lycoperdon-perlatum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:15Z",
-    "record_count": 6151,
+    "generated_at": "2026-11-29T01:43:59Z",
+    "record_count": 6148,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/morchella-importuna.json": {
-   "bytes": 88865,
-   "modified": "2026-11-28T01:19:50.617Z",
+   "bytes": 89579,
+   "modified": "2026-11-29T01:44:02.113Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/morchella-importuna.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:48Z",
-    "record_count": 1919,
+    "generated_at": "2026-11-29T01:43:51Z",
+    "record_count": 1934,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/morchella-rufobrunnea.json": {
-   "bytes": 49276,
-   "modified": "2026-11-28T01:19:50.606Z",
+   "bytes": 48383,
+   "modified": "2026-11-29T01:44:02.105Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/morchella-rufobrunnea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:48Z",
-    "record_count": 1021,
+    "generated_at": "2026-11-29T01:43:51Z",
+    "record_count": 1001,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/nidula-niveotomentosa.json": {
-   "bytes": 101693,
-   "modified": "2026-11-28T01:19:51.679Z",
+   "bytes": 102967,
+   "modified": "2026-11-29T01:44:02.858Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/nidula-niveotomentosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:13Z",
-    "record_count": 2099,
+    "generated_at": "2026-11-29T01:43:59Z",
+    "record_count": 2138,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/omphalotus-olivascens.json": {
-   "bytes": 252779,
-   "modified": "2026-11-28T01:19:51.216Z",
+   "bytes": 268906,
+   "modified": "2026-11-29T01:44:02.499Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/omphalotus-olivascens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:59Z",
-    "record_count": 4891,
+    "generated_at": "2026-11-29T01:43:55Z",
+    "record_count": 5281,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/paxillus-involutus.json": {
-   "bytes": 298653,
-   "modified": "2026-11-28T01:19:51.032Z",
+   "bytes": 304568,
+   "modified": "2026-11-29T01:44:02.400Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/paxillus-involutus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:56Z",
-    "record_count": 5990,
+    "generated_at": "2026-11-29T01:43:54Z",
+    "record_count": 6118,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/pholiotina-rugosa.json": {
-   "bytes": 304804,
-   "modified": "2026-11-28T01:19:50.951Z",
+   "bytes": 302992,
+   "modified": "2026-11-29T01:44:02.346Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/pholiotina-rugosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:54Z",
-    "record_count": 6086,
+    "generated_at": "2026-11-29T01:43:53Z",
+    "record_count": 6058,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/pleurotus-ostreatus.json": {
-   "bytes": 306974,
-   "modified": "2026-11-28T01:19:50.569Z",
+   "bytes": 305689,
+   "modified": "2026-11-29T01:44:02.081Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/pleurotus-ostreatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:47Z",
+    "generated_at": "2026-11-29T01:43:50Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/pleurotus-pulmonarius.json": {
-   "bytes": 306310,
-   "modified": "2026-11-28T01:19:50.594Z",
+   "bytes": 305325,
+   "modified": "2026-11-29T01:44:02.098Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/pleurotus-pulmonarius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:47Z",
-    "record_count": 6134,
+    "generated_at": "2026-11-29T01:43:50Z",
+    "record_count": 6137,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/pseudosperma-sororium.json": {
-   "bytes": 303308,
-   "modified": "2026-11-28T01:19:51.085Z",
+   "bytes": 300476,
+   "modified": "2026-11-29T01:44:02.433Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/pseudosperma-sororium.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:56Z",
-    "record_count": 6090,
+    "generated_at": "2026-11-29T01:43:54Z",
+    "record_count": 6021,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/ramaria-araiospora.json": {
-   "bytes": 26205,
-   "modified": "2026-11-28T01:19:51.566Z",
+   "bytes": 55321,
+   "modified": "2026-11-29T01:44:02.739Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/ramaria-araiospora.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:08Z",
-    "record_count": 529,
+    "generated_at": "2026-11-29T01:43:58Z",
+    "record_count": 1189,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/rubroboletus-eastwoodiae.json": {
-   "bytes": 269560,
-   "modified": "2026-11-28T01:19:51.275Z",
+   "bytes": 253242,
+   "modified": "2026-11-29T01:44:02.537Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/rubroboletus-eastwoodiae.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:00Z",
-    "record_count": 5280,
+    "generated_at": "2026-11-29T01:43:56Z",
+    "record_count": 5143,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/rubroboletus-pulcherrimus.json": {
-   "bytes": 297019,
-   "modified": "2026-11-28T01:19:51.301Z",
+   "bytes": 295761,
+   "modified": "2026-11-29T01:44:02.553Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/rubroboletus-pulcherrimus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:01Z",
-    "record_count": 6085,
+    "generated_at": "2026-11-29T01:43:56Z",
+    "record_count": 6075,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/russula-brevipes.json": {
-   "bytes": 307136,
-   "modified": "2026-11-28T01:19:50.425Z",
+   "bytes": 307268,
+   "modified": "2026-11-29T01:44:02.008Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/russula-brevipes.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:44Z",
-    "record_count": 6067,
+    "generated_at": "2026-11-29T01:43:49Z",
+    "record_count": 6074,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/russula-cremoricolor.json": {
-   "bytes": 298630,
-   "modified": "2026-11-28T01:19:51.494Z",
+   "bytes": 298279,
+   "modified": "2026-11-29T01:44:02.681Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/russula-cremoricolor.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:05Z",
-    "record_count": 6112,
+    "generated_at": "2026-11-29T01:43:57Z",
+    "record_count": 6120,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/russula-xerampelina.json": {
-   "bytes": 303574,
-   "modified": "2026-11-28T01:19:50.455Z",
+   "bytes": 303714,
+   "modified": "2026-11-29T01:44:02.025Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/russula-xerampelina.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:45Z",
-    "record_count": 6111,
+    "generated_at": "2026-11-29T01:43:50Z",
+    "record_count": 6127,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/scleroderma-cepa.json": {
-   "bytes": 193310,
-   "modified": "2026-11-28T01:19:51.447Z",
+   "bytes": 193207,
+   "modified": "2026-11-29T01:44:02.648Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/scleroderma-cepa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:04Z",
+    "generated_at": "2026-11-29T01:43:57Z",
     "record_count": 4127,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/sparassis-radicata.json": {
-   "bytes": 227251,
-   "modified": "2026-11-28T01:19:50.641Z",
+   "bytes": 211507,
+   "modified": "2026-11-29T01:44:02.125Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/sparassis-radicata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:48Z",
-    "record_count": 4310,
+    "generated_at": "2026-11-29T01:43:51Z",
+    "record_count": 3955,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/suillellus-amygdalinus.json": {
-   "bytes": 288368,
-   "modified": "2026-11-28T01:19:51.336Z",
+   "bytes": 287114,
+   "modified": "2026-11-29T01:44:02.571Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/suillellus-amygdalinus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:02Z",
-    "record_count": 5724,
+    "generated_at": "2026-11-29T01:43:56Z",
+    "record_count": 5701,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/suillus-caerulescens.json": {
-   "bytes": 306328,
-   "modified": "2026-11-28T01:19:51.798Z",
+   "bytes": 306459,
+   "modified": "2026-11-29T01:44:02.951Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/suillus-caerulescens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:18Z",
-    "record_count": 5966,
+    "generated_at": "2026-11-29T01:44:00Z",
+    "record_count": 5967,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/suillus-fuscotomentosus.json": {
-   "bytes": 306322,
-   "modified": "2026-11-28T01:19:51.776Z",
+   "bytes": 306333,
+   "modified": "2026-11-29T01:44:02.934Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/suillus-fuscotomentosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:18Z",
-    "record_count": 6135,
+    "generated_at": "2026-11-29T01:44:00Z",
+    "record_count": 6134,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/suillus-lakei.json": {
-   "bytes": 307131,
-   "modified": "2026-11-28T01:19:51.822Z",
+   "bytes": 306566,
+   "modified": "2026-11-29T01:44:02.967Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/suillus-lakei.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:19Z",
-    "record_count": 6085,
+    "generated_at": "2026-11-29T01:44:00Z",
+    "record_count": 6077,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/suillus-pungens.json": {
-   "bytes": 307906,
-   "modified": "2026-11-28T01:19:51.755Z",
+   "bytes": 308175,
+   "modified": "2026-11-29T01:44:02.917Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/suillus-pungens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:17Z",
-    "record_count": 6112,
+    "generated_at": "2026-11-29T01:44:00Z",
+    "record_count": 6121,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/summary.json": {
-   "bytes": 163497,
-   "modified": "2026-11-28T01:19:51.867Z",
+   "bytes": 164457,
+   "modified": "2026-11-29T01:44:03.004Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/summary.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:19:51Z",
+    "generated_at": "2026-11-29T01:44:03Z",
     "record_count": 84,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/trametes-versicolor.json": {
-   "bytes": 301477,
-   "modified": "2026-11-28T01:19:51.557Z",
+   "bytes": 299957,
+   "modified": "2026-11-29T01:44:02.732Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/trametes-versicolor.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:08Z",
+    "generated_at": "2026-11-29T01:43:58Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/tricholoma-murrillianum.json": {
-   "bytes": 307083,
-   "modified": "2026-11-28T01:19:50.365Z",
+   "bytes": 306788,
+   "modified": "2026-11-29T01:44:01.974Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/tricholoma-murrillianum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:12:44Z",
+    "generated_at": "2026-11-29T01:43:49Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/tricholoma-pardinum.json": {
-   "bytes": 298996,
-   "modified": "2026-11-28T01:19:51.536Z",
+   "bytes": 298959,
+   "modified": "2026-11-29T01:44:02.715Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/tricholoma-pardinum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:06Z",
+    "generated_at": "2026-11-29T01:43:58Z",
     "record_count": 6151,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/turbinellus-floccosus.json": {
-   "bytes": 70619,
-   "modified": "2026-11-28T01:19:51.250Z",
+   "bytes": 71913,
+   "modified": "2026-11-29T01:44:02.523Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/turbinellus-floccosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:00Z",
-    "record_count": 1529,
+    "generated_at": "2026-11-29T01:43:55Z",
+    "record_count": 1545,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/xerocomellus-atropurpureus.json": {
-   "bytes": 312627,
-   "modified": "2026-11-28T01:19:51.844Z",
+   "bytes": 313032,
+   "modified": "2026-11-29T01:44:02.985Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/xerocomellus-atropurpureus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:19Z",
-    "record_count": 6127,
+    "generated_at": "2026-11-29T01:44:00Z",
+    "record_count": 6136,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/point_reyes/habitat/xerocomellus-dryophilus.json": {
-   "bytes": 308119,
-   "modified": "2026-11-28T01:19:51.865Z",
+   "bytes": 306417,
+   "modified": "2026-11-29T01:44:03.002Z",
    "meta": {
     "dataset": "regions/point_reyes/habitat/xerocomellus-dryophilus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:20Z",
-    "record_count": 6136,
+    "generated_at": "2026-11-29T01:44:01Z",
+    "record_count": 6107,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
@@ -6084,8 +6084,8 @@
    "meta": null
   },
   "regions/point_reyes/trail_graph.json": {
-   "bytes": 916077,
-   "modified": "2026-11-28T00:52:32.765Z",
+   "bytes": 914466,
+   "modified": "2026-11-29T01:37:37.083Z",
    "meta": {
     "dataset": "trail_graph:point_reyes",
     "sources": [
@@ -6111,24 +6111,24 @@
       "name": "USGS 3DEP DEM (point_reyes_dem.tif, GIS agent)",
       "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
       "license": "Public domain (U.S. Government work, USGS)",
-      "retrieved_at": "2026-11-28T00:52:29Z"
+      "retrieved_at": "2026-11-29T01:37:35Z"
      },
      {
       "name": "Vegetation polygons (data/processed/vegetation/point_reyes.parquet, GIS agent)",
       "url": "",
       "license": "see vegetation meta",
-      "retrieved_at": "2026-11-28T00:52:31Z"
+      "retrieved_at": "2026-11-29T01:37:36Z"
      },
      {
       "name": "Management units (data/processed/boundaries/point_reyes.parquet, GIS agent)",
       "url": "",
       "license": "see boundaries meta",
-      "retrieved_at": "2026-11-28T00:52:32Z"
+      "retrieved_at": "2026-11-29T01:37:37Z"
      }
     ],
-    "generated_at": "2026-11-28T00:52:32Z",
+    "generated_at": "2026-11-29T01:37:37Z",
     "record_count": 1199,
-    "notes": "1066 nodes, 1199 edges, 60 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (point_reyes_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"point_reyes.parquet\", \"enriched_at\": \"2026-11-28T00:52:32Z\"}"
+    "notes": "1066 nodes, 1199 edges, 60 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (point_reyes_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"point_reyes.parquet\", \"enriched_at\": \"2026-11-29T01:37:37Z\"}"
    }
   },
   "regions/point_reyes/trail_labels.geojson": {
@@ -6151,7 +6151,7 @@
   },
   "regions/point_reyes/trails.geojson": {
    "bytes": 928218,
-   "modified": "2026-11-28T00:52:32.783Z",
+   "modified": "2026-11-29T01:37:37.098Z",
    "meta": {
     "dataset": "trails:point_reyes",
     "sources": [
@@ -6174,7 +6174,7 @@
       "retrieved_at": "2026-11-27T21:18:50Z"
      }
     ],
-    "generated_at": "2026-11-28T00:52:32Z",
+    "generated_at": "2026-11-29T01:37:37Z",
     "record_count": 1316,
     "notes": "Display geometry (OSM ways). Non-routable ways (informal, abandoned, no foot access, unconnected) kept and flagged with routable=false."
    }
@@ -6311,8 +6311,8 @@
    }
   },
   "regions/point_reyes/vegetation.pmtiles": {
-   "bytes": 26688395,
-   "modified": "2026-11-27T22:36:07.080Z",
+   "bytes": 26679353,
+   "modified": "2026-11-29T01:36:18.660Z",
    "meta": {
     "dataset": "point_reyes vegetation polygons (layer 'veg')",
     "sources": [
@@ -6331,7 +6331,7 @@
       "retrieved_at": "2026-11-27T22:18:06Z"
      }
     ],
-    "generated_at": "2026-11-27T22:36:07Z",
+    "generated_at": "2026-11-29T01:36:18Z",
     "record_count": 42792,
     "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 2 m."
    }
@@ -6415,8 +6415,8 @@
    }
   },
   "regions/salt_point/cells.json": {
-   "bytes": 353555,
-   "modified": "2026-11-27T22:39:57.776Z",
+   "bytes": 359371,
+   "modified": "2026-11-29T01:37:09.156Z",
    "meta": {
     "dataset": "salt_point H3 res-9 static cell features",
     "sources": [
@@ -6458,7 +6458,7 @@
       "retrieved_at": "2026-11-27"
      }
     ],
-    "generated_at": "2026-11-27T22:39:57Z",
+    "generated_at": "2026-11-29T01:37:09Z",
     "record_count": 1443,
     "notes": "Zonal stats from 49 res-11 sample points per cell. dist_coast_m to Pacific/bay/tidal-estuary shoreline (county shoreline + fine-scale-map water). canopy_pct = NLCD/USFS TCC 2021 (30 m)."
    }
@@ -6482,937 +6482,937 @@
    }
   },
   "regions/salt_point/habitat/agaricus-augustus.json": {
-   "bytes": 89450,
-   "modified": "2026-11-28T02:09:04.503Z",
+   "bytes": 89480,
+   "modified": "2026-11-29T01:44:12.861Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/agaricus-augustus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:38Z",
+    "generated_at": "2026-11-29T01:44:06Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/agaricus-californicus.json": {
-   "bytes": 97853,
-   "modified": "2026-11-28T02:09:04.855Z",
+   "bytes": 97750,
+   "modified": "2026-11-29T01:44:13.043Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/agaricus-californicus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:50Z",
+    "generated_at": "2026-11-29T01:44:09Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/agaricus-xanthodermus.json": {
-   "bytes": 97727,
-   "modified": "2026-11-28T02:09:04.843Z",
+   "bytes": 97543,
+   "modified": "2026-11-29T01:44:13.036Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/agaricus-xanthodermus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:49Z",
-    "record_count": 1443,
+    "generated_at": "2026-11-29T01:44:09Z",
+    "record_count": 1439,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/amanita-aprica.json": {
    "bytes": 59692,
-   "modified": "2026-11-28T02:09:04.600Z",
+   "modified": "2026-11-29T01:44:12.911Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/amanita-aprica.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:42Z",
+    "generated_at": "2026-11-29T01:44:07Z",
     "record_count": 826,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/amanita-calyptroderma.json": {
-   "bytes": 96547,
-   "modified": "2026-11-28T02:09:04.493Z",
+   "bytes": 96254,
+   "modified": "2026-11-29T01:44:12.854Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/amanita-calyptroderma.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:38Z",
+    "generated_at": "2026-11-29T01:44:06Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/amanita-muscaria-var-flavivolvata.json": {
-   "bytes": 98628,
-   "modified": "2026-11-28T02:09:04.581Z",
+   "bytes": 98755,
+   "modified": "2026-11-29T01:44:12.900Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/amanita-muscaria-var-flavivolvata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:41Z",
+    "generated_at": "2026-11-29T01:44:07Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/amanita-ocreata.json": {
-   "bytes": 79803,
-   "modified": "2026-11-28T02:09:04.554Z",
+   "bytes": 76158,
+   "modified": "2026-11-29T01:44:12.887Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/amanita-ocreata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:40Z",
-    "record_count": 1322,
+    "generated_at": "2026-11-29T01:44:07Z",
+    "record_count": 1312,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/amanita-pantherinoides.json": {
-   "bytes": 91982,
-   "modified": "2026-11-28T02:09:04.592Z",
+   "bytes": 91961,
+   "modified": "2026-11-29T01:44:12.906Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/amanita-pantherinoides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:41Z",
-    "record_count": 1439,
+    "generated_at": "2026-11-29T01:44:07Z",
+    "record_count": 1441,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/amanita-phalloides.json": {
-   "bytes": 82183,
-   "modified": "2026-11-28T02:09:04.544Z",
+   "bytes": 82606,
+   "modified": "2026-11-29T01:44:12.881Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/amanita-phalloides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:40Z",
-    "record_count": 1062,
+    "generated_at": "2026-11-29T01:44:06Z",
+    "record_count": 1071,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/amanita-smithiana.json": {
-   "bytes": 98412,
-   "modified": "2026-11-28T02:09:04.566Z",
+   "bytes": 98338,
+   "modified": "2026-11-29T01:44:12.893Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/amanita-smithiana.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:41Z",
+    "generated_at": "2026-11-29T01:44:07Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/armillaria-mellea.json": {
-   "bytes": 99063,
-   "modified": "2026-11-28T02:09:04.533Z",
+   "bytes": 98588,
+   "modified": "2026-11-29T01:44:12.875Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/armillaria-mellea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:39Z",
+    "generated_at": "2026-11-29T01:44:06Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/boletus-barrowsii.json": {
-   "bytes": 92177,
-   "modified": "2026-11-28T02:09:04.259Z",
+   "bytes": 90817,
+   "modified": "2026-11-29T01:44:12.692Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/boletus-barrowsii.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:31Z",
-    "record_count": 1443,
+    "generated_at": "2026-11-29T01:44:04Z",
+    "record_count": 1438,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/boletus-edulis-var-grandedulis.json": {
-   "bytes": 94141,
-   "modified": "2026-11-28T02:09:04.210Z",
+   "bytes": 95195,
+   "modified": "2026-11-29T01:44:12.672Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/boletus-edulis-var-grandedulis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:30Z",
-    "record_count": 1369,
+    "generated_at": "2026-11-29T01:44:03Z",
+    "record_count": 1393,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/boletus-fibrillosus.json": {
-   "bytes": 99017,
-   "modified": "2026-11-28T02:09:04.244Z",
+   "bytes": 98715,
+   "modified": "2026-11-29T01:44:12.685Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/boletus-fibrillosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:31Z",
-    "record_count": 1433,
+    "generated_at": "2026-11-29T01:44:03Z",
+    "record_count": 1423,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/boletus-regineus.json": {
-   "bytes": 99915,
-   "modified": "2026-11-28T02:09:04.224Z",
+   "bytes": 99839,
+   "modified": "2026-11-29T01:44:12.679Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/boletus-regineus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:31Z",
+    "generated_at": "2026-11-29T01:44:03Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/butyriboletus-autumniregius.json": {
-   "bytes": 96980,
-   "modified": "2026-11-28T02:09:04.284Z",
+   "bytes": 96829,
+   "modified": "2026-11-29T01:44:12.703Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/butyriboletus-autumniregius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:32Z",
-    "record_count": 1424,
+    "generated_at": "2026-11-29T01:44:04Z",
+    "record_count": 1422,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/butyriboletus-querciregius.json": {
-   "bytes": 82725,
-   "modified": "2026-11-28T02:09:04.270Z",
+   "bytes": 79523,
+   "modified": "2026-11-29T01:44:12.697Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/butyriboletus-querciregius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:32Z",
-    "record_count": 1383,
+    "generated_at": "2026-11-29T01:44:04Z",
+    "record_count": 1386,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/caloboletus-rubripes.json": {
-   "bytes": 92653,
-   "modified": "2026-11-28T02:09:04.832Z",
+   "bytes": 92303,
+   "modified": "2026-11-29T01:44:13.030Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/caloboletus-rubripes.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:49Z",
-    "record_count": 1385,
+    "generated_at": "2026-11-29T01:44:09Z",
+    "record_count": 1377,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/cantharellus-californicus.json": {
-   "bytes": 98206,
-   "modified": "2026-11-28T02:09:04.158Z",
+   "bytes": 97743,
+   "modified": "2026-11-29T01:44:12.643Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/cantharellus-californicus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:28Z",
+    "generated_at": "2026-11-29T01:44:03Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/cantharellus-cascadensis.json": {
-   "bytes": 98405,
-   "modified": "2026-11-28T02:09:04.199Z",
+   "bytes": 98355,
+   "modified": "2026-11-29T01:44:12.667Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/cantharellus-cascadensis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:30Z",
+    "generated_at": "2026-11-29T01:44:03Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/cantharellus-formosus.json": {
-   "bytes": 91376,
-   "modified": "2026-11-28T02:09:04.168Z",
+   "bytes": 91244,
+   "modified": "2026-11-29T01:44:12.649Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/cantharellus-formosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:29Z",
-    "record_count": 1438,
+    "generated_at": "2026-11-29T01:44:03Z",
+    "record_count": 1440,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/cantharellus-roseocanus.json": {
-   "bytes": 96632,
-   "modified": "2026-11-28T02:09:04.187Z",
+   "bytes": 96814,
+   "modified": "2026-11-29T01:44:12.661Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/cantharellus-roseocanus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:30Z",
+    "generated_at": "2026-11-29T01:44:03Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/cantharellus-subalbidus.json": {
-   "bytes": 97087,
-   "modified": "2026-11-28T02:09:04.177Z",
+   "bytes": 97059,
+   "modified": "2026-11-29T01:44:12.655Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/cantharellus-subalbidus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:29Z",
+    "generated_at": "2026-11-29T01:44:03Z",
     "record_count": 1441,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/chlorophyllum-molybdites.json": {
-   "bytes": 56201,
-   "modified": "2026-11-28T02:09:04.697Z",
+   "bytes": 55471,
+   "modified": "2026-11-29T01:44:12.973Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/chlorophyllum-molybdites.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:46Z",
-    "record_count": 1094,
+    "generated_at": "2026-11-29T01:44:08Z",
+    "record_count": 1081,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/clitocybe-rivulosa.json": {
-   "bytes": 96051,
-   "modified": "2026-11-28T02:09:04.670Z",
+   "bytes": 95934,
+   "modified": "2026-11-29T01:44:12.955Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/clitocybe-rivulosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:45Z",
+    "generated_at": "2026-11-29T01:44:08Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/coprinus-comatus.json": {
-   "bytes": 97365,
-   "modified": "2026-11-28T02:09:04.520Z",
+   "bytes": 97456,
+   "modified": "2026-11-29T01:44:12.868Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/coprinus-comatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:39Z",
-    "record_count": 1439,
+    "generated_at": "2026-11-29T01:44:06Z",
+    "record_count": 1440,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/cortinarius-sect-orellani.json": {
-   "bytes": 96875,
-   "modified": "2026-11-28T02:09:04.706Z",
+   "bytes": 96803,
+   "modified": "2026-11-29T01:44:12.980Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/cortinarius-sect-orellani.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:47Z",
-    "record_count": 1439,
+    "generated_at": "2026-11-29T01:44:08Z",
+    "record_count": 1437,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/craterellus-calicornucopioides.json": {
-   "bytes": 89843,
-   "modified": "2026-11-28T02:09:04.293Z",
+   "bytes": 88015,
+   "modified": "2026-11-29T01:44:12.709Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/craterellus-calicornucopioides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:32Z",
-    "record_count": 1367,
+    "generated_at": "2026-11-29T01:44:04Z",
+    "record_count": 1316,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/craterellus-tubaeformis.json": {
-   "bytes": 74435,
-   "modified": "2026-11-28T02:09:04.314Z",
+   "bytes": 66279,
+   "modified": "2026-11-29T01:44:12.715Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/craterellus-tubaeformis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:32Z",
-    "record_count": 1061,
+    "generated_at": "2026-11-29T01:44:04Z",
+    "record_count": 878,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/crucibulum-laeve.json": {
-   "bytes": 86469,
-   "modified": "2026-11-28T02:09:05.001Z",
+   "bytes": 86696,
+   "modified": "2026-11-29T01:44:13.133Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/crucibulum-laeve.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:55Z",
-    "record_count": 1304,
+    "generated_at": "2026-11-29T01:44:11Z",
+    "record_count": 1310,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/cyathus-olla.json": {
-   "bytes": 69362,
-   "modified": "2026-11-28T02:09:05.025Z",
+   "bytes": 67696,
+   "modified": "2026-11-29T01:44:13.144Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/cyathus-olla.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:56Z",
-    "record_count": 1280,
+    "generated_at": "2026-11-29T01:44:11Z",
+    "record_count": 1268,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/galerina-marginata.json": {
-   "bytes": 97471,
-   "modified": "2026-11-28T02:09:04.611Z",
+   "bytes": 96759,
+   "modified": "2026-11-29T01:44:12.918Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/galerina-marginata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:42Z",
-    "record_count": 1442,
+    "generated_at": "2026-11-29T01:44:07Z",
+    "record_count": 1441,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/geastrum-saccatum.json": {
-   "bytes": 95036,
-   "modified": "2026-11-28T02:09:04.991Z",
+   "bytes": 95286,
+   "modified": "2026-11-29T01:44:13.126Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/geastrum-saccatum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:55Z",
-    "record_count": 1420,
+    "generated_at": "2026-11-29T01:44:11Z",
+    "record_count": 1427,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/gliophorus-psittacinus.json": {
-   "bytes": 87019,
-   "modified": "2026-11-28T02:09:04.980Z",
+   "bytes": 87168,
+   "modified": "2026-11-29T01:44:13.118Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/gliophorus-psittacinus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:54Z",
-    "record_count": 1376,
+    "generated_at": "2026-11-29T01:44:10Z",
+    "record_count": 1380,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/gomphus-clavatus.json": {
-   "bytes": 86730,
-   "modified": "2026-11-28T02:09:04.482Z",
+   "bytes": 83831,
+   "modified": "2026-11-29T01:44:12.847Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/gomphus-clavatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:38Z",
-    "record_count": 1196,
+    "generated_at": "2026-11-29T01:44:06Z",
+    "record_count": 1131,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/gyromitra-esculenta.json": {
-   "bytes": 83556,
-   "modified": "2026-11-28T02:09:04.651Z",
+   "bytes": 83552,
+   "modified": "2026-11-29T01:44:12.942Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/gyromitra-esculenta.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:44Z",
+    "generated_at": "2026-11-29T01:44:08Z",
     "record_count": 1320,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hebeloma-crustuliniforme.json": {
-   "bytes": 98619,
-   "modified": "2026-11-28T02:09:04.869Z",
+   "bytes": 98453,
+   "modified": "2026-11-29T01:44:13.049Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hebeloma-crustuliniforme.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:51Z",
+    "generated_at": "2026-11-29T01:44:09Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hericium-abietis.json": {
-   "bytes": 98498,
-   "modified": "2026-11-28T02:09:04.405Z",
+   "bytes": 98415,
+   "modified": "2026-11-29T01:44:12.805Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hericium-abietis.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:36Z",
-    "record_count": 1434,
+    "generated_at": "2026-11-29T01:44:05Z",
+    "record_count": 1432,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hericium-coralloides.json": {
-   "bytes": 68599,
-   "modified": "2026-11-28T02:09:04.419Z",
+   "bytes": 68510,
+   "modified": "2026-11-29T01:44:12.810Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hericium-coralloides.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:36Z",
-    "record_count": 1066,
+    "generated_at": "2026-11-29T01:44:05Z",
+    "record_count": 1071,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hericium-erinaceus.json": {
-   "bytes": 58707,
-   "modified": "2026-11-28T02:09:04.395Z",
+   "bytes": 58365,
+   "modified": "2026-11-29T01:44:12.798Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hericium-erinaceus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:35Z",
-    "record_count": 850,
+    "generated_at": "2026-11-29T01:44:05Z",
+    "record_count": 848,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hydnum-oregonense.json": {
-   "bytes": 69239,
-   "modified": "2026-11-28T02:09:04.324Z",
+   "bytes": 68874,
+   "modified": "2026-11-29T01:44:12.720Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hydnum-oregonense.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:33Z",
-    "record_count": 887,
+    "generated_at": "2026-11-29T01:44:04Z",
+    "record_count": 880,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hydnum-washingtonianum.json": {
-   "bytes": 84993,
-   "modified": "2026-11-28T02:09:04.333Z",
+   "bytes": 86081,
+   "modified": "2026-11-29T01:44:12.726Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hydnum-washingtonianum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:33Z",
-    "record_count": 1288,
+    "generated_at": "2026-11-29T01:44:04Z",
+    "record_count": 1298,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hygrocybe-coccinea.json": {
-   "bytes": 89834,
-   "modified": "2026-11-28T02:09:04.969Z",
+   "bytes": 90038,
+   "modified": "2026-11-29T01:44:13.112Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hygrocybe-coccinea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:54Z",
-    "record_count": 1440,
+    "generated_at": "2026-11-29T01:44:10Z",
+    "record_count": 1442,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hygrocybe-singeri.json": {
-   "bytes": 90651,
-   "modified": "2026-11-28T02:09:04.958Z",
+   "bytes": 90515,
+   "modified": "2026-11-29T01:44:13.105Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hygrocybe-singeri.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:53Z",
-    "record_count": 1438,
+    "generated_at": "2026-11-29T01:44:10Z",
+    "record_count": 1434,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hygrophoropsis-aurantiaca.json": {
-   "bytes": 97063,
-   "modified": "2026-11-28T02:09:04.781Z",
+   "bytes": 96972,
+   "modified": "2026-11-29T01:44:12.995Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hygrophoropsis-aurantiaca.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:48Z",
+    "generated_at": "2026-11-29T01:44:08Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hypholoma-fasciculare.json": {
-   "bytes": 96167,
-   "modified": "2026-11-28T02:09:04.887Z",
+   "bytes": 96096,
+   "modified": "2026-11-29T01:44:13.061Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hypholoma-fasciculare.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:51Z",
+    "generated_at": "2026-11-29T01:44:10Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/hypomyces-lactifluorum.json": {
-   "bytes": 90191,
-   "modified": "2026-11-28T02:09:04.368Z",
+   "bytes": 90151,
+   "modified": "2026-11-29T01:44:12.780Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/hypomyces-lactifluorum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:34Z",
+    "generated_at": "2026-11-29T01:44:05Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/inocybe-geophylla.json": {
-   "bytes": 90308,
-   "modified": "2026-11-28T02:09:04.690Z",
+   "bytes": 90280,
+   "modified": "2026-11-29T01:44:12.969Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/inocybe-geophylla.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:46Z",
-    "record_count": 1442,
+    "generated_at": "2026-11-29T01:44:08Z",
+    "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/lactarius-rubidus.json": {
-   "bytes": 91216,
-   "modified": "2026-11-28T02:09:04.342Z",
+   "bytes": 91346,
+   "modified": "2026-11-29T01:44:12.762Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/lactarius-rubidus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:33Z",
+    "generated_at": "2026-11-29T01:44:04Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/lactarius-rufulus.json": {
-   "bytes": 84304,
-   "modified": "2026-11-28T02:09:04.350Z",
+   "bytes": 85027,
+   "modified": "2026-11-29T01:44:12.768Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/lactarius-rufulus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:34Z",
-    "record_count": 1441,
+    "generated_at": "2026-11-29T01:44:04Z",
+    "record_count": 1442,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/lactarius-xanthogalactus.json": {
-   "bytes": 96529,
-   "modified": "2026-11-28T02:09:04.910Z",
+   "bytes": 96407,
+   "modified": "2026-11-29T01:44:13.076Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/lactarius-xanthogalactus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:52Z",
+    "generated_at": "2026-11-29T01:44:10Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/laetiporus-gilbertsonii.json": {
-   "bytes": 54781,
-   "modified": "2026-11-28T02:09:04.473Z",
+   "bytes": 57617,
+   "modified": "2026-11-29T01:44:12.841Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/laetiporus-gilbertsonii.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:37Z",
-    "record_count": 775,
+    "generated_at": "2026-11-29T01:44:06Z",
+    "record_count": 794,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/leccinum-manzanitae.json": {
-   "bytes": 82773,
-   "modified": "2026-11-28T02:09:05.047Z",
+   "bytes": 80292,
+   "modified": "2026-11-29T01:44:13.157Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/leccinum-manzanitae.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:57Z",
-    "record_count": 1162,
+    "generated_at": "2026-11-29T01:44:11Z",
+    "record_count": 1067,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/lepiota-castanea.json": {
-   "bytes": 96226,
-   "modified": "2026-11-28T02:09:04.642Z",
+   "bytes": 95961,
+   "modified": "2026-11-29T01:44:12.937Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/lepiota-castanea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:44Z",
-    "record_count": 1420,
+    "generated_at": "2026-11-29T01:44:07Z",
+    "record_count": 1414,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/lepiota-subincarnata.json": {
-   "bytes": 98245,
-   "modified": "2026-11-28T02:09:04.632Z",
+   "bytes": 98213,
+   "modified": "2026-11-29T01:44:12.931Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/lepiota-subincarnata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:43Z",
+    "generated_at": "2026-11-29T01:44:07Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/lycoperdon-perlatum.json": {
-   "bytes": 97508,
-   "modified": "2026-11-28T02:09:05.036Z",
+   "bytes": 97597,
+   "modified": "2026-11-29T01:44:13.151Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/lycoperdon-perlatum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:56Z",
+    "generated_at": "2026-11-29T01:44:11Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/morchella-importuna.json": {
-   "bytes": 16281,
-   "modified": "2026-11-28T02:09:04.453Z",
+   "bytes": 16286,
+   "modified": "2026-11-29T01:44:12.830Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/morchella-importuna.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:37Z",
-    "record_count": 332,
+    "generated_at": "2026-11-29T01:44:05Z",
+    "record_count": 333,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/morchella-rufobrunnea.json": {
-   "bytes": 5721,
-   "modified": "2026-11-28T02:09:04.448Z",
+   "bytes": 5456,
+   "modified": "2026-11-29T01:44:12.827Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/morchella-rufobrunnea.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:37Z",
-    "record_count": 93,
+    "generated_at": "2026-11-29T01:44:05Z",
+    "record_count": 87,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/nidula-niveotomentosa.json": {
-   "bytes": 79961,
-   "modified": "2026-11-28T02:09:05.011Z",
+   "bytes": 80379,
+   "modified": "2026-11-29T01:44:13.138Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/nidula-niveotomentosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:56Z",
-    "record_count": 1239,
+    "generated_at": "2026-11-29T01:44:11Z",
+    "record_count": 1249,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/omphalotus-olivascens.json": {
-   "bytes": 81151,
-   "modified": "2026-11-28T02:09:04.771Z",
+   "bytes": 88446,
+   "modified": "2026-11-29T01:44:12.987Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/omphalotus-olivascens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:47Z",
-    "record_count": 1233,
+    "generated_at": "2026-11-29T01:44:08Z",
+    "record_count": 1308,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/paxillus-involutus.json": {
-   "bytes": 68740,
-   "modified": "2026-11-28T02:09:04.659Z",
+   "bytes": 67192,
+   "modified": "2026-11-29T01:44:12.948Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/paxillus-involutus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:44Z",
-    "record_count": 1258,
+    "generated_at": "2026-11-29T01:44:08Z",
+    "record_count": 1340,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/pholiotina-rugosa.json": {
-   "bytes": 97216,
-   "modified": "2026-11-28T02:09:04.621Z",
+   "bytes": 96383,
+   "modified": "2026-11-29T01:44:12.925Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/pholiotina-rugosa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:43Z",
-    "record_count": 1429,
+    "generated_at": "2026-11-29T01:44:07Z",
+    "record_count": 1412,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/pleurotus-ostreatus.json": {
-   "bytes": 96780,
-   "modified": "2026-11-28T02:09:04.430Z",
+   "bytes": 96689,
+   "modified": "2026-11-29T01:44:12.817Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/pleurotus-ostreatus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:36Z",
+    "generated_at": "2026-11-29T01:44:05Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/pleurotus-pulmonarius.json": {
-   "bytes": 97109,
-   "modified": "2026-11-28T02:09:04.441Z",
+   "bytes": 97295,
+   "modified": "2026-11-29T01:44:12.824Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/pleurotus-pulmonarius.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:37Z",
+    "generated_at": "2026-11-29T01:44:05Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/pseudosperma-sororium.json": {
-   "bytes": 97785,
-   "modified": "2026-11-28T02:09:04.681Z",
+   "bytes": 97576,
+   "modified": "2026-11-29T01:44:12.962Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/pseudosperma-sororium.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:45Z",
-    "record_count": 1443,
+    "generated_at": "2026-11-29T01:44:08Z",
+    "record_count": 1440,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/ramaria-araiospora.json": {
-   "bytes": 80061,
-   "modified": "2026-11-28T02:09:04.946Z",
+   "bytes": 86447,
+   "modified": "2026-11-29T01:44:13.098Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/ramaria-araiospora.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:53Z",
-    "record_count": 1063,
+    "generated_at": "2026-11-29T01:44:10Z",
+    "record_count": 1204,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/rubroboletus-eastwoodiae.json": {
-   "bytes": 67185,
-   "modified": "2026-11-28T02:09:04.801Z",
+   "bytes": 61195,
+   "modified": "2026-11-29T01:44:13.008Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/rubroboletus-eastwoodiae.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:48Z",
-    "record_count": 1171,
+    "generated_at": "2026-11-29T01:44:09Z",
+    "record_count": 1130,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/rubroboletus-pulcherrimus.json": {
-   "bytes": 94869,
-   "modified": "2026-11-28T02:09:04.811Z",
+   "bytes": 94730,
+   "modified": "2026-11-29T01:44:13.015Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/rubroboletus-pulcherrimus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:48Z",
+    "generated_at": "2026-11-29T01:44:09Z",
     "record_count": 1441,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/russula-brevipes.json": {
-   "bytes": 98213,
-   "modified": "2026-11-28T02:09:04.378Z",
+   "bytes": 98186,
+   "modified": "2026-11-29T01:44:12.787Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/russula-brevipes.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:35Z",
+    "generated_at": "2026-11-29T01:44:05Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/russula-cremoricolor.json": {
-   "bytes": 90816,
-   "modified": "2026-11-28T02:09:04.899Z",
+   "bytes": 90889,
+   "modified": "2026-11-29T01:44:13.067Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/russula-cremoricolor.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:51Z",
+    "generated_at": "2026-11-29T01:44:10Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/russula-xerampelina.json": {
-   "bytes": 91402,
-   "modified": "2026-11-28T02:09:04.386Z",
+   "bytes": 91343,
+   "modified": "2026-11-29T01:44:12.793Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/russula-xerampelina.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:35Z",
+    "generated_at": "2026-11-29T01:44:05Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/scleroderma-cepa.json": {
-   "bytes": 39098,
-   "modified": "2026-11-28T02:09:04.877Z",
+   "bytes": 39094,
+   "modified": "2026-11-29T01:44:13.054Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/scleroderma-cepa.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:51Z",
+    "generated_at": "2026-11-29T01:44:09Z",
     "record_count": 753,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/sparassis-radicata.json": {
-   "bytes": 94650,
-   "modified": "2026-11-28T02:09:04.466Z",
+   "bytes": 94797,
+   "modified": "2026-11-29T01:44:12.836Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/sparassis-radicata.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:37Z",
-    "record_count": 1358,
+    "generated_at": "2026-11-29T01:44:06Z",
+    "record_count": 1360,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/suillellus-amygdalinus.json": {
-   "bytes": 88738,
-   "modified": "2026-11-28T02:09:04.822Z",
+   "bytes": 86526,
+   "modified": "2026-11-29T01:44:13.022Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/suillellus-amygdalinus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:48Z",
-    "record_count": 1410,
+    "generated_at": "2026-11-29T01:44:09Z",
+    "record_count": 1397,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/suillus-caerulescens.json": {
-   "bytes": 99312,
-   "modified": "2026-11-28T02:09:05.078Z",
+   "bytes": 99535,
+   "modified": "2026-11-29T01:44:13.176Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/suillus-caerulescens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:58Z",
-    "record_count": 1435,
+    "generated_at": "2026-11-29T01:44:12Z",
+    "record_count": 1438,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/suillus-fuscotomentosus.json": {
-   "bytes": 98989,
-   "modified": "2026-11-28T02:09:05.068Z",
+   "bytes": 98757,
+   "modified": "2026-11-29T01:44:13.169Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/suillus-fuscotomentosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:58Z",
+    "generated_at": "2026-11-29T01:44:11Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/suillus-lakei.json": {
-   "bytes": 97525,
-   "modified": "2026-11-28T02:09:05.091Z",
+   "bytes": 97636,
+   "modified": "2026-11-29T01:44:13.183Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/suillus-lakei.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:58Z",
+    "generated_at": "2026-11-29T01:44:12Z",
     "record_count": 1441,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/suillus-pungens.json": {
-   "bytes": 82387,
-   "modified": "2026-11-28T02:09:05.056Z",
+   "bytes": 85702,
+   "modified": "2026-11-29T01:44:13.163Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/suillus-pungens.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:57Z",
-    "record_count": 1436,
+    "generated_at": "2026-11-29T01:44:11Z",
+    "record_count": 1442,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/summary.json": {
-   "bytes": 161400,
-   "modified": "2026-11-28T02:09:05.117Z",
+   "bytes": 161359,
+   "modified": "2026-11-29T01:44:13.198Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/summary.json",
     "sources": [],
-    "generated_at": "2026-11-28T02:09:05Z",
+    "generated_at": "2026-11-29T01:44:13Z",
     "record_count": 84,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/trametes-versicolor.json": {
-   "bytes": 89126,
-   "modified": "2026-11-28T02:09:04.933Z",
+   "bytes": 88632,
+   "modified": "2026-11-29T01:44:13.091Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/trametes-versicolor.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:53Z",
+    "generated_at": "2026-11-29T01:44:10Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/tricholoma-murrillianum.json": {
-   "bytes": 99203,
-   "modified": "2026-11-28T02:09:04.360Z",
+   "bytes": 99105,
+   "modified": "2026-11-29T01:44:12.774Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/tricholoma-murrillianum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:34Z",
+    "generated_at": "2026-11-29T01:44:05Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/tricholoma-pardinum.json": {
-   "bytes": 95287,
-   "modified": "2026-11-28T02:09:04.922Z",
+   "bytes": 95247,
+   "modified": "2026-11-29T01:44:13.084Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/tricholoma-pardinum.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:52Z",
+    "generated_at": "2026-11-29T01:44:10Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/turbinellus-floccosus.json": {
-   "bytes": 85741,
-   "modified": "2026-11-28T02:09:04.791Z",
+   "bytes": 85805,
+   "modified": "2026-11-29T01:44:13.002Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/turbinellus-floccosus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:48Z",
-    "record_count": 1173,
+    "generated_at": "2026-11-29T01:44:09Z",
+    "record_count": 1177,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/xerocomellus-atropurpureus.json": {
-   "bytes": 98609,
-   "modified": "2026-11-28T02:09:05.102Z",
+   "bytes": 98540,
+   "modified": "2026-11-29T01:44:13.189Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/xerocomellus-atropurpureus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:59Z",
+    "generated_at": "2026-11-29T01:44:12Z",
     "record_count": 1443,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
   "regions/salt_point/habitat/xerocomellus-dryophilus.json": {
-   "bytes": 97024,
-   "modified": "2026-11-28T02:09:05.112Z",
+   "bytes": 90171,
+   "modified": "2026-11-29T01:44:13.196Z",
    "meta": {
     "dataset": "regions/salt_point/habitat/xerocomellus-dryophilus.json",
     "sources": [],
-    "generated_at": "2026-11-28T01:13:59Z",
-    "record_count": 1435,
+    "generated_at": "2026-11-29T01:44:12Z",
+    "record_count": 1415,
     "notes": "provenance read from the file itself (no .meta.json sidecar)"
    }
   },
@@ -7706,7 +7706,7 @@
   },
   "regions/salt_point/trail_graph.json": {
    "bytes": 214898,
-   "modified": "2026-11-28T00:52:34.094Z",
+   "modified": "2026-11-29T01:37:37.626Z",
    "meta": {
     "dataset": "trail_graph:salt_point",
     "sources": [
@@ -7726,24 +7726,24 @@
       "name": "USGS 3DEP DEM (salt_point_dem.tif, GIS agent)",
       "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
       "license": "Public domain (U.S. Government work, USGS)",
-      "retrieved_at": "2026-11-28T00:52:33Z"
+      "retrieved_at": "2026-11-29T01:37:37Z"
      },
      {
       "name": "Vegetation polygons (data/processed/vegetation/salt_point.parquet, GIS agent)",
       "url": "",
       "license": "see vegetation meta",
-      "retrieved_at": "2026-11-28T00:52:33Z"
+      "retrieved_at": "2026-11-29T01:37:37Z"
      },
      {
       "name": "Management units (data/processed/boundaries/salt_point.parquet, GIS agent)",
       "url": "",
       "license": "see boundaries meta",
-      "retrieved_at": "2026-11-28T00:52:34Z"
+      "retrieved_at": "2026-11-29T01:37:37Z"
      }
     ],
-    "generated_at": "2026-11-28T00:52:34Z",
+    "generated_at": "2026-11-29T01:37:37Z",
     "record_count": 359,
-    "notes": "277 nodes, 359 edges, 15 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (salt_point_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"salt_point.parquet\", \"enriched_at\": \"2026-11-28T00:52:34Z\"}"
+    "notes": "277 nodes, 359 edges, 15 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (salt_point_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"salt_point.parquet\", \"enriched_at\": \"2026-11-29T01:37:37Z\"}"
    }
   },
   "regions/salt_point/trail_labels.geojson": {
@@ -7766,7 +7766,7 @@
   },
   "regions/salt_point/trails.geojson": {
    "bytes": 174718,
-   "modified": "2026-11-28T00:52:34.098Z",
+   "modified": "2026-11-29T01:37:37.629Z",
    "meta": {
     "dataset": "trails:salt_point",
     "sources": [
@@ -7783,7 +7783,7 @@
       "retrieved_at": "2026-11-27T21:18:50Z"
      }
     ],
-    "generated_at": "2026-11-28T00:52:34Z",
+    "generated_at": "2026-11-29T01:37:37Z",
     "record_count": 273,
     "notes": "Display geometry (OSM ways). Non-routable ways (informal, abandoned, no foot access, unconnected) kept and flagged with routable=false."
    }
@@ -7846,8 +7846,8 @@
    }
   },
   "regions/salt_point/vegetation.pmtiles": {
-   "bytes": 6572108,
-   "modified": "2026-11-27T22:36:58.578Z",
+   "bytes": 6572180,
+   "modified": "2026-11-29T01:36:26.340Z",
    "meta": {
     "dataset": "salt_point vegetation polygons (layer 'veg')",
     "sources": [
@@ -7859,7 +7859,7 @@
       "retrieved_at": "2026-11-27T22:03:28Z"
      }
     ],
-    "generated_at": "2026-11-27T22:36:58Z",
+    "generated_at": "2026-11-29T01:36:26Z",
     "record_count": 8577,
     "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 2 m."
    }
@@ -8024,7 +8024,7 @@
     "vegetation.pmtiles",
     "weather.json"
    ],
-   "bytes": 92036363
+   "bytes": 91862951
   },
   "jdsf": {
    "files": [
@@ -8130,7 +8130,7 @@
     "vegetation.pmtiles",
     "weather.json"
    ],
-   "bytes": 90202370
+   "bytes": 90332131
   },
   "point_reyes": {
    "files": [
@@ -8236,7 +8236,7 @@
     "vegetation.pmtiles",
     "weather.json"
    ],
-   "bytes": 75585919
+   "bytes": 75437430
   },
   "salt_point": {
    "files": [
@@ -8342,7 +8342,7 @@
     "vegetation.pmtiles",
     "weather.json"
    ],
-   "bytes": 23404767
+   "bytes": 23385873
   }
  }
 }

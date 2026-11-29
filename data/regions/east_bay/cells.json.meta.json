@@ -45,7 +45,7 @@
       "retrieved_at": "2026-11-27"
     }
   ],
-  "generated_at": "2026-11-27T22:40:20Z",
+  "generated_at": "2026-11-29T01:37:14Z",
   "record_count": 6865,
   "notes": "Zonal stats from 49 res-11 sample points per cell. dist_coast_m to Pacific/bay/tidal-estuary shoreline (county shoreline + fine-scale-map water). canopy_pct = NLCD/USFS TCC 2021 (30 m)."
 }

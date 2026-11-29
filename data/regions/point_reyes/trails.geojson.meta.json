@@ -20,7 +20,7 @@
       "retrieved_at": "2026-11-27T21:18:50Z"
     }
   ],
-  "generated_at": "2026-11-28T00:52:32Z",
+  "generated_at": "2026-11-29T01:37:37Z",
   "record_count": 1316,
   "notes": "Display geometry (OSM ways). Non-routable ways (informal, abandoned, no foot access, unconnected) kept and flagged with routable=false."
 }

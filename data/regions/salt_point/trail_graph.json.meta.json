@@ -17,22 +17,22 @@
       "name": "USGS 3DEP DEM (salt_point_dem.tif, GIS agent)",
       "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
       "license": "Public domain (U.S. Government work, USGS)",
-      "retrieved_at": "2026-11-28T00:52:33Z"
+      "retrieved_at": "2026-11-29T01:37:37Z"
     },
     {
       "name": "Vegetation polygons (data/processed/vegetation/salt_point.parquet, GIS agent)",
       "url": "",
       "license": "see vegetation meta",
-      "retrieved_at": "2026-11-28T00:52:33Z"
+      "retrieved_at": "2026-11-29T01:37:37Z"
     },
     {
       "name": "Management units (data/processed/boundaries/salt_point.parquet, GIS agent)",
       "url": "",
       "license": "see boundaries meta",
-      "retrieved_at": "2026-11-28T00:52:34Z"
+      "retrieved_at": "2026-11-29T01:37:37Z"
     }
   ],
-  "generated_at": "2026-11-28T00:52:34Z",
+  "generated_at": "2026-11-29T01:37:37Z",
   "record_count": 359,
-  "notes": "277 nodes, 359 edges, 15 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (salt_point_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"salt_point.parquet\", \"enriched_at\": \"2026-11-28T00:52:34Z\"}"
+  "notes": "277 nodes, 359 edges, 15 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (salt_point_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"salt_point.parquet\", \"enriched_at\": \"2026-11-29T01:37:37Z\"}"
 }

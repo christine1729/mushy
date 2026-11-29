@@ -23,22 +23,22 @@
       "name": "USGS 3DEP DEM (jdsf_dem.tif, GIS agent)",
       "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
       "license": "Public domain (U.S. Government work, USGS)",
-      "retrieved_at": "2026-11-28T00:52:41Z"
+      "retrieved_at": "2026-11-29T01:37:38Z"
     },
     {
       "name": "Vegetation polygons (data/processed/vegetation/jdsf.parquet, GIS agent)",
       "url": "",
       "license": "see vegetation meta",
-      "retrieved_at": "2026-11-28T00:52:43Z"
+      "retrieved_at": "2026-11-29T01:37:39Z"
     },
     {
       "name": "Management units (data/processed/boundaries/jdsf.parquet, GIS agent)",
       "url": "",
       "license": "see boundaries meta",
-      "retrieved_at": "2026-11-28T00:52:44Z"
+      "retrieved_at": "2026-11-29T01:37:40Z"
     }
   ],
-  "generated_at": "2026-11-28T00:52:44Z",
+  "generated_at": "2026-11-29T01:37:40Z",
   "record_count": 2631,
-  "notes": "2253 nodes, 2631 edges, 124 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (jdsf_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"jdsf.parquet\", \"enriched_at\": \"2026-11-28T00:52:44Z\"}"
+  "notes": "2253 nodes, 2631 edges, 124 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (jdsf_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"jdsf.parquet\", \"enriched_at\": \"2026-11-29T01:37:40Z\"}"
 }

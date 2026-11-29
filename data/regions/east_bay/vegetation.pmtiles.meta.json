@@ -9,7 +9,7 @@
       "retrieved_at": "2026-11-27T22:06:57Z"
     }
   ],
-  "generated_at": "2026-11-27T22:39:22Z",
+  "generated_at": "2026-11-29T01:36:53Z",
   "record_count": 39556,
   "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 2 m."
 }
