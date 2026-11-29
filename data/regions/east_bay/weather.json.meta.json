@@ -1,43 +1,43 @@
 {
  "dataset": "weather:east_bay",
- "generated_at": "2026-11-27T21:29:03Z",
+ "generated_at": "2026-11-29T19:12:22Z",
  "record_count": 1680,
  "sources": [
   {
    "name": "gridMET (Abatzoglou 2013), daily 1/24° (~4 km): pr, tmmn, tmmx, rmin, rmax, pet",
    "url": "http://thredds.northwestknowledge.net:8080/thredds/catalog/MET/catalog.html",
    "license": "Public domain / CC0 (University of Idaho / UC Merced, cite Abatzoglou 2013 doi:10.1002/joc.3413)",
-   "retrieved_at": "2026-11-27T21:28:59Z"
+   "retrieved_at": "2026-11-29T19:12:17Z"
   },
   {
    "name": "ECMWF ERA5 via Open-Meteo Historical Weather API (0.25°): hourly low cloud cover (fog proxy), precip (validation)",
    "url": "https://archive-api.open-meteo.com/v1/archive",
    "license": "CC BY 4.0 (Open-Meteo); Copernicus C3S ERA5, Copernicus licence",
-   "retrieved_at": "2026-11-27T21:29:01Z"
+   "retrieved_at": "2026-11-29T19:12:19Z"
   },
   {
    "name": "Open-Meteo Forecast API (best_match: HRRR/GFS/NBM blend for US; ecmwf_ifs025 for soil moisture; gfs_seamless comparison)",
    "url": "https://api.open-meteo.com/v1/forecast",
    "license": "CC BY 4.0 (Open-Meteo); underlying NOAA (public domain) and ECMWF open data (CC BY 4.0)",
-   "retrieved_at": "2026-11-27T21:24:19Z"
+   "retrieved_at": "2026-11-29T19:12:19Z"
   },
   {
    "name": "Open-Meteo Forecast API (best_match: HRRR/GFS/NBM blend for US; ecmwf_ifs025 for soil moisture; gfs_seamless comparison)",
    "url": "https://api.open-meteo.com/v1/forecast",
    "license": "CC BY 4.0 (Open-Meteo); underlying NOAA (public domain) and ECMWF open data (CC BY 4.0)",
-   "retrieved_at": "2026-11-27T21:24:20Z"
+   "retrieved_at": "2026-11-29T19:12:20Z"
   },
   {
    "name": "ECMWF ERA5-Land via Open-Meteo Historical Weather API (0.1°): soil moisture 0-7, 7-28 cm",
    "url": "https://archive-api.open-meteo.com/v1/archive",
    "license": "CC BY 4.0 (Open-Meteo); Copernicus Climate Change Service (C3S) ERA5-Land, Copernicus licence",
-   "retrieved_at": "2026-11-27T21:29:01Z"
+   "retrieved_at": "2026-11-29T19:12:19Z"
   },
   {
    "name": "NOAA National Weather Service API (official gridpoint forecast)",
    "url": "https://api.weather.gov",
    "license": "Public domain (US Government)",
-   "retrieved_at": "2026-11-27T21:24:23Z"
+   "retrieved_at": "2026-11-29T19:12:21Z"
   },
   {
    "name": "Open-Meteo Elevation API (Copernicus GLO-90 DEM)",
