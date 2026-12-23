@@ -1,0 +1,21 @@
+{
+  "dataset": "marin vegetation polygons (layer 'veg')",
+  "sources": [
+    {
+      "name": "USFS CALVEG Existing Vegetation (EDW Region 5)",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_ExistingVegetationRegion05_01/MapServer/5",
+      "license": "Public domain (USDA Forest Service)",
+      "retrieved_at": "2026-11-30T04:04:15Z"
+    },
+    {
+      "name": "Vegetation – Marin County [ds2960] (Marin County fine-scale vegetation map 2018, Tamalpais Lands Collaborative / GGNPC; via CDFW BIOS)",
+      "url": "https://filelib.wildlife.ca.gov/Public/BDB/GIS/BIOS/metadata/DS2960.html",
+      "service": "https://services2.arcgis.com/Uq9r85Potqm3MfRV/arcgis/rest/services/biosds2960_fpu/FeatureServer/0",
+      "license": "CDFW BIOS public dataset – free use with citation of CDFW VegCAMP and the map producers (see dataset metadata use constraints)",
+      "retrieved_at": "2026-11-30T04:03:05Z"
+    }
+  ],
+  "generated_at": "2026-11-30T04:04:32Z",
+  "record_count": 30271,
+  "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 5 m."
+}

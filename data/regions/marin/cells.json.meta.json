@@ -1,0 +1,57 @@
+{
+  "dataset": "marin H3 res-9 static cell features",
+  "sources": [
+    {
+      "name": "USGS 3D Elevation Program (3DEP) Bare Earth DEM, dynamic ImageServer (best-available, resampled to 10 m)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "license": "Public domain (U.S. Government work, USGS)",
+      "retrieved_at": "2026-11-30T04:01:28Z"
+    },
+    {
+      "name": "NLCD / USFS Tree Canopy Cover 2021 (v2021-4), 30 m, via MRLC WCS",
+      "url": "https://www.mrlc.gov/data/nlcd-2021-usfs-tree-canopy-cover-conus",
+      "license": "Public domain (USDA Forest Service / MRLC)",
+      "retrieved_at": "2026-11-30T03:58:58Z"
+    },
+    {
+      "name": "California county boundaries (CA Dept. of Finance / CA State Geoportal, shoreline-clipped)",
+      "url": "https://services.gis.ca.gov/arcgis/rest/services/Boundaries/CA_Counties/FeatureServer/0",
+      "license": "CA open data (public)",
+      "retrieved_at": "2026-11-30T03:56:42Z"
+    },
+    {
+      "name": "USFS CALVEG Existing Vegetation (EDW Region 5)",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_ExistingVegetationRegion05_01/MapServer/5",
+      "license": "Public domain (USDA Forest Service)",
+      "retrieved_at": "2026-11-30T04:04:15Z"
+    },
+    {
+      "name": "Vegetation – Marin County [ds2960] (Marin County fine-scale vegetation map 2018, Tamalpais Lands Collaborative / GGNPC; via CDFW BIOS)",
+      "url": "https://filelib.wildlife.ca.gov/Public/BDB/GIS/BIOS/metadata/DS2960.html",
+      "service": "https://services2.arcgis.com/Uq9r85Potqm3MfRV/arcgis/rest/services/biosds2960_fpu/FeatureServer/0",
+      "license": "CDFW BIOS public dataset – free use with citation of CDFW VegCAMP and the map producers (see dataset metadata use constraints)",
+      "retrieved_at": "2026-11-30T04:03:05Z"
+    },
+    {
+      "name": "California Protected Areas Database (CPAD) 2026a – Units (GreenInfo Network / CNRA)",
+      "url": "https://gis.cnra.ca.gov/arcgis/rest/services/Boundaries/CPAD_AccessType/MapServer/1",
+      "license": "CPAD license: free use with attribution 'CPAD – www.calands.org' (GreenInfo Network)",
+      "retrieved_at": "2026-11-30T03:56:38Z"
+    },
+    {
+      "name": "NPS Land Resources Division boundary & tract data",
+      "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer",
+      "license": "Public domain (U.S. Government work, NPS)",
+      "retrieved_at": "2026-11-30T03:56:40Z"
+    },
+    {
+      "name": "Never Skunked curated regulations (regulations.json)",
+      "url": "data/curated/regulations.json",
+      "license": "project",
+      "retrieved_at": "2026-11-29"
+    }
+  ],
+  "generated_at": "2026-11-30T04:37:23Z",
+  "record_count": 3060,
+  "notes": "Zonal stats from 49 res-11 sample points per cell. dist_coast_m to Pacific/bay/tidal-estuary shoreline (county shoreline + fine-scale-map water). canopy_pct = NLCD/USFS TCC 2021 (30 m)."
+}

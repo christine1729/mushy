@@ -8,8 +8,8 @@
    "api": "https://api.inaturalist.org/v2/observations",
    "license": "Per record (lic column): CC0 / CC-BY / CC-BY-NC / CC-BY-SA / CC-BY-NC-SA / CC-BY-ND / CC-BY-NC-ND or all-rights-reserved (null). Photos carry their own licenses; attribution required. Non-commercial use only for -NC records.",
    "citation": "iNaturalist community. Observations of Fungi (excl. lichen classes) from https://www.inaturalist.org, accessed via the iNaturalist API.",
-   "retrieved_at": "2026-11-27T21:45:58Z",
-   "records": 55108
+   "retrieved_at": "2026-12-23T22:12:46Z",
+   "records": 56572
   },
   {
    "name": "GBIF (Global Biodiversity Information Facility)",
@@ -541,24 +541,24 @@
    "api": "https://mycoportal.org/portal/api/v2/occurrence",
    "license": "Per contributing collection (see MyCoPortal data usage policy); cite the source herbarium. Only records not already republished on GBIF are kept as canonical.",
    "citation": "Mycology Collections Portal (MyCoPortal). https://mycoportal.org/, accessed via API v2.",
-   "retrieved_at": "2026-11-27T21:32:49Z",
-   "records": 2729,
+   "retrieved_at": "2026-11-29T21:34:40Z",
+   "records": 2750,
    "collections": {
     "MyCoPortal MUOB": 987,
     "MyCoPortal UC": 963,
     "MyCoPortal HAY": 215,
     "MyCoPortal ISC": 100,
     "MyCoPortal PUR": 82,
+    "MyCoPortal EIU": 55,
     "MyCoPortal ID": 51,
     "MyCoPortal KR SMNKfungicoll": 48,
-    "MyCoPortal EIU": 40,
     "MyCoPortal PUL": 38,
     "MyCoPortal WSP": 30,
     "MyCoPortal BPI BPI": 29,
     "MyCoPortal CUP": 28,
-    "MyCoPortal BPI": 23,
-    "MyCoPortal ILLS": 21,
-    "MyCoPortal ILL": 19,
+    "MyCoPortal BPI": 27,
+    "MyCoPortal ILLS": 22,
+    "MyCoPortal ILL": 20,
     "MyCoPortal MSC": 11,
     "MyCoPortal NY NY": 7,
     "MyCoPortal BRU": 5,
@@ -578,29 +578,29 @@
    }
   }
  ],
- "generated_at": "2026-11-28T00:53:21Z",
- "record_count": 66677,
- "taxa_count": 3278,
+ "generated_at": "2026-12-23T22:24:18Z",
+ "record_count": 68162,
+ "taxa_count": 3290,
  "by_quality": {
-  "research": 48038,
-  "needs_id": 7070,
-  "specimen": 7443,
+  "research": 48910,
+  "needs_id": 7662,
+  "specimen": 7464,
   "unknown": 4126
  },
  "by_source": {
-  "inaturalist": 55108,
+  "inaturalist": 56572,
   "gbif": 8840,
-  "mycoportal": 2729
+  "mycoportal": 2750
  },
- "obscured": 2032,
+ "obscured": 2103,
  "dropped_for_size": {
-  "casual_no_photo": 340,
-  "casual_all": 534,
-  "needs_id_above_genus": 18251,
-  "needs_id_group_other": 51037,
+  "casual_no_photo": 362,
+  "casual_all": 545,
+  "needs_id_above_genus": 18944,
+  "needs_id_group_other": 53143,
   "edna_no_specimen": 3457
  },
  "species_json": "data/curated/species.json",
- "notes": "Canonical (non-duplicate) records only; GBIF copies of iNat records removed (CONTRACTS §5). Lichen classes (Lecanoromycetes, Arthoniomycetes, Lichinomycetes) excluded. Obscured records (obs=1): coordinates are the public randomized point; acc >= 28000 m. Render only as large uncertainty circles / aggregates. photo = iNat 'square' thumbnail (replace '/square.' with '/medium.' for larger); GBIF media URL as given. lic = license of the photo itself (iNat photo license_code / GBIF media license); null = all rights reserved or unknown -> do not display the photo without permission. Observation-record licenses are in the parquet/API (obs_license). acc = null when positional accuracy is unknown (parquet: acc_unknown=true). date may be partial (YYYY or YYYY-MM) for some herbarium specimens. q: research|needs_id|casual (iNat), specimen (herbarium/fungarium), unknown (other GBIF, eDNA). Presence-only data: absence of records is not evidence of absence. Size reduction to stay near 8 MB: dropped casual_no_photo=340, casual_all=534, needs_id_above_genus=18251, needs_id_group_other=51037, edna_no_specimen=3457 (still in data/processed/observations.parquet and the API).",
- "bytes": 10525196
+ "notes": "Canonical (non-duplicate) records only; GBIF copies of iNat records removed (CONTRACTS §5). Lichen classes (Lecanoromycetes, Arthoniomycetes, Lichinomycetes) excluded. Obscured records (obs=1): coordinates are the public randomized point; acc >= 28000 m. Render only as large uncertainty circles / aggregates. photo = iNat 'square' thumbnail (replace '/square.' with '/medium.' for larger); GBIF media URL as given. lic = license of the photo itself (iNat photo license_code / GBIF media license); null = all rights reserved or unknown -> do not display the photo without permission. Observation-record licenses are in the parquet/API (obs_license). acc = null when positional accuracy is unknown (parquet: acc_unknown=true). date may be partial (YYYY or YYYY-MM) for some herbarium specimens. q: research|needs_id|casual (iNat), specimen (herbarium/fungarium), unknown (other GBIF, eDNA). Presence-only data: absence of records is not evidence of absence. Size reduction to stay near 8 MB: dropped casual_no_photo=362, casual_all=545, needs_id_above_genus=18944, needs_id_group_other=53143, edna_no_specimen=3457 (still in data/processed/observations.parquet and the API).",
+ "bytes": 10765061
 }

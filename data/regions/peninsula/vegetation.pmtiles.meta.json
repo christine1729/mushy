@@ -1,0 +1,22 @@
+{
+  "dataset": "peninsula vegetation polygons (layer 'veg')",
+  "sources": [
+    {
+      "name": "Vegetation – San Mateo County [ds3021] (GGNPC / Tukman Geospatial fine-scale map; via CDFW BIOS)",
+      "url": "https://filelib.wildlife.ca.gov/Public/BDB/GIS/BIOS/metadata/DS3021.html",
+      "service": "https://services2.arcgis.com/Uq9r85Potqm3MfRV/arcgis/rest/services/biosds3021_fpu/FeatureServer/0",
+      "license": "CDFW BIOS public dataset – free use with citation of CDFW VegCAMP and the map producers (see dataset metadata use constraints)",
+      "retrieved_at": "2026-11-30T04:10:11Z"
+    },
+    {
+      "name": "Vegetation – Santa Clara and Santa Cruz Counties [ds3116] (Santa Cruz Mountains Stewardship Network / Tukman Geospatial / AIS fine-scale map; via CDFW BIOS)",
+      "url": "https://filelib.wildlife.ca.gov/Public/BDB/GIS/BIOS/metadata/DS3116.html",
+      "service": "https://services2.arcgis.com/Uq9r85Potqm3MfRV/arcgis/rest/services/biosds3116_fpu/FeatureServer/0",
+      "license": "CDFW BIOS public dataset – free use with citation of CDFW VegCAMP and the map producers (see dataset metadata use constraints)",
+      "retrieved_at": "2026-11-30T04:10:22Z"
+    }
+  ],
+  "generated_at": "2026-11-30T04:18:28Z",
+  "record_count": 69410,
+  "notes": "veg_class normalized via docs/gis_report.md crosswalk; label = verbatim source map class; trees = JSON map of tree slugs named in the label (dominant/codominant/present by name position). A label naming a tree does not mean every tree in the polygon is that species. Geometry clipped to region bbox, simplified 5 m."
+}

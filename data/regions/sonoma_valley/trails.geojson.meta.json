@@ -1,0 +1,20 @@
+{
+  "dataset": "trails:sonoma_valley",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "retrieved_at": "2026-11-30T05:40:45Z"
+    },
+    {
+      "name": "California State Parks Recreational Routes",
+      "url": "https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/RecreationalRoutes/FeatureServer/0",
+      "license": "CA State Parks public GIS data (public record; used for validation/attributes only)",
+      "retrieved_at": "2026-11-30T05:49:10Z"
+    }
+  ],
+  "generated_at": "2026-11-30T05:50:23Z",
+  "record_count": 1785,
+  "notes": "Display geometry (OSM ways). Non-routable ways (informal, abandoned, no foot access, unconnected) kept and flagged with routable=false."
+}

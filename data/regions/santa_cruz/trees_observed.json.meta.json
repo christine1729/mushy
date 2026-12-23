@@ -1,0 +1,163 @@
+{
+ "dataset": "regions/santa_cruz/trees_observed.json",
+ "region": "santa_cruz",
+ "sources": [
+  {
+   "name": "iNaturalist",
+   "url": "https://www.inaturalist.org/",
+   "api": "https://api.inaturalist.org/v2/observations",
+   "license": "Per record (lic column): CC0 / CC-BY / CC-BY-NC / CC-BY-SA / CC-BY-NC-SA / CC-BY-ND / CC-BY-NC-ND or all-rights-reserved (null). Photos carry their own licenses; attribution required. Non-commercial use only for -NC records.",
+   "citation": "iNaturalist community. Observations of Fungi (excl. lichen classes) from https://www.inaturalist.org, accessed via the iNaturalist API.",
+   "retrieved_at": "2026-11-29T21:28:30Z",
+   "records": 13573
+  },
+  {
+   "name": "GBIF (Global Biodiversity Information Facility)",
+   "url": "https://www.gbif.org/",
+   "api": "https://api.gbif.org/v1/occurrence/search",
+   "license": "Per dataset (CC0 / CC-BY 4.0 / CC-BY-NC 4.0); see datasets list.",
+   "citation": "GBIF.org (2026) GBIF Occurrence Search via API. Records retrieved with the search API, not a DOI download; for formal publication cite a GBIF download DOI per https://www.gbif.org/citation-guidelines and each dataset below.",
+   "retrieved_at": "2026-11-29T21:32:02Z",
+   "records": 117,
+   "datasets": [
+    {
+     "key": "7a0fb075-53c5-470b-a1c9-579bb3147ddf",
+     "title": "UCSC Herbarium - Kenneth S. Norris Center for Natural History, University of California Santa Cruz",
+     "publisher": "Kenneth S. Norris Center for Natural History",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 70,
+     "url": "https://www.gbif.org/dataset/7a0fb075-53c5-470b-a1c9-579bb3147ddf",
+     "citation": "Kenneth S. Norris Center for Natural History (2026). UCSC Herbarium - Kenneth S. Norris Center for Natural History, University of California Santa Cruz. Occurrence dataset https://doi.org/10.15468/uavt0t accessed via GBIF.org on 2026-11-29."
+    },
+    {
+     "key": "7a3679ef-5582-4aaa-81f0-8c2545cafc81",
+     "title": "Pl@ntNet observations",
+     "publisher": "Pl@ntNet",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 9,
+     "url": "https://www.gbif.org/dataset/7a3679ef-5582-4aaa-81f0-8c2545cafc81",
+     "citation": "AFFOUARD A, JOLY A, LOMBARDO J, CHAMP J, GOEAU H, CHOUET M, GRESSE H, BONNET P (2025). Pl@ntNet observations. Version 1.9. Pl@ntNet. Occurrence dataset https://doi.org/10.15468/gtebaa accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+     "title": "Pl@ntNet automatically identified occurrences",
+     "publisher": "Pl@ntNet",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 9,
+     "url": "https://www.gbif.org/dataset/14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+     "citation": "AFFOUARD A, JOLY A, LOMBARDO J, CHAMP J, GOEAU H, CHOUET M, GRESSE H, BOTELLA C, BONNET P (2023). Pl@ntNet automatically identified occurrences. Version 1.8. Pl@ntNet. Occurrence dataset https://doi.org/10.15468/mma2ec accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "c267909d-184f-4138-9e67-a074d478d52b",
+     "title": "DAV - University of California, Davis Center for Plant Diversity - Vascular Plants",
+     "publisher": "University of California, Davis",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 5,
+     "url": "https://www.gbif.org/dataset/c267909d-184f-4138-9e67-a074d478d52b",
+     "citation": "University of California, Davis (2026). DAV - University of California, Davis Center for Plant Diversity - Vascular Plants. Occurrence dataset https://doi.org/10.15468/on4axg accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "f56df26e-73f5-4d37-bfed-3d46c0834e82",
+     "title": "OBI - Robert F. Hoover Herbarium, Cal Poly State University",
+     "publisher": "California Polytechnic State University, San Luis Obispo",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 5,
+     "url": "https://www.gbif.org/dataset/f56df26e-73f5-4d37-bfed-3d46c0834e82",
+     "citation": "California Polytechnic State University, San Luis Obispo (2026). OBI - Robert F. Hoover Herbarium, Cal Poly State University. Occurrence dataset https://doi.org/10.15468/mypdjd accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "62cccd4d-eafc-4287-a070-5701aa6ef4a2",
+     "title": "UCSB - University of California Santa Barbara Herbarium",
+     "publisher": "Cheadle Center for Biodiversity and Ecological Restoration",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 4,
+     "url": "https://www.gbif.org/dataset/62cccd4d-eafc-4287-a070-5701aa6ef4a2",
+     "citation": "Cheadle Center for Biodiversity and Ecological Restoration (2026). UCSB - University of California Santa Barbara Herbarium. Occurrence dataset https://doi.org/10.15468/qpxmw0 accessed via GBIF.org on 2026-11-29."
+    },
+    {
+     "key": "1060a696-f6a2-4341-92ef-47a63babbea1",
+     "title": "SJSU - Carl W. Sharsmith Herbarium, San Jose State University",
+     "publisher": "San Jose State University",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 4,
+     "url": "https://www.gbif.org/dataset/1060a696-f6a2-4341-92ef-47a63babbea1",
+     "citation": "San Jose State University (2026). SJSU - Carl W. Sharsmith Herbarium, San Jose State University. Occurrence dataset https://doi.org/10.15468/t3a60p accessed via GBIF.org on 2026-11-29."
+    },
+    {
+     "key": "9781ce05-2379-4a10-ab3b-c91346510df8",
+     "title": "RSA - California Botanic Garden Herbarium",
+     "publisher": "Rancho Santa Ana Botanic Garden",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 3,
+     "url": "https://www.gbif.org/dataset/9781ce05-2379-4a10-ab3b-c91346510df8",
+     "citation": "Rancho Santa Ana Botanic Garden (2026). RSA - California Botanic Garden Herbarium. Occurrence dataset https://doi.org/10.15468/0yosx9 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "83a49751-4282-481e-a847-1c5c224a0551",
+     "title": "The University and Jepson Herbaria -- Vascular Plants",
+     "publisher": "Berkeley Natural History Museums",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 3,
+     "url": "https://www.gbif.org/dataset/83a49751-4282-481e-a847-1c5c224a0551",
+     "citation": "Alexander J, Gross J (2025). The University and Jepson Herbaria -- Vascular Plants. Version 1.10. Berkeley Natural History Museums. Occurrence dataset https://doi.org/10.15468/nmny7h accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "f3f03cbf-1a01-4739-ae15-c1355b8c2dbf",
+     "title": "Carnegie Museum of Natural History Herbarium",
+     "publisher": "Carnegie Museums",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 2,
+     "url": "https://www.gbif.org/dataset/f3f03cbf-1a01-4739-ae15-c1355b8c2dbf",
+     "citation": "Carnegie Museums (2026). Carnegie Museum of Natural History Herbarium. Occurrence dataset https://doi.org/10.15468/d51v1f accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "4c122e6f-b2a4-4f91-aff5-449e9afb57b3",
+     "title": "LA - University of California, Los Angeles Herbarium",
+     "publisher": "UCLA Herbarium",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/4c122e6f-b2a4-4f91-aff5-449e9afb57b3",
+     "citation": "UCLA Herbarium (2026). LA - University of California, Los Angeles Herbarium. Occurrence dataset https://doi.org/10.15468/33k42a accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "7827f68d-c981-4023-bace-288a03434044",
+     "title": "Intermountain Herbarium (Vasc. & Algae)",
+     "publisher": "Utah State University",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/7827f68d-c981-4023-bace-288a03434044",
+     "citation": "Utah State University (2026). Intermountain Herbarium (Vasc. & Algae). Occurrence dataset https://doi.org/10.15468/t43wjj accessed via GBIF.org on 2026-11-29."
+    },
+    {
+     "key": "44525bc9-4412-441a-9890-1df3d289e3f6",
+     "title": "SDSU - Vascular Plants of the San Diego State University Herbarium",
+     "publisher": "San Diego State University Herbarium (SDSU)",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/44525bc9-4412-441a-9890-1df3d289e3f6",
+     "citation": "San Diego State University Herbarium (SDSU) (2026). SDSU - Vascular Plants of the San Diego State University Herbarium. Occurrence dataset https://doi.org/10.15468/8sx2ag accessed via GBIF.org on 2026-11-29."
+    }
+   ]
+  }
+ ],
+ "generated_at": "2026-12-23T22:24:59Z",
+ "record_count": 13690,
+ "by_tree": {
+  "sequoia_sempervirens": 3072,
+  "umbellularia_californica": 1181,
+  "pseudotsuga_menziesii": 752,
+  "quercus_chrysolepis": 304,
+  "arctostaphylos": 2996,
+  "quercus_agrifolia": 1516,
+  "arbutus_menziesii": 1468,
+  "notholithocarpus_densiflorus": 1638,
+  "pinus_radiata": 89,
+  "chrysolepis_chrysophylla": 331,
+  "quercus_kelloggii": 290,
+  "pinus_muricata": 9,
+  "alnus_rubra": 42,
+  "pinus_contorta": 2
+ },
+ "notes": "Direct occurrences of CONTRACTS §6 host trees: iNat research grade, open geoprivacy, positional accuracy <= 100 m; plus GBIF non-iNat plant records with coordinate uncertainty <= 100 m. taxa[].slug = tree slug; taxa[].name = the slug's taxon (infraspecific/hybrid records rolled up). Presence-only, strongly biased to trails/roads.",
+ "bytes": 2170452
+}

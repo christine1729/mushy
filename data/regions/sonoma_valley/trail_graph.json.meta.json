@@ -1,0 +1,38 @@
+{
+  "dataset": "trail_graph:sonoma_valley",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "retrieved_at": "2026-11-30T05:40:45Z"
+    },
+    {
+      "name": "California State Parks Recreational Routes",
+      "url": "https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/RecreationalRoutes/FeatureServer/0",
+      "license": "CA State Parks public GIS data (public record; used for validation/attributes only)",
+      "retrieved_at": "2026-11-30T05:49:10Z"
+    },
+    {
+      "name": "USGS 3DEP DEM (sonoma_valley_dem.tif, GIS agent)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "license": "Public domain (U.S. Government work, USGS)",
+      "retrieved_at": "2026-11-30T05:50:20Z"
+    },
+    {
+      "name": "Vegetation polygons (data/processed/vegetation/sonoma_valley.parquet, GIS agent)",
+      "url": "",
+      "license": "see vegetation meta",
+      "retrieved_at": "2026-11-30T05:50:22Z"
+    },
+    {
+      "name": "Management units (data/processed/boundaries/sonoma_valley.parquet, GIS agent)",
+      "url": "",
+      "license": "see boundaries meta",
+      "retrieved_at": "2026-11-30T05:50:23Z"
+    }
+  ],
+  "generated_at": "2026-11-30T05:50:23Z",
+  "record_count": 2448,
+  "notes": "1939 nodes, 2448 edges, 38 trailheads. Routable foot-legal OSM ways only (foot_allowed=true; informal/abandoned/trail_visibility=no|horrible excluded). Components without a trailhead or < 1 km dropped. Paved roads included only as short connectors between trails / trailheads. Enrichment: {\"elevation\": {\"source\": \"USGS 3DEP DEM (sonoma_valley_dem.tif, GIS agent)\", \"edges_without_elevation\": 0}, \"veg\": \"polygons\", \"unit_id\": \"sonoma_valley.parquet\", \"enriched_at\": \"2026-11-30T05:50:23Z\"}"
+}

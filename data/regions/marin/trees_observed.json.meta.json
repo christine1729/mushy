@@ -1,0 +1,128 @@
+{
+ "dataset": "regions/marin/trees_observed.json",
+ "region": "marin",
+ "sources": [
+  {
+   "name": "iNaturalist",
+   "url": "https://www.inaturalist.org/",
+   "api": "https://api.inaturalist.org/v2/observations",
+   "license": "Per record (lic column): CC0 / CC-BY / CC-BY-NC / CC-BY-SA / CC-BY-NC-SA / CC-BY-ND / CC-BY-NC-ND or all-rights-reserved (null). Photos carry their own licenses; attribution required. Non-commercial use only for -NC records.",
+   "citation": "iNaturalist community. Observations of Fungi (excl. lichen classes) from https://www.inaturalist.org, accessed via the iNaturalist API.",
+   "retrieved_at": "2026-11-30T04:07:27Z",
+   "records": 10061
+  },
+  {
+   "name": "GBIF (Global Biodiversity Information Facility)",
+   "url": "https://www.gbif.org/",
+   "api": "https://api.gbif.org/v1/occurrence/search",
+   "license": "Per dataset (CC0 / CC-BY 4.0 / CC-BY-NC 4.0); see datasets list.",
+   "citation": "GBIF.org (2026) GBIF Occurrence Search via API. Records retrieved with the search API, not a DOI download; for formal publication cite a GBIF download DOI per https://www.gbif.org/citation-guidelines and each dataset below.",
+   "retrieved_at": "2026-11-30T04:29:16Z",
+   "records": 49,
+   "datasets": [
+    {
+     "key": "9781ce05-2379-4a10-ab3b-c91346510df8",
+     "title": "RSA - California Botanic Garden Herbarium",
+     "publisher": "Rancho Santa Ana Botanic Garden",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 23,
+     "url": "https://www.gbif.org/dataset/9781ce05-2379-4a10-ab3b-c91346510df8",
+     "citation": "Rancho Santa Ana Botanic Garden (2026). RSA - California Botanic Garden Herbarium. Occurrence dataset https://doi.org/10.15468/0yosx9 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "8a863029-f435-446a-821e-275f4f641165",
+     "title": "Observation.org, Nature data from around the World",
+     "publisher": "Observation.org",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 10,
+     "url": "https://www.gbif.org/dataset/8a863029-f435-446a-821e-275f4f641165",
+     "citation": "Observation.org (2026). Observation.org, Nature data from around the World. Occurrence dataset https://doi.org/10.15468/5nilie accessed via GBIF.org on 2026-11-30."
+    },
+    {
+     "key": "14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+     "title": "Pl@ntNet automatically identified occurrences",
+     "publisher": "Pl@ntNet",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 7,
+     "url": "https://www.gbif.org/dataset/14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+     "citation": "AFFOUARD A, JOLY A, LOMBARDO J, CHAMP J, GOEAU H, CHOUET M, GRESSE H, BOTELLA C, BONNET P (2023). Pl@ntNet automatically identified occurrences. Version 1.8. Pl@ntNet. Occurrence dataset https://doi.org/10.15468/mma2ec accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "7a3679ef-5582-4aaa-81f0-8c2545cafc81",
+     "title": "Pl@ntNet observations",
+     "publisher": "Pl@ntNet",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "records": 4,
+     "url": "https://www.gbif.org/dataset/7a3679ef-5582-4aaa-81f0-8c2545cafc81",
+     "citation": "AFFOUARD A, JOLY A, LOMBARDO J, CHAMP J, GOEAU H, CHOUET M, GRESSE H, BONNET P (2025). Pl@ntNet observations. Version 1.9. Pl@ntNet. Occurrence dataset https://doi.org/10.15468/gtebaa accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "b0515413-6d32-490a-83a0-f8c08f002c70",
+     "title": "CDA - California Department of Food and Agriculture",
+     "publisher": "California Department of Food and Agriculture (CDA)",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/b0515413-6d32-490a-83a0-f8c08f002c70",
+     "citation": "California Department of Food and Agriculture (CDA) (2026). CDA - California Department of Food and Agriculture. Occurrence dataset https://doi.org/10.15468/phc373 accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "f934f8e2-32ca-46a7-b2f8-b032a4740454",
+     "title": "CAS Botany (BOT)",
+     "publisher": "California Academy of Sciences",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/f934f8e2-32ca-46a7-b2f8-b032a4740454",
+     "citation": "Magnaghi E, Fong J (2026). CAS Botany (BOT). Version 157.674. California Academy of Sciences. Occurrence dataset https://doi.org/10.15468/7gudyo accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "7a0fb075-53c5-470b-a1c9-579bb3147ddf",
+     "title": "UCSC Herbarium - Kenneth S. Norris Center for Natural History, University of California Santa Cruz",
+     "publisher": "Kenneth S. Norris Center for Natural History",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/7a0fb075-53c5-470b-a1c9-579bb3147ddf",
+     "citation": "Kenneth S. Norris Center for Natural History (2026). UCSC Herbarium - Kenneth S. Norris Center for Natural History, University of California Santa Cruz. Occurrence dataset https://doi.org/10.15468/uavt0t accessed via GBIF.org on 2026-11-29."
+    },
+    {
+     "key": "c267909d-184f-4138-9e67-a074d478d52b",
+     "title": "DAV - University of California, Davis Center for Plant Diversity - Vascular Plants",
+     "publisher": "University of California, Davis",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/c267909d-184f-4138-9e67-a074d478d52b",
+     "citation": "University of California, Davis (2026). DAV - University of California, Davis Center for Plant Diversity - Vascular Plants. Occurrence dataset https://doi.org/10.15468/on4axg accessed via GBIF.org on 2026-11-27."
+    },
+    {
+     "key": "39c43f87-ad33-48f6-867c-29768e1f06d1",
+     "title": "Indiana University Herbarium, Deam Herbarium",
+     "publisher": "Indiana University Herbarium",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "records": 1,
+     "url": "https://www.gbif.org/dataset/39c43f87-ad33-48f6-867c-29768e1f06d1",
+     "citation": "Indiana University Herbarium (2026). Indiana University Herbarium, Deam Herbarium. Occurrence dataset https://doi.org/10.15468/rcp3pv accessed via GBIF.org on 2026-11-30."
+    }
+   ]
+  }
+ ],
+ "generated_at": "2026-12-23T22:24:59Z",
+ "record_count": 10110,
+ "by_tree": {
+  "sequoia_sempervirens": 1746,
+  "umbellularia_californica": 1436,
+  "quercus_agrifolia": 1169,
+  "notholithocarpus_densiflorus": 963,
+  "arbutus_menziesii": 1107,
+  "pseudotsuga_menziesii": 675,
+  "quercus_kelloggii": 198,
+  "arctostaphylos": 1793,
+  "chrysolepis_chrysophylla": 455,
+  "quercus_garryana": 45,
+  "alnus_rubra": 19,
+  "pinus_radiata": 76,
+  "quercus_chrysolepis": 392,
+  "pinus_muricata": 34,
+  "pinus_contorta": 2
+ },
+ "notes": "Direct occurrences of CONTRACTS §6 host trees: iNat research grade, open geoprivacy, positional accuracy <= 100 m; plus GBIF non-iNat plant records with coordinate uncertainty <= 100 m. taxa[].slug = tree slug; taxa[].name = the slug's taxon (infraspecific/hybrid records rolled up). Presence-only, strongly biased to trails/roads.",
+ "bytes": 1597228
+}
