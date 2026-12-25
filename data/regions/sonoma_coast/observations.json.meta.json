@@ -8,8 +8,8 @@
    "api": "https://api.inaturalist.org/v2/observations",
    "license": "Per record (lic column): CC0 / CC-BY / CC-BY-NC / CC-BY-SA / CC-BY-NC-SA / CC-BY-ND / CC-BY-NC-ND or all-rights-reserved (null). Photos carry their own licenses; attribution required. Non-commercial use only for -NC records.",
    "citation": "iNaturalist community. Observations of Fungi (excl. lichen classes) from https://www.inaturalist.org, accessed via the iNaturalist API.",
-   "retrieved_at": "2026-12-23T22:15:10Z",
-   "records": 25591
+   "retrieved_at": "2026-12-25T18:20:51Z",
+   "records": 25711
   },
   {
    "name": "GBIF (Global Biodiversity Information Facility)",
@@ -391,24 +391,24 @@
    }
   }
  ],
- "generated_at": "2026-12-23T22:24:53Z",
- "record_count": 30036,
- "taxa_count": 2493,
+ "generated_at": "2026-12-25T18:31:03Z",
+ "record_count": 30156,
+ "taxa_count": 2495,
  "by_quality": {
-  "needs_id": 17341,
-  "research": 7962,
+  "needs_id": 17445,
+  "research": 7978,
   "casual": 288,
   "unknown": 3626,
   "specimen": 819
  },
  "by_source": {
-  "inaturalist": 25591,
+  "inaturalist": 25711,
   "gbif": 3302,
   "mycoportal": 1143
  },
- "obscured": 1685,
+ "obscured": 1688,
  "dropped_for_size": {},
  "species_json": "data/curated/species.json",
  "notes": "Canonical (non-duplicate) records only; GBIF copies of iNat records removed (CONTRACTS §5). Lichen classes (Lecanoromycetes, Arthoniomycetes, Lichinomycetes) excluded. Obscured records (obs=1): coordinates are the public randomized point; acc >= 28000 m. Render only as large uncertainty circles / aggregates. photo = iNat 'square' thumbnail (replace '/square.' with '/medium.' for larger); GBIF media URL as given. lic = license of the photo itself (iNat photo license_code / GBIF media license); null = all rights reserved or unknown -> do not display the photo without permission. Observation-record licenses are in the parquet/API (obs_license). acc = null when positional accuracy is unknown (parquet: acc_unknown=true). date may be partial (YYYY or YYYY-MM) for some herbarium specimens. q: research|needs_id|casual (iNat), specimen (herbarium/fungarium), unknown (other GBIF, eDNA). Presence-only data: absence of records is not evidence of absence.",
- "bytes": 4936197
+ "bytes": 4957404
 }

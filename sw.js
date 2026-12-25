@@ -15,7 +15,7 @@
  * Esri imagery and OpenFreeMap requests are never intercepted or cached.
  */
 /* eslint-disable no-restricted-globals */
-const BUILD_ID = 'vhSnrEb8MNaXXhzoXLogq';
+const BUILD_ID = 'ShI4yPHmzJJvv1Nh0KirP';
 // URL prefix for sub-path deployments ('' at the root, '/mushy' on GitHub Pages); stamped by scripts/postbuild.mjs
 const BASE = '/mushy';
 const SHELL = `ns-shell-${BUILD_ID}`;

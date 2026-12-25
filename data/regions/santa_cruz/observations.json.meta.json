@@ -8,8 +8,8 @@
    "api": "https://api.inaturalist.org/v2/observations",
    "license": "Per record (lic column): CC0 / CC-BY / CC-BY-NC / CC-BY-SA / CC-BY-NC-SA / CC-BY-ND / CC-BY-NC-ND or all-rights-reserved (null). Photos carry their own licenses; attribution required. Non-commercial use only for -NC records.",
    "citation": "iNaturalist community. Observations of Fungi (excl. lichen classes) from https://www.inaturalist.org, accessed via the iNaturalist API.",
-   "retrieved_at": "2026-12-23T22:13:52Z",
-   "records": 68046
+   "retrieved_at": "2026-12-25T18:20:23Z",
+   "records": 68157
   },
   {
    "name": "GBIF (Global Biodiversity Information Facility)",
@@ -489,29 +489,29 @@
    }
   }
  ],
- "generated_at": "2026-12-23T22:24:38Z",
- "record_count": 76317,
- "taxa_count": 2960,
+ "generated_at": "2026-12-25T18:30:47Z",
+ "record_count": 76428,
+ "taxa_count": 2961,
  "by_quality": {
-  "research": 57140,
-  "needs_id": 10906,
+  "research": 57220,
+  "needs_id": 10937,
   "unknown": 5523,
   "specimen": 2748
  },
  "by_source": {
-  "inaturalist": 68046,
+  "inaturalist": 68157,
   "gbif": 6334,
   "mycoportal": 1937
  },
- "obscured": 4290,
+ "obscured": 4327,
  "dropped_for_size": {
-  "casual_no_photo": 1595,
-  "casual_all": 1219,
-  "needs_id_above_genus": 27055,
-  "needs_id_group_other": 80319,
+  "casual_no_photo": 1602,
+  "casual_all": 1220,
+  "needs_id_above_genus": 27082,
+  "needs_id_group_other": 80462,
   "edna_no_specimen": 2144
  },
  "species_json": "data/curated/species.json",
- "notes": "Canonical (non-duplicate) records only; GBIF copies of iNat records removed (CONTRACTS §5). Lichen classes (Lecanoromycetes, Arthoniomycetes, Lichinomycetes) excluded. Obscured records (obs=1): coordinates are the public randomized point; acc >= 28000 m. Render only as large uncertainty circles / aggregates. photo = iNat 'square' thumbnail (replace '/square.' with '/medium.' for larger); GBIF media URL as given. lic = license of the photo itself (iNat photo license_code / GBIF media license); null = all rights reserved or unknown -> do not display the photo without permission. Observation-record licenses are in the parquet/API (obs_license). acc = null when positional accuracy is unknown (parquet: acc_unknown=true). date may be partial (YYYY or YYYY-MM) for some herbarium specimens. q: research|needs_id|casual (iNat), specimen (herbarium/fungarium), unknown (other GBIF, eDNA). Presence-only data: absence of records is not evidence of absence. Size reduction to stay near 8 MB: dropped casual_no_photo=1595, casual_all=1219, needs_id_above_genus=27055, needs_id_group_other=80319, edna_no_specimen=2144 (still in data/processed/observations.parquet and the API).",
- "bytes": 12165456
+ "notes": "Canonical (non-duplicate) records only; GBIF copies of iNat records removed (CONTRACTS §5). Lichen classes (Lecanoromycetes, Arthoniomycetes, Lichinomycetes) excluded. Obscured records (obs=1): coordinates are the public randomized point; acc >= 28000 m. Render only as large uncertainty circles / aggregates. photo = iNat 'square' thumbnail (replace '/square.' with '/medium.' for larger); GBIF media URL as given. lic = license of the photo itself (iNat photo license_code / GBIF media license); null = all rights reserved or unknown -> do not display the photo without permission. Observation-record licenses are in the parquet/API (obs_license). acc = null when positional accuracy is unknown (parquet: acc_unknown=true). date may be partial (YYYY or YYYY-MM) for some herbarium specimens. q: research|needs_id|casual (iNat), specimen (herbarium/fungarium), unknown (other GBIF, eDNA). Presence-only data: absence of records is not evidence of absence. Size reduction to stay near 8 MB: dropped casual_no_photo=1602, casual_all=1220, needs_id_above_genus=27082, needs_id_group_other=80462, edna_no_specimen=2144 (still in data/processed/observations.parquet and the API).",
+ "bytes": 12184908
 }
